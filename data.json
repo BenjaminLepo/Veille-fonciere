@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-26T18:16",
+ "maj": "2026-11-30T07:55",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -313,7 +313,10 @@
    "taux": 17,
    "cible": 20,
    "manque": 114,
-   "pm2Terrain": 28
+   "pm2Terrain": 28,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiB29ZHri2euLSEr7kf0pVQ16Dq_MKyH8BAsMkHgMUGyRfTwCp66QgNEgMf5-3-iZSSL7_qeD9n-Iv6pSqkDpBtvEknBwrZ9SI1cBKQ5kn1Mg"
+   ]
   },
   {
    "titre": "Terrain 2 080 m²",
@@ -469,6 +472,50 @@
    "cible": 25,
    "manque": 0,
    "pm2Terrain": 234.7
+  },
+  {
+   "id": "bienici-entities-1054227-3970224",
+   "titre": "Terrain 2 100 m²",
+   "commune": "Coulogne",
+   "insee": "62244",
+   "dep": "62",
+   "type": "Terrain",
+   "surface": 2100,
+   "habitable": null,
+   "prix": 135000,
+   "prixM2": 64,
+   "historiquePrix": [
+    {
+     "date": "2026-11-27",
+     "prix": 135000
+    }
+   ],
+   "source": "Bien'ici (pro)",
+   "url": "https://www.bienici.com/annonce/entities-1054227-3970224",
+   "autresAnnonces": [
+    "https://www.bienici.com/annonce/entities-1054227-3970248",
+    "https://www.leboncoin.fr/vi/3318827785.htm",
+    "https://www.bienici.com/annonce/entities-1054227-3970251",
+    "https://www.bienici.com/annonce/entities-1054227-3970249",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiTzU8kU20dMUv2jqYACbhRMS9eF8JVOPbJkSZc5wNWKqAr-fa54A50EX_MSRQkaWHuA-lJHxTgQmDUmDQ3rwNEsNdENZ6NAmVVeqzhjvjHSwH",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFgzQjzAo1WTwyusBq4TZmITU3DSdF5P2TtueGqTzlNoSJz3aEKHeDBwqQCWlLTE0OVqqHf3USmA8T-Kf49nzQz9kR-RPD65P5oTIDkXxEqyA",
+    "https://www.bienici.com/annonce/entities-1054227-3970250"
+   ],
+   "dateAnnonce": "2026-11-27",
+   "vuLe": "2026-11-30",
+   "score": 55,
+   "scoreCommune": 40.7,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 19.1 % (cible 20 %), 22 LLS manquants, 192 demandes en attente. 64 €/m² de terrain (réf. commune 205.1 €/m²), vendeur pro.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "oui"
+   },
+   "rang": 45,
+   "taux": 19.1,
+   "cible": 20,
+   "manque": 22,
+   "pm2Terrain": 205.1
   },
   {
    "titre": "Maison 7 pièces 254 m², commune non précisée",
@@ -628,6 +675,41 @@
    "pm2Terrain": 181.7
   },
   {
+   "id": "bienici-immo-facile-61667848",
+   "titre": "Maison 128 m²",
+   "commune": "Laventie",
+   "insee": "62491",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": null,
+   "habitable": 128,
+   "prix": 490000,
+   "prixM2": null,
+   "historiquePrix": [
+    {
+     "date": "2026-11-27",
+     "prix": 490000
+    }
+   ],
+   "source": "Bien'ici (pro)",
+   "url": "https://www.bienici.com/annonce/immo-facile-61667848",
+   "dateAnnonce": "2026-11-27",
+   "vuLe": "2026-11-30",
+   "score": 34,
+   "scoreCommune": 57.2,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 11.6 % (cible 20 %), 173 LLS manquants, 100 demandes en attente. Surface de terrain non précisée, vendeur pro.",
+   "zonage": {
+    "statut": "introuvable",
+    "constructible": "inconnu"
+   },
+   "rang": 19,
+   "taux": 11.6,
+   "cible": 20,
+   "manque": 173,
+   "pm2Terrain": 53.3
+  },
+  {
    "titre": "Maison 8 pièces 188 m²",
    "commune": "Bondues",
    "insee": "59090",
@@ -699,7 +781,45 @@
    "taux": 21.2,
    "cible": 20,
    "manque": 0,
-   "pm2Terrain": 123.8
+   "pm2Terrain": 123.8,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjyFz0YfH2H_u7bkGKaavkIYDsAAP4xZ5kHZNAzSEYUnZ7LANF-5TpNynHtZBlpT5z6zvfsCr4IWa2SflGomdQfFyWArGln2DJ8dP-cAxjpbkK"
+   ]
+  },
+  {
+   "id": "lbc-2131527288",
+   "titre": "Terrain 9 350 m²",
+   "commune": "Aire-sur-la-Lys",
+   "insee": "62014",
+   "dep": "62",
+   "type": "Terrain",
+   "surface": 9350,
+   "habitable": null,
+   "prix": 75000,
+   "prixM2": 8,
+   "historiquePrix": [
+    {
+     "date": "2026-11-27",
+     "prix": 75000
+    }
+   ],
+   "source": "Leboncoin (particulier)",
+   "url": "https://www.leboncoin.fr/vi/2131527288.htm",
+   "dateAnnonce": "2026-11-27",
+   "vuLe": "2026-11-30",
+   "score": 76,
+   "scoreCommune": 59.7,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU non renseigné (cible 20 %), 369 demandes en attente. 8 €/m² de terrain (réf. commune 64.7 €/m²), vendeur particulier.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "non"
+   },
+   "rang": 13,
+   "taux": null,
+   "cible": 20,
+   "manque": null,
+   "pm2Terrain": 64.7
   },
   {
    "titre": "Maison 210 m² sur terrain 2 077 m²",
@@ -992,7 +1112,10 @@
    "taux": 17.1,
    "cible": 20,
    "manque": 53,
-   "pm2Terrain": 89.1
+   "pm2Terrain": 89.1,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFh8WnWWEMv488zfSTmD-vdW7y7k1UMWox8DLt4DDksTFW0HtC5QWwxCpb6i0RVXkKWzyjwR8wp5ORymmP_k_c5zSPXnfLS3FMUTvY6vfpMzw"
+   ]
   },
   {
    "titre": "Maison 327 m² sur terrain 8 000 m²",
@@ -1294,6 +1417,41 @@
    "cible": 25,
    "manque": 117,
    "pm2Terrain": 195.7
+  },
+  {
+   "id": "lbc-3215168783",
+   "titre": "Maison 204 m² sur 2 031 m²",
+   "commune": "Bondues",
+   "insee": "59090",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2031,
+   "habitable": 204,
+   "prix": 898000,
+   "prixM2": 442,
+   "historiquePrix": [
+    {
+     "date": "2026-11-27",
+     "prix": 898000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3215168783.htm",
+   "dateAnnonce": "2026-11-27",
+   "vuLe": "2026-11-30",
+   "score": 47,
+   "scoreCommune": 61.2,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 19.2 % (cible 25 %), 232 LLS manquants, 407 demandes en attente. 442 €/m² de terrain (réf. commune 306 €/m²), vendeur pro.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 12,
+   "taux": 19.2,
+   "cible": 25,
+   "manque": 232,
+   "pm2Terrain": 306
   },
   {
    "titre": "Maison 10 pièces 270 m² sur 2 742 m²",
@@ -1976,7 +2134,8 @@
    "autresAnnonces": [
     "https://www.leboncoin.fr/vi/3311867926.htm",
     "https://www.leboncoin.fr/vi/3311535864.htm",
-    "https://www.bienici.com/annonce/century-21-202_3833_1039"
+    "https://www.bienici.com/annonce/century-21-202_3833_1039",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFguHuyfWxv7Gd7f7GhBz2tAFX-EZ8T9Hto9pJQUuTrWjtYfX-3YUel5uTzCXUNohbqo5ht65qXKzUsyKikBls8A4yE7rrB_6iKwdY-e9wDnIc"
    ],
    "dateAnnonce": "2026-11-14",
    "vuLe": "2026-11-16",
@@ -2067,7 +2226,10 @@
    "taux": 17.6,
    "cible": 20,
    "manque": 47,
-   "pm2Terrain": null
+   "pm2Terrain": null,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiOx5AP8ZjJqRh40xUlrLhZ-U1siWGCHUAQgO8PeLE9111vJR5q0nVc2flgiKXY444op3V7y83Uu4NU16tZf6t72HeM8upPJU575dV-Iujo1Y"
+   ]
   },
   {
    "titre": "Terrain 2 860 m²",
@@ -2287,6 +2449,45 @@
    "cible": 20,
    "manque": null,
    "pm2Terrain": 64.7
+  },
+  {
+   "id": "lbc-3280704402",
+   "titre": "Terrain 2 133 m²",
+   "commune": "Bailleul",
+   "insee": "59043",
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 2133,
+   "habitable": null,
+   "prix": 194856,
+   "prixM2": 91,
+   "historiquePrix": [
+    {
+     "date": "2026-11-28",
+     "prix": 194856
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3280704402.htm",
+   "dateAnnonce": "2026-11-28",
+   "vuLe": "2026-11-30",
+   "score": 23,
+   "scoreCommune": 37.5,
+   "statut": "nouveau",
+   "pourquoi": "Zone A/N probable. Taux SRU 22.2 % (cible 20 %) — objectif SRU atteint, 583 demandes en attente. 91 €/m² de terrain (réf. commune 196.7 €/m²), vendeur pro.",
+   "zonage": {
+    "statut": "probable",
+    "constructible": "non",
+    "zone": "A",
+    "zoneLong": "Zone destinée à l'activité agricole",
+    "lat": 50.715915,
+    "lon": 2.689846
+   },
+   "rang": 51,
+   "taux": 22.2,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": 196.7
   },
   {
    "titre": "Maison plain-pied 5 pièces 110 m² sur 2 000 m²",
@@ -2651,7 +2852,9 @@
     "https://www.leboncoin.fr/vi/3306835982.htm",
     "https://www.leboncoin.fr/vi/3309086914.htm",
     "https://www.leboncoin.fr/vi/3314560016.htm",
-    "https://www.leboncoin.fr/vi/3312511799.htm"
+    "https://www.leboncoin.fr/vi/3312511799.htm",
+    "https://www.leboncoin.fr/vi/3319448206.htm",
+    "https://www.leboncoin.fr/vi/3318264000.htm"
    ],
    "dateAnnonce": "2026-11-01",
    "vuLe": "2026-11-02",
@@ -2825,7 +3028,8 @@
    "source": "Leboncoin (pro)",
    "url": "https://www.leboncoin.fr/vi/3301009560.htm",
    "autresAnnonces": [
-    "https://www.leboncoin.fr/vi/3308249212.htm"
+    "https://www.leboncoin.fr/vi/3308249212.htm",
+    "https://www.leboncoin.fr/vi/3318509447.htm"
    ],
    "dateAnnonce": "2026-11-03",
    "vuLe": "2026-11-09",
@@ -2868,7 +3072,8 @@
    "url": "https://www.leboncoin.fr/vi/3301235648.htm",
    "autresAnnonces": [
     "https://www.bienici.com/annonce/netty-reference-house-1138",
-    "https://www.seloger.com/annonce/achat/hauts-de-france/nord-59/santes-59211/26UX2ZITLSC8"
+    "https://www.seloger.com/annonce/achat/hauts-de-france/nord-59/santes-59211/26UX2ZITLSC8",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFhFOfLZBmXNoh0MXIPhpUIzPd2puhzGyydWFzeRFwxtXfpoodQJAusyN2E0rYlD4LKvszYQN4RgLfOpPgfHeS5cgK6CmGctVA58LXYXCmTm6A"
    ],
    "dateAnnonce": "2026-11-03",
    "vuLe": "2026-11-09",
@@ -2906,7 +3111,8 @@
    "source": "Leboncoin (pro)",
    "url": "https://www.leboncoin.fr/vi/3301578218.htm",
    "autresAnnonces": [
-    "https://www.bienici.com/annonce/immo-facile-61667213"
+    "https://www.bienici.com/annonce/immo-facile-61667213",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFh1Xw1GFBWPgo-0djonwj21O_skT2UUryqHgNQC3uAuLbB3j5GibEkbLbsZX4dK0UNd49iTRukNW_pHOijM3-xcaj02T9qFR1vZCJZKUN77B0"
    ],
    "dateAnnonce": "2026-11-04",
    "vuLe": "2026-11-09",
@@ -3071,7 +3277,10 @@
    "taux": 19.9,
    "cible": 25,
    "manque": 387,
-   "pm2Terrain": 63.2
+   "pm2Terrain": 63.2,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjszZ5MBaIOd4ckYa8LoZjHKJnfph2tRnMtse0K_lPVDgg-tiN2tOBhR6hZxmo71V1_cX8nVaS5c4lCxr4gHEhV3M2EQw5gENhEpYp0Y-MhM8K"
+   ]
   },
   {
    "titre": "Maison 5 pièces 371 m²",
@@ -4387,6 +4596,136 @@
    "pm2Terrain": 64.7
   },
   {
+   "id": "lbc-3318228071",
+   "titre": "Maison 98 m² sur 2 437 m²",
+   "commune": "Hergnies",
+   "insee": "59301",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2437,
+   "habitable": 98,
+   "prix": 192500,
+   "prixM2": 79,
+   "historiquePrix": [
+    {
+     "date": "2026-11-27",
+     "prix": 192500
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3318228071.htm",
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFdOg4h0kfpoO_cLyFKFsTx730SxofEsz5OLH89q_kqWiv2GJdhFNKx_8R_tykeX9hUJsfCgFxQajUG7ieiJlmTwB6uXpT3PjnrD8gHok1WHeI"
+   ],
+   "dateAnnonce": "2026-11-27",
+   "vuLe": "2026-11-30",
+   "score": 65,
+   "scoreCommune": 52.9,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 12.9 % (cible 20 %), 125 LLS manquants, 78 demandes en attente. 79 €/m² de terrain (réf. commune 80 €/m²), vendeur pro.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "non"
+   },
+   "rang": 28,
+   "taux": 12.9,
+   "cible": 20,
+   "manque": 125,
+   "pm2Terrain": 80
+  },
+  {
+   "id": "lbc-3318742544",
+   "titre": "Maison 181 m² sur 3 232 m²",
+   "commune": "Neufchâtel-Hardelot",
+   "insee": "62604",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 3232,
+   "habitable": 181,
+   "prix": 500000,
+   "prixM2": 155,
+   "historiquePrix": [
+    {
+     "date": "2026-11-28",
+     "prix": 500000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3318742544.htm",
+   "dateAnnonce": "2026-11-28",
+   "vuLe": "2026-11-30",
+   "score": 42,
+   "scoreCommune": 25.6,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 18 % (cible 20 %), 40 LLS manquants, 98 demandes en attente. 155 €/m² de terrain (réf. commune 228.2 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 30/11).",
+   "rang": 69,
+   "taux": 18,
+   "cible": 20,
+   "manque": 40,
+   "pm2Terrain": 228.2
+  },
+  {
+   "id": "lbc-3318818404",
+   "titre": "Terrain 10 000 m²",
+   "commune": "Bailleul",
+   "insee": "59043",
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 10000,
+   "habitable": null,
+   "prix": 7000,
+   "prixM2": 1,
+   "historiquePrix": [
+    {
+     "date": "2026-11-28",
+     "prix": 7000
+    }
+   ],
+   "source": "Leboncoin (particulier)",
+   "url": "https://www.leboncoin.fr/vi/3318818404.htm",
+   "dateAnnonce": "2026-11-28",
+   "vuLe": "2026-11-30",
+   "score": 42,
+   "scoreCommune": 37.5,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 22.2 % (cible 20 %) — objectif SRU atteint, 583 demandes en attente. 1 €/m² de terrain (réf. commune 196.7 €/m²), vendeur particulier. Prix manifestement aberrant, à vérifier.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "non"
+   },
+   "rang": 51,
+   "taux": 22.2,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": 196.7
+  },
+  {
+   "id": "seloger-amiens-2325",
+   "titre": "Terrain 2 325 m²",
+   "commune": "Amiens",
+   "insee": null,
+   "dep": "80",
+   "type": "Terrain",
+   "surface": 2325,
+   "habitable": null,
+   "prix": 29000,
+   "prixM2": 12,
+   "historiquePrix": [
+    {
+     "date": "2026-11-30",
+     "prix": 29000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjuO5bWniFjMWUxvzMV8prEvDv3c5OOD9_JW5kW6IZrq6qNeexU8nn5WAYoPFFFnYfSzT8zQTEFmQxztBOy0wpYmyNvB8EW7FOgCOQTigCRT_6",
+   "dateAnnonce": "2026-11-30",
+   "vuLe": "2026-11-30",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
+  },
+  {
    "id": "seloger-amiens-2810",
    "titre": "Maison 282 m² sur 2 810 m²",
    "commune": "Amiens",
@@ -4739,6 +5078,93 @@
    "pm2Terrain": 29.4
   },
   {
+   "id": "seloger-coulogne-2586",
+   "titre": "Maison 90 m² sur 2 586 m²",
+   "commune": "Coulogne",
+   "insee": "62244",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 2586,
+   "habitable": 90,
+   "prix": 220000,
+   "prixM2": 85,
+   "historiquePrix": [
+    {
+     "date": "2026-11-28",
+     "prix": 220000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFhrpblo4WGmEdiGGAC9fqqbmYaHI7TFtk9trF9sxXsE67sUOe7y4BvygNbS57vIs8LCk5040rZJa-m9fkqAjTRZeq4OJsLi5f5jiQu2M6a_OI",
+   "dateAnnonce": "2026-11-28",
+   "vuLe": "2026-11-30",
+   "score": 58,
+   "scoreCommune": 40.7,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 19.1 % (cible 20 %), 22 LLS manquants, 192 demandes en attente. 85 €/m² de terrain (réf. commune 205.1 €/m²), vendeur non précisé.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 45,
+   "taux": 19.1,
+   "cible": 20,
+   "manque": 22,
+   "pm2Terrain": 205.1
+  },
+  {
+   "id": "seloger-don-2500",
+   "titre": "Maison 317 m² sur 2 500 m²",
+   "commune": "Don",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2500,
+   "habitable": 317,
+   "prix": 586000,
+   "prixM2": 234,
+   "historiquePrix": [
+    {
+     "date": "2026-11-29",
+     "prix": 586000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjmqGry7LoznJLrN_bwxQUHf2JKFU1maKygpctG_DkkBKZrYDhEPEb9uv9cX1NjPbj4fKw9-2ZFmXCoe1ufNCN34aoBag1VTdZhjcrJid5sskn",
+   "dateAnnonce": "2026-11-29",
+   "vuLe": "2026-11-30",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-faumont-4950",
+   "titre": "Maison 270 m² sur 4 950 m²",
+   "commune": "Faumont",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 4950,
+   "habitable": 270,
+   "prix": 615000,
+   "prixM2": 124,
+   "historiquePrix": [
+    {
+     "date": "2026-11-28",
+     "prix": 615000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFhxsE8li3FwQJVw86wv8uLRPwBi7_o0xUTFoDFzc-JmT227JmOYU8xTQNvTIpYg4-MvEVgYnyLi9GnzzmOyMOzPANg0-1JpVmIrzgACfPPHfaV",
+   "dateAnnonce": "2026-11-28",
+   "vuLe": "2026-11-30",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
+  },
+  {
    "id": "seloger-gonnehem-2749",
    "titre": "Maison 157 m² sur terrain 2 749 m²",
    "commune": "Gonnehem",
@@ -4987,6 +5413,32 @@
    "pm2Terrain": null
   },
   {
+   "id": "seloger-hulluch-4244",
+   "titre": "Maison 202 m² sur 4 244 m²",
+   "commune": "Hulluch",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 4244,
+   "habitable": 202,
+   "prix": 265000,
+   "prixM2": 62,
+   "historiquePrix": [
+    {
+     "date": "2026-11-28",
+     "prix": 265000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiGLI_zLZsnsmPCFxp-2aYjTJ7jyr0Ki8_JqU0Ycrq7Eiv3HHs0zU0ZHVceri4bGCqG0qCk0Ns8Rf2hPgSWKf-wjoXLTWvyW6SSm6Plqr_re9b",
+   "dateAnnonce": "2026-11-28",
+   "vuLe": "2026-11-30",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
+  },
+  {
    "id": "seloger-jaux-3550",
    "titre": "Terrain 3 550 m²",
    "commune": "Jaux",
@@ -5088,6 +5540,32 @@
    "pm2Terrain": null
   },
   {
+   "id": "seloger-lallaing-3869",
+   "titre": "Maison 223 m² sur 3 869 m²",
+   "commune": "Lallaing",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 3869,
+   "habitable": 223,
+   "prix": 348500,
+   "prixM2": 90,
+   "historiquePrix": [
+    {
+     "date": "2026-11-27",
+     "prix": 348500
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFfc3QzHjFlhNEtuQYPyPtReOwbuknP-1RryRQZ6-LeDlmN0Dp9-m9tvPaIQXKHEvPlRZDzDJ4dGmSMTK7syqfJatnmmF02h56TThbrN6Uxwk8a",
+   "dateAnnonce": "2026-11-27",
+   "vuLe": "2026-11-30",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
+  },
+  {
    "titre": "Terrain 2 852 m²",
    "commune": "Lestrem",
    "insee": "62502",
@@ -5116,6 +5594,41 @@
     "constructible": "inconnu"
    },
    "id": "seloger-lestrem-2852",
+   "rang": 39,
+   "taux": 16.4,
+   "cible": 20,
+   "manque": 71,
+   "pm2Terrain": 71.4
+  },
+  {
+   "id": "seloger-lestrem-3000",
+   "titre": "Maison 280 m² sur 3 000 m²",
+   "commune": "Lestrem",
+   "insee": "62502",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 3000,
+   "habitable": 280,
+   "prix": 497500,
+   "prixM2": 166,
+   "historiquePrix": [
+    {
+     "date": "2026-11-29",
+     "prix": 497500
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjmqwx2N65otkLaU3S-mUFzHlSjyehk5RWHXc-eZx1vbqfLpNvH94KC3iCKA9DGfOnmS2NvUCf0iwMNAdQmONPtnxWY2sWibsNKiB6dMQzIrM",
+   "dateAnnonce": "2026-11-29",
+   "vuLe": "2026-11-30",
+   "score": 53,
+   "scoreCommune": 44.6,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 16.4 % (cible 20 %), 71 LLS manquants, 144 demandes en attente. 166 €/m² de terrain (réf. commune 71.4 €/m²), vendeur non précisé.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "oui"
+   },
    "rang": 39,
    "taux": 16.4,
    "cible": 20,
@@ -5160,6 +5673,35 @@
    "cible": 20,
    "manque": 71,
    "pm2Terrain": 71.4
+  },
+  {
+   "id": "seloger-longueil-sainte-marie-2133",
+   "titre": "Maison 221 m² sur 2 133 m²",
+   "commune": "Longueil-Sainte-Marie",
+   "insee": null,
+   "dep": "60",
+   "type": "Maison + terrain",
+   "surface": 2133,
+   "habitable": 221,
+   "prix": 370000,
+   "prixM2": 173,
+   "historiquePrix": [
+    {
+     "date": "2026-11-30",
+     "prix": 370000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjxhGq3y9CGImADlDiIvfuYCH-vBcjLu3vwD2N_25faCe8PVxW8eXCVHc3N_reqrZLmpRcHqHPRlyiVTfRywxTUKpO1iiNrlW0fy20QYS4cQ4I",
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFbafQsJuYxCZNyXiYfNlu_SDjTn3P4-7viKy-gXXEV9MTGUKAkKyHPXIM5RtbdUWCzloRuETr_EgJWnJbMlR6eU6-nma4vlVH9tkXztH2n4tXW"
+   ],
+   "dateAnnonce": "2026-11-30",
+   "vuLe": "2026-11-30",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
   },
   {
    "titre": "Maison 221 m² sur terrain 2 200 m²",
@@ -5251,6 +5793,71 @@
    "cible": 20,
    "manque": 120,
    "pm2Terrain": 164.9
+  },
+  {
+   "id": "seloger-margny-les-compiegne-8200",
+   "titre": "Maison 225 m² sur 8 200 m²",
+   "commune": "Margny-lès-Compiègne",
+   "insee": "60382",
+   "dep": "60",
+   "type": "Maison + terrain",
+   "surface": 8200,
+   "habitable": 225,
+   "prix": 495000,
+   "prixM2": 60,
+   "historiquePrix": [
+    {
+     "date": "2026-11-29",
+     "prix": 495000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjUGg6_qUi8Oi6x09pmdcMc-VT6qZ6lZh5Of2srNHIsCy6Rrpv-fX0lIPBIPzjLgNK9BvoDC9vNg65oBe4jO5U5jYD89j8O9VMX5NoYlxRnw",
+   "dateAnnonce": "2026-11-29",
+   "vuLe": "2026-11-30",
+   "score": 53,
+   "scoreCommune": 22,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 26.1 % (cible 20 %) — objectif SRU atteint. 60 €/m² de terrain (réf. commune 54 €/m²), vendeur non précisé.",
+   "zonage": {
+    "statut": "probable",
+    "constructible": "oui",
+    "zone": "UC3.3",
+    "zoneLong": "zone urbaine mixte de la partie centrale",
+    "lat": 49.425484,
+    "lon": 2.808662
+   },
+   "rang": 74,
+   "taux": 26.1,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": 54
+  },
+  {
+   "id": "seloger-maubeuge-3313",
+   "titre": "Maison 223 m² sur 3 313 m²",
+   "commune": "Maubeuge",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 3313,
+   "habitable": 223,
+   "prix": 284000,
+   "prixM2": 86,
+   "historiquePrix": [
+    {
+     "date": "2026-11-29",
+     "prix": 284000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFifJG_tZbjHGUYdT-r121YcWeoyDVOq7ROxNJghbTk5Zw4ePN6VMY-3STKx3WNxngzHFhEycwlb_-oojL_aTWxr0dTly9g38Im3bCIyZZDFMPl",
+   "dateAnnonce": "2026-11-29",
+   "vuLe": "2026-11-30",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
   },
   {
    "id": "seloger-millonfosse-2500",
@@ -5355,6 +5962,41 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-raimbeaucourt-2500",
+   "titre": "Maison 122 m² sur 2 500 m²",
+   "commune": "Raimbeaucourt",
+   "insee": "59489",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2500,
+   "habitable": 122,
+   "prix": 372800,
+   "prixM2": 149,
+   "historiquePrix": [
+    {
+     "date": "2026-11-27",
+     "prix": 372800
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFeGm6KFm3vxsO1I2zXwoTCqVLfLoUwneUlzrfTpEfchCte9GYONwGWa1aR7jRZafTbO_taUSqauPdRMTg7ly4I0RBS3dXzzp-iU9Wev8lYzuI",
+   "dateAnnonce": "2026-11-27",
+   "vuLe": "2026-11-30",
+   "score": 46,
+   "scoreCommune": 37.6,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 17.3 % (cible 20 %), 45 LLS manquants, 105 demandes en attente. 149 €/m² de terrain (réf. commune 117.7 €/m²), vendeur non précisé.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 50,
+   "taux": 17.3,
+   "cible": 20,
+   "manque": 45,
+   "pm2Terrain": 117.7
   },
   {
    "titre": "Maison 101 m² sur terrain 5 513 m²",
@@ -5570,7 +6212,36 @@
    "taux": 12.5,
    "cible": 25,
    "manque": 286,
-   "pm2Terrain": 229.5
+   "pm2Terrain": 229.5,
+   "autresAnnonces": [
+    "https://www.bienici.com/annonce/century-21-202_3833_1039"
+   ]
+  },
+  {
+   "id": "seloger-seclin-8603",
+   "titre": "Maison 195 m² sur 8 603 m²",
+   "commune": "Seclin",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 8603,
+   "habitable": 195,
+   "prix": 1495000,
+   "prixM2": 174,
+   "historiquePrix": [
+    {
+     "date": "2026-11-28",
+     "prix": 1495000
+    }
+   ],
+   "source": "SeLoger (pro)",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiG4dSm7cofXplywNmomlHinkSMAlNhk4ZERagZ-FwkT0rF94ryOmIiq27iy4wagsXvdViUNWklMn7goHLx_DcS1l23Bo6GQ5hgPZ1XhP_X2j0",
+   "dateAnnonce": "2026-11-28",
+   "vuLe": "2026-11-30",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
   },
   {
    "titre": "Maison 355 m² sur terrain 2 500 m²",
@@ -5605,7 +6276,80 @@
    "taux": 9.8,
    "cible": 20,
    "manque": 183,
+   "pm2Terrain": 42,
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3280996686.htm"
+   ]
+  },
+  {
+   "id": "seloger-steenvoorde-8000",
+   "titre": "Maison 327 m² sur 8 000 m²",
+   "commune": "Steenvoorde",
+   "insee": "59580",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 8000,
+   "habitable": 327,
+   "prix": 590000,
+   "prixM2": 74,
+   "historiquePrix": [
+    {
+     "date": "2026-11-27",
+     "prix": 590000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFfotqs5V1zfZNYqjoyYTmlKXXvwy60y4yy8dObydET-ypANN_hsk3klNjCwu5O_2uHCYdkk2gII1E0G4wYctSW1WDwpnj3_Bb--mdEB3OdHno",
+   "dateAnnonce": "2026-11-27",
+   "vuLe": "2026-11-30",
+   "score": 81,
+   "scoreCommune": 68.6,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 9.8 % (cible 20 %), 183 LLS manquants, 146 demandes en attente. 74 €/m² de terrain (réf. commune 42 €/m²), vendeur non précisé. Annonce reçue en baisse de prix : 641 600 → 590 000 € (−8 %).",
+   "zonage": {
+    "statut": "introuvable",
+    "constructible": "inconnu"
+   },
+   "rang": 5,
+   "taux": 9.8,
+   "cible": 20,
+   "manque": 183,
    "pm2Terrain": 42
+  },
+  {
+   "id": "seloger-thumeries-2077",
+   "titre": "Terrain 2 077 m²",
+   "commune": "Thumeries",
+   "insee": "59592",
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 2077,
+   "habitable": null,
+   "prix": 350000,
+   "prixM2": 169,
+   "historiquePrix": [
+    {
+     "date": "2026-11-28",
+     "prix": 350000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiB2xJy9IaRPQT5releYVxENqnrPnorFfkeabGCNvGQAp5MHOeCCDfoCddPz40QcMKZhzcqWNA7SE5l9-oABgVb7JoYjwZujR0CllJbZXXKgc",
+   "dateAnnonce": "2026-11-28",
+   "vuLe": "2026-11-30",
+   "score": 48,
+   "scoreCommune": 46,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 12.6 % (cible 20 %), 121 LLS manquants, 167 demandes en attente. 169 €/m² de terrain (réf. commune 284.3 €/m²), vendeur non précisé.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "oui"
+   },
+   "rang": 36,
+   "taux": 12.6,
+   "cible": 20,
+   "manque": 121,
+   "pm2Terrain": 284.3
   },
   {
    "id": "seloger-thumeries-2119",
@@ -5632,6 +6376,41 @@
    "scoreCommune": 46,
    "statut": "nouveau",
    "pourquoi": "SRU 12,6 % pour 20 %, environ 121 LLS manquants, 167 demandes en attente. 157 €/m² de terrain (réf. commune 284,3 €/m²), vendeur pro.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 36,
+   "taux": 12.6,
+   "cible": 20,
+   "manque": 121,
+   "pm2Terrain": 284.3
+  },
+  {
+   "id": "seloger-thumeries-3672",
+   "titre": "Maison 128 m² sur 3 672 m²",
+   "commune": "Thumeries",
+   "insee": "59592",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 3672,
+   "habitable": 128,
+   "prix": 442900,
+   "prixM2": 121,
+   "historiquePrix": [
+    {
+     "date": "2026-11-27",
+     "prix": 442900
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFgtpFOf8DdFBdxnM79RGnnYNahD6jqzXq_VtBIy05VqTMl2V-AC02SURpeD-Z2lIav9S1JAD3N6CQ2NB8rKhpYTn95aIHfqDsnLUBOMG1YqRw",
+   "dateAnnonce": "2026-11-27",
+   "vuLe": "2026-11-30",
+   "score": 56,
+   "scoreCommune": 46,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 12.6 % (cible 20 %), 121 LLS manquants, 167 demandes en attente. 121 €/m² de terrain (réf. commune 284.3 €/m²), vendeur non précisé.",
    "zonage": {
     "statut": "incertain",
     "constructible": "inconnu"
@@ -5785,6 +6564,32 @@
    "url": "https://www.seloger.com/annonce/achat/hauts-de-france/nord-59/wattignies-59139/26NRHRFALHXC",
    "dateAnnonce": "2026-11-25",
    "vuLe": "2026-11-25",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-wingles-2200",
+   "titre": "Maison 340 m² sur 2 200 m²",
+   "commune": "Wingles",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 2200,
+   "habitable": 340,
+   "prix": 480000,
+   "prixM2": 218,
+   "historiquePrix": [
+    {
+     "date": "2026-11-27",
+     "prix": 480000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFgvssUhCExEjkyKLjcBkoJNr4neL1JRYdSJedPArAWV7xRIYML3ryAOjdvOuAFpowyFmfTXWuztOMLxx9u-wehlvHINwYIwKHVP6LX2FO0EEsO",
+   "dateAnnonce": "2026-11-27",
+   "vuLe": "2026-11-30",
    "score": 0,
    "scoreCommune": null,
    "statut": "ecarte",
