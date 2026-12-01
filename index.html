@@ -76,7 +76,8 @@ button.ghost{background:transparent;color:var(--acc)}
 table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;font-size:14px}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;background:var(--chip)}
-td .ac,.e-adr .ac{position:relative}
+[hidden]{display:none!important}
+.e-adr .ac{position:relative}
 td input.a{width:100%;min-width:240px}
 td input.p{width:120px}
 .sug{position:absolute;left:0;right:0;top:100%;z-index:50;background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.15)}
@@ -96,7 +97,6 @@ footer{max-width:1280px;margin:0 auto;padding:8px 16px 32px;color:var(--mute);fo
   <nav class="tabs" aria-label="Vues">
     <a href="#liste" data-v="liste">Fonciers</a>
     <a href="#carte" data-v="carte">Carte</a>
-    <a href="#adresses" data-v="adresses">Adresses</a>
     <a class="ext" href="https://claude.ai/artifact/StKz8YMv1EPLMPTNx9U86d" target="_blank" rel="noopener">Atlas foncier ↗</a>
   </nav>
 </header>
@@ -129,7 +129,6 @@ footer{max-width:1280px;margin:0 auto;padding:8px 16px 32px;color:var(--mute);fo
       <div id="mlist"></div>
     </aside>
   </section>
-  <section id="v-adresses" hidden></section>
 </main>
 <footer>Mise à jour automatique chaque matin à partir des alertes Leboncoin, Bien'ici et SeLoger. Zonage PLU indicatif, à confirmer sur le Géoportail de l'Urbanisme. Les adresses ne sont visibles qu'avec le code équipe.</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -156,7 +155,7 @@ function card(f){
   const h=(f.historiquePrix||[]);const baisse=h.length>1&&h[h.length-1].prix<h[0].prix;
   const autres=(f.autresAnnonces||[]).map((u,i)=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">Autre annonce ${i+1}</a>`).join("");
   const a=ADR.get(f.id);const p=pos(f);
-  return `<article class="card">
+  return `<article class="card" id="card-${esc(f.id)}">
   <div class="top"><div class="com">${esc(f.commune)} <small>${f.rang?"rang "+f.rang+" · ":""}${esc(f.dep)}</small></div><div class="score" title="Score /100">${f.score??"–"}</div></div>
   <div class="titre">${esc(f.titre)}</div>
   <div class="kv"><div><b>${f.surface==null?"n.c.":fmt(f.surface)+" m²"}</b><span>terrain</span></div><div><b>${fmt(f.prix)} €</b><span>prix</span></div><div><b>${fmt(f.prixM2)}</b><span>€/m² terrain${f.pm2Terrain?" (réf. "+fmt(f.pm2Terrain)+")":""}</span></div></div>
@@ -238,7 +237,7 @@ function initMap(){
 function popup(f){const a=ADR.get(f.id),p=pos(f);
   const loc={exact:"Adresse renseignée",parcelle:"Parcelle probable"+(f.zonage&&f.zonage.zone?" · zone "+esc(f.zonage.zone):""),approx:"Position approximative (centre de la commune)"}[p.k];
   const gp=`https://www.geoportail-urbanisme.gouv.fr/map/#tile=1&lon=${p.ll[1]}&lat=${p.ll[0]}&zoom=17`;
-  return `<b>${esc(f.commune)}</b> · ${esc(f.titre)}<br>${f.surface?fmt(f.surface)+" m² · ":""}${fmt(f.prix)} € · score ${f.score??"–"}<br><span style="color:${COL[f.statut]}">${LIB[f.statut]||""}</span> · ${loc}${a&&a.adresse?"<br>📍 "+esc(a.adresse):""}<br><a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener">Annonce</a> · <a href="${esc(gp)}" target="_blank" rel="noopener">PLU (Géoportail)</a>${EDIT?` · <a href="#adresses" data-adr="${esc(f.id)}">Adresse</a>`:""}`}
+  return `<b>${esc(f.commune)}</b> · ${esc(f.titre)}<br>${f.surface?fmt(f.surface)+" m² · ":""}${fmt(f.prix)} € · score ${f.score??"–"}<br><span style="color:${COL[f.statut]}">${LIB[f.statut]||""}</span> · ${loc}${a&&a.adresse?"<br>📍 "+esc(a.adresse):""}<br><a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener">Annonce</a> · <a href="${esc(gp)}" target="_blank" rel="noopener">PLU (Géoportail)</a>${EDIT?` · <a href="#liste" data-fiche="${esc(f.id)}">${a&&a.adresse?"Modifier l'adresse":"Renseigner l'adresse"}</a>`:""}`}
 function drawMarkers(){if(!MAP)return;MK.clearLayers();MARK={};
   const l=filtered();const pts=[];
   for(const f of l){const p=pos(f);if(!p)continue;
@@ -252,16 +251,6 @@ function voir(id){location.hash="carte";setTimeout(()=>{const m=MARK[id];if(m){c
 
 /* ---------- adresses ---------- */
 let SUGT=null;
-function renderAdresses(){const el=document.getElementById("v-adresses");
-  if(!EDIT){el.innerHTML='<div class="lock">Saisissez votre prénom et le code équipe en haut de page pour renseigner les adresses. Elles restent réservées à l\'équipe et servent à placer précisément les fonciers sur la carte.</div>';return}
-  const l=filtered();
-  el.innerHTML=`<p class="sub" style="margin-top:0">Quand l'adresse exacte d'un bien est connue (visite, agent, vendeur), saisissez-la : choisissez une proposition de la Base Adresse Nationale pour placer le point sur la carte. La parcelle (ex. AB 123) est facultative.</p>
-  <div class="tbl"><table><thead><tr><th>Foncier</th><th>Adresse</th><th>Parcelle</th><th></th></tr></thead><tbody>${l.map(f=>{const a=ADR.get(f.id)||{};
-    return `<tr data-id="${esc(f.id)}" id="adr-${esc(f.id)}"><td><b>${esc(f.commune)}</b> <small style="color:var(--mute)">${esc(f.dep)}</small><br><small>${esc(f.titre)} · ${fmt(f.prix)} €</small><br><small class="s-${esc(f.statut)}">${LIB[f.statut]||""}</small></td>
-    <td><div class="ac"><input class="a" value="${esc(a.adresse||"")}" placeholder="N°, rue, ${esc(f.commune)}" data-lat="${a.lat??""}" data-lon="${a.lon??""}" autocomplete="off"><div class="sug" hidden></div></div><small class="geo" style="color:var(--mute)">${a.lat!=null?"Point placé sur la carte":"Pas encore placé"}${a.par?" · par "+esc(a.par):""}</small></td>
-    <td><input class="p" value="${esc(a.parcelle||"")}" placeholder="AB 123"></td>
-    <td><button class="a-save">Enregistrer</button><div class="a-msg" style="font-size:12px"></div></td></tr>`}).join("")}</tbody></table></div>`;
-}
 async function suggest(inp){const tr=inp.closest("[data-id]"),f=DATA.find(x=>x.id===tr.dataset.id),box=inp.nextElementSibling,q=inp.value.trim();
   inp.dataset.lat="";inp.dataset.lon="";tr.querySelector(".geo").textContent="Choisissez une proposition pour placer le point";
   if(q.length<4){box.hidden=true;return}
@@ -274,7 +263,9 @@ async function saveAdr(tr){const id=tr.dataset.id,inp=tr.querySelector("input.a"
   msg.className="a-msg";msg.textContent="Enregistrement…";
   try{const r=await rpc("maj_adresse",{code:CODE,p_id:id,p_adresse:inp.value.trim(),p_lat:lat,p_lon:lon,p_parcelle:par,p_par:USER});ADR.set(id,r)}
   catch(e){msg.className="a-msg err";msg.textContent="Échec : "+e.message;return}
-  msg.className="a-msg saved";msg.textContent=lat!=null?"Enregistré, point placé":"Enregistré (sans point sur la carte)";stats()}
+  const f=DATA.find(x=>x.id===id),el=document.getElementById("card-"+id);
+  if(f&&el){el.outerHTML=card(f);const m=document.querySelector("#card-"+CSS.escape(id)+" .a-msg");if(m){m.className="a-msg saved";m.textContent=lat!=null?"Enregistré, point placé sur la carte":"Enregistré (choisissez une proposition pour placer le point)"}}
+  if(MAP)drawMarkers();stats()}
 document.addEventListener("input",e=>{if(e.target.matches("input.a")){clearTimeout(SUGT);const t=e.target;SUGT=setTimeout(()=>suggest(t),250)}});
 document.addEventListener("click",e=>{
   const s=e.target.closest(".sug button");if(s){const box=s.parentElement,x=box._f[+s.dataset.i],inp=box.previousElementSibling;
@@ -284,20 +275,19 @@ document.addEventListener("click",e=>{
   const b=e.target.closest(".e-save");if(b){save(b.closest(".edit"));return}
   const a=e.target.closest(".a-save");if(a){saveAdr(a.closest("[data-id]"));return}
   const v=e.target.closest("[data-voir]");if(v){voir(v.dataset.voir);return}
-  const d=e.target.closest("[data-adr]");if(d){e.preventDefault();const id=d.dataset.adr;location.hash="adresses";
-    setTimeout(()=>{const tr=document.getElementById("adr-"+id);if(tr){tr.scrollIntoView({block:"center"});tr.querySelector("input.a").focus()}},80)}
+  const d=e.target.closest("[data-fiche]");if(d){e.preventDefault();const id=d.dataset.fiche;location.hash="liste";
+    setTimeout(()=>{const c=document.getElementById("card-"+id);if(c){c.scrollIntoView({block:"center"});const i=c.querySelector("input.a");if(i)i.focus()}},120)}
 });
 
 /* ---------- vues ---------- */
-function show(){VIEW=(location.hash.slice(1)||"liste");if(!["liste","carte","adresses"].includes(VIEW))VIEW="liste";
-  for(const v of ["liste","carte","adresses"])document.getElementById("v-"+v).hidden=v!==VIEW;
+function show(){VIEW=(location.hash.slice(1)||"liste");if(!["liste","carte"].includes(VIEW))VIEW="liste";
+  for(const v of ["liste","carte"])document.getElementById("v-"+v).hidden=v!==VIEW;
   document.querySelectorAll("nav.tabs a[data-v]").forEach(a=>a.setAttribute("aria-current",a.dataset.v===VIEW?"page":"false"));
   refresh()}
 let fitted=false;
 function refresh(){stats();
   if(VIEW==="liste")renderListe();
-  else if(VIEW==="carte"){initMap();MAP.invalidateSize();const pts=drawMarkers();if(!fitted&&pts.length){MAP.fitBounds(pts,{padding:[30,30],maxZoom:12});fitted=true}}
-  else renderAdresses()}
+  else if(VIEW==="carte"){initMap();MAP.invalidateSize();const pts=drawMarkers();if(!fitted&&pts.length){MAP.fitBounds(pts,{padding:[30,30],maxZoom:12});fitted=true}}}
 window.addEventListener("hashchange",show);
 ["q","dep","st","tri"].forEach(i=>document.getElementById(i).addEventListener("input",refresh));
 Promise.all([fetch("data.json?"+Date.now()).then(r=>r.json()),fetch("communes.geojson").then(r=>r.json()).catch(()=>null)]).then(([d,g])=>{
