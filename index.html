@@ -117,7 +117,7 @@ footer{max-width:1280px;margin:0 auto;padding:8px 16px 32px;color:var(--mute);fo
         <div class="row"><i style="background:#c98a1a"></i>À étudier</div>
         <div class="row"><i style="background:#2e7d4f"></i>À travailler</div>
         <div class="row"><i style="background:#a33a3a"></i>Écarté</div>
-        <div class="row"><i style="background:#888;border:3px solid #111"></i>Adresse renseignée par l'équipe</div>
+        <div class="row"><i style="background:#888;border:3px solid #111"></i>Adresse ou parcelle renseignée par l'équipe</div>
         <div class="row"><i style="background:#888"></i>Parcelle probable (cadastre)</div>
         <div class="row"><i style="background:#888;opacity:.6;border:2px dashed #fff"></i>Position approximative (centre de la commune)</div>
         <b style="display:block;margin-top:8px">Communes cibles SRU (score /100)</b>
@@ -161,7 +161,7 @@ function card(f){
   <div class="kv"><div><b>${f.surface==null?"n.c.":fmt(f.surface)+" m²"}</b><span>terrain</span></div><div><b>${fmt(f.prix)} €</b><span>prix</span></div><div><b>${fmt(f.prixM2)}</b><span>€/m² terrain${f.pm2Terrain?" (réf. "+fmt(f.pm2Terrain)+")":""}</span></div></div>
   <div class="chips"><span class="chip s-${esc(f.statut)}">${LIB[f.statut]||esc(f.statut)}</span>${zonage(f.zonage)}<span class="chip">${esc(f.source)}</span><span class="chip">vu le ${esc((f.dateAnnonce||"").split("-").reverse().join("/"))}</span></div>
   ${baisse?`<div class="hist">Baisse de prix : ${fmt(h[0].prix)} → ${fmt(h[h.length-1].prix)} €</div>`:""}
-  ${a&&a.adresse?`<div class="adr">📍 ${esc(a.adresse)}${a.parcelle?" · parcelle "+esc(a.parcelle):""}</div>`:""}
+  ${a&&(a.adresse||a.parcelle)?`<div class="adr">📍 ${esc(a.adresse||"")}${a.adresse&&a.parcelle?" · ":""}${a.parcelle?"parcelle "+esc(a.parcelle):""}</div>`:""}
   <div class="why">${esc(f.pourquoi)}</div>
   ${EDIT?editBlock(f):""}
   <div class="links"><a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener">Voir l'annonce</a>${autres}${p?`<button class="lk" data-voir="${esc(f.id)}">Voir sur la carte</button>`:""}</div>
@@ -173,8 +173,8 @@ function editBlock(f){
   return `<div class="edit" data-id="${esc(f.id)}"><select class="e-st">${opts}</select>
   <div class="e-adr"><label for="ea-${esc(f.id)}">Adresse du terrain (si l'agence ou le vendeur la communique)</label>
   <div class="ac"><input class="a" id="ea-${esc(f.id)}" value="${esc(a.adresse||"")}" placeholder="N°, rue, ${esc(f.commune)}" data-lat="${a.lat??""}" data-lon="${a.lon??""}" autocomplete="off"><div class="sug" hidden></div></div>
-  <div class="r"><input class="p" value="${esc(a.parcelle||"")}" placeholder="Parcelle AB 123" aria-label="Parcelle"><button type="button" class="a-save ghost">Enregistrer l'adresse</button><span class="a-msg" style="font-size:12px"></span></div>
-  <small class="geo">${a.lat!=null?"Point placé sur la carte":"Choisissez une proposition pour placer le point sur la carte"}${a.par?" · par "+esc(a.par):""}</small></div>
+  <div class="r"><input class="p" value="${esc(a.parcelle||"")}" placeholder="Parcelle AB 123 (ou AB 12, AB 13)" aria-label="Référence cadastrale" title="Section et numéro, ex. AB 123 ; préfixe de commune déléguée accepté : 123 AB 45 ; plusieurs parcelles séparées par une virgule"><button type="button" class="a-save ghost">Enregistrer</button><span class="a-msg" style="font-size:12px"></span></div>
+  <small class="geo">${a.lat!=null?(a.parcelle?"Point placé sur la parcelle":"Point placé sur la carte"):"Choisissez une adresse proposée ou saisissez la référence cadastrale pour placer le point"}${a.par?" · par "+esc(a.par):""}</small></div>
   <textarea class="e-note" placeholder="Note (visible de l'équipe)">${esc(f.note||"")}</textarea>
   <div><button class="e-save">Enregistrer</button> <span class="e-msg"></span>${f.par?`<span class="e-msg"> modifié par ${esc(f.par)}</span>`:""}</div></div>`}
 async function save(box){
@@ -191,6 +191,8 @@ async function connect(code,nom){
   CODE=code;USER=nom;EDIT=true;ls.set("vf_code",code);ls.set("vf_nom",nom);
   const m=new Map(rows.map(r=>[r.id,r]));DATA.forEach(f=>{const r=m.get(f.id);if(r){f.statut=r.statut;f.note=r.note;f.par=r.par}});
   try{const a=await rpc("lire_adresses",{code});ADR=new Map((a||[]).map(r=>[r.id,r]))}catch(e){}
+  for(const [id,r] of ADR){if(r.parcelle&&r.lat==null){const f=DATA.find(x=>x.id===id);if(!f)continue;
+    placerParcelle(f,r.parcelle).then(c=>{if(c){r.lat=c.lat;r.lon=c.lon;if(MAP)drawMarkers()}}).catch(()=>{})}}
 }
 function authBar(err){
   const el=document.getElementById("auth");
@@ -235,7 +237,7 @@ function initMap(){
   L.control.scale({imperial:false}).addTo(MAP);
 }
 function popup(f){const a=ADR.get(f.id),p=pos(f);
-  const loc={exact:"Adresse renseignée",parcelle:"Parcelle probable"+(f.zonage&&f.zonage.zone?" · zone "+esc(f.zonage.zone):""),approx:"Position approximative (centre de la commune)"}[p.k];
+  const loc={exact:(a&&a.parcelle?"Parcelle "+esc(a.parcelle)+" (cadastre)":"Adresse renseignée"),parcelle:"Parcelle probable"+(f.zonage&&f.zonage.zone?" · zone "+esc(f.zonage.zone):""),approx:"Position approximative (centre de la commune)"}[p.k];
   const gp=`https://www.geoportail-urbanisme.gouv.fr/map/#tile=1&lon=${p.ll[1]}&lat=${p.ll[0]}&zoom=17`;
   return `<b>${esc(f.commune)}</b> · ${esc(f.titre)}<br>${f.surface?fmt(f.surface)+" m² · ":""}${fmt(f.prix)} € · score ${f.score??"–"}<br><span style="color:${COL[f.statut]}">${LIB[f.statut]||""}</span> · ${loc}${a&&a.adresse?"<br>📍 "+esc(a.adresse):""}<br><a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener">Annonce</a> · <a href="${esc(gp)}" target="_blank" rel="noopener">PLU (Géoportail)</a>${EDIT?` · <a href="#liste" data-fiche="${esc(f.id)}">${a&&a.adresse?"Modifier l'adresse":"Renseigner l'adresse"}</a>`:""}`}
 function drawMarkers(){if(!MAP)return;MK.clearLayers();MARK={};
@@ -249,22 +251,49 @@ function drawMarkers(){if(!MAP)return;MK.clearLayers();MARK={};
   return pts}
 function voir(id){location.hash="carte";setTimeout(()=>{const m=MARK[id];if(m){const f=DATA.find(x=>x.id===id),p=f&&pos(f);MAP.setView(m.getLatLng(),p&&p.k==="approx"?13:17);m.openPopup()}},120)}
 
+
+/* ---------- cadastre : référence -> point au centre de la parcelle (API Carto IGN) ---------- */
+const INSEE_CACHE={};
+async function inseeDe(f){if(f.insee)return f.insee;const k=f.commune+"|"+f.dep;if(k in INSEE_CACHE)return INSEE_CACHE[k];
+  try{const j=await (await fetch(`https://geo.api.gouv.fr/communes?nom=${encodeURIComponent(f.commune)}&codeDepartement=${encodeURIComponent(f.dep)}&fields=code&limit=1`)).json();return INSEE_CACHE[k]=(j[0]||{}).code||null}catch(e){return null}}
+function lireRefs(txt){
+  return String(txt||"").toUpperCase().replace(/PARCELLES?|SECTION|N°|NO\b/g," ").split(/[,;\/+&]|\bET\b/).map(t=>t.replace(/[\s.\-_]+/g,"")).filter(Boolean).map(t=>{
+    const m=t.match(/^(\d{3})?([0-9]?[A-Z]{1,2})0*(\d{1,4})$/);if(!m)return {err:t};
+    let sec=m[2];if(sec.length===1)sec="0"+sec;return {prefixe:m[1]||null,section:sec.slice(-2),numero:m[3].padStart(4,"0")}})}
+function centreGeom(g){let best=null,ba=0;const polys=g.type==="Polygon"?[g.coordinates]:g.coordinates;
+  for(const poly of polys){const r=poly[0];let a=0,cx=0,cy=0;for(let i=0,j=r.length-1;i<r.length;j=i++){const c=r[j][0]*r[i][1]-r[i][0]*r[j][1];a+=c;cx+=(r[j][0]+r[i][0])*c;cy+=(r[j][1]+r[i][1])*c}
+    if(Math.abs(a)>ba){ba=Math.abs(a);best=a?[cy/(3*a),cx/(3*a)]:[r[0][1],r[0][0]]}}return best}
+async function placerParcelle(f,txt){
+  const refs=lireRefs(txt);if(!refs.length)return null;
+  const bad=refs.find(r=>r.err);if(bad)throw new Error(`référence « ${bad.err} » non comprise (format attendu : AB 123)`);
+  const insee=await inseeDe(f);if(!insee)throw new Error("commune introuvable, point non placé");
+  const pts=[];
+  for(const r of refs){let u=`https://apicarto.ign.fr/api/cadastre/parcelle?code_insee=${insee}&section=${r.section}&numero=${r.numero}`;if(r.prefixe)u+=`&com_abs=${r.prefixe}`;
+    let j;try{j=await (await fetch(u)).json()}catch(e){throw new Error("cadastre IGN injoignable, réessayez")}
+    const ft=(j.features||[])[0];if(!ft)throw new Error(`parcelle ${r.prefixe?r.prefixe+" ":""}${r.section} ${+r.numero} introuvable à ${f.commune}`);
+    pts.push(centreGeom(ft.geometry))}
+  return {lat:+(pts.reduce((s,p)=>s+p[0],0)/pts.length).toFixed(6),lon:+(pts.reduce((s,p)=>s+p[1],0)/pts.length).toFixed(6)}}
+
 /* ---------- adresses ---------- */
 let SUGT=null;
 async function suggest(inp){const tr=inp.closest("[data-id]"),f=DATA.find(x=>x.id===tr.dataset.id),box=inp.nextElementSibling,q=inp.value.trim();
-  inp.dataset.lat="";inp.dataset.lon="";tr.querySelector(".geo").textContent="Choisissez une proposition pour placer le point";
+  inp.dataset.lat="";inp.dataset.lon="";tr.querySelector(".geo").textContent="Choisissez une adresse proposée ou saisissez la référence cadastrale pour placer le point";
   if(q.length<4){box.hidden=true;return}
   try{const u=`https://api-adresse.data.gouv.fr/search/?q=${encodeURIComponent(q)}&limit=6${f&&f.insee?"&citycode="+f.insee:""}`;
     const j=await (await fetch(u)).json();const fs=(j.features||[]);
     box.innerHTML=fs.map((x,i)=>`<button type="button" data-i="${i}">${esc(x.properties.label)}</button>`).join("")||'<div style="padding:6px 10px;color:var(--mute)">Aucune adresse trouvée dans la commune</div>';
     box.hidden=false;box._f=fs}catch(e){box.hidden=true}}
 async function saveAdr(tr){const id=tr.dataset.id,inp=tr.querySelector("input.a"),par=tr.querySelector("input.p").value.trim(),msg=tr.querySelector(".a-msg");
-  const lat=inp.dataset.lat?+inp.dataset.lat:null,lon=inp.dataset.lon?+inp.dataset.lon:null;
+  let lat=inp.dataset.lat?+inp.dataset.lat:null,lon=inp.dataset.lon?+inp.dataset.lon:null,surParcelle=false;
+  const f0=DATA.find(x=>x.id===id);
+  if(par&&f0){msg.className="a-msg";msg.textContent="Recherche de la parcelle au cadastre…";
+    try{const c=await placerParcelle(f0,par);if(c){lat=c.lat;lon=c.lon;surParcelle=true}}
+    catch(e){msg.className="a-msg err";msg.textContent="Non enregistré : "+e.message+". Corrigez la référence ou videz le champ parcelle.";return}}
   msg.className="a-msg";msg.textContent="Enregistrement…";
   try{const r=await rpc("maj_adresse",{code:CODE,p_id:id,p_adresse:inp.value.trim(),p_lat:lat,p_lon:lon,p_parcelle:par,p_par:USER});ADR.set(id,r)}
   catch(e){msg.className="a-msg err";msg.textContent="Échec : "+e.message;return}
   const f=DATA.find(x=>x.id===id),el=document.getElementById("card-"+id);
-  if(f&&el){el.outerHTML=card(f);const m=document.querySelector("#card-"+CSS.escape(id)+" .a-msg");if(m){m.className="a-msg saved";m.textContent=lat!=null?"Enregistré, point placé sur la carte":"Enregistré (choisissez une proposition pour placer le point)"}}
+  if(f&&el){el.outerHTML=card(f);const m=document.querySelector("#card-"+CSS.escape(id)+" .a-msg");if(m){m.className="a-msg saved";m.textContent=surParcelle?"Enregistré, point placé sur la parcelle":(lat!=null?"Enregistré, point placé sur la carte":"Enregistré (choisissez une adresse proposée ou saisissez la parcelle pour placer le point)")}}
   if(MAP)drawMarkers();stats()}
 document.addEventListener("input",e=>{if(e.target.matches("input.a")){clearTimeout(SUGT);const t=e.target;SUGT=setTimeout(()=>suggest(t),250)}});
 document.addEventListener("click",e=>{
