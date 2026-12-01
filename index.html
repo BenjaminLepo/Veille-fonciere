@@ -52,6 +52,12 @@ button{font:inherit;cursor:pointer;border-radius:8px;padding:7px 12px;border:1px
 button.ghost{background:transparent;color:var(--acc)}
 .edit{display:flex;flex-direction:column;gap:6px;border-top:1px dashed var(--line);padding-top:8px}
 .edit textarea{min-height:52px;resize:vertical;font-size:14px}
+.e-adr{display:grid;gap:5px;background:var(--chip);border-radius:8px;padding:8px 10px}
+.e-adr label{font-size:12px;font-weight:600;color:var(--mute)}
+.e-adr .r{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.e-adr input.a{width:100%}
+.e-adr input.p{width:140px}
+.e-adr small{font-size:12px;color:var(--mute)}
 .saved{font-size:12px;color:var(--ok)}.err{color:var(--bad)}
 /* carte */
 #v-carte{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:12px;height:calc(100vh - 150px);min-height:520px}
@@ -70,7 +76,7 @@ button.ghost{background:transparent;color:var(--acc)}
 table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;font-size:14px}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;background:var(--chip)}
-td .ac{position:relative}
+td .ac,.e-adr .ac{position:relative}
 td input.a{width:100%;min-width:240px}
 td input.p{width:120px}
 .sug{position:absolute;left:0;right:0;top:100%;z-index:50;background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.15)}
@@ -125,7 +131,7 @@ footer{max-width:1280px;margin:0 auto;padding:8px 16px 32px;color:var(--mute);fo
   </section>
   <section id="v-adresses" hidden></section>
 </main>
-<footer>Mise à jour automatique chaque lundi à partir des alertes Leboncoin, Bien'ici et SeLoger. Zonage PLU indicatif, à confirmer sur le Géoportail de l'Urbanisme. Les adresses ne sont visibles qu'avec le code équipe.</footer>
+<footer>Mise à jour automatique chaque matin à partir des alertes Leboncoin, Bien'ici et SeLoger. Zonage PLU indicatif, à confirmer sur le Géoportail de l'Urbanisme. Les adresses ne sont visibles qu'avec le code équipe.</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 const SUPABASE_URL="https://yfzejzxdaujnvuzxcqvp.supabase.co";
@@ -159,11 +165,17 @@ function card(f){
   ${a&&a.adresse?`<div class="adr">📍 ${esc(a.adresse)}${a.parcelle?" · parcelle "+esc(a.parcelle):""}</div>`:""}
   <div class="why">${esc(f.pourquoi)}</div>
   ${EDIT?editBlock(f):""}
-  <div class="links"><a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener">Voir l'annonce</a>${autres}${p?`<button class="lk" data-voir="${esc(f.id)}">Voir sur la carte</button>`:""}${EDIT?`<button class="lk" data-adr="${esc(f.id)}">${a&&a.adresse?"Modifier l'adresse":"Renseigner l'adresse"}</button>`:""}</div>
+  <div class="links"><a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener">Voir l'annonce</a>${autres}${p?`<button class="lk" data-voir="${esc(f.id)}">Voir sur la carte</button>`:""}</div>
+  ${!EDIT?`<div class="adr" style="color:var(--mute)">Adresse : saisissez votre prénom et le code équipe en haut de page pour la renseigner.</div>`:""}
   </article>`}
 function editBlock(f){
   const opts=Object.entries(LIB).map(([k,v])=>`<option value="${k}"${k===f.statut?" selected":""}>${v}</option>`).join("");
+  const a=ADR.get(f.id)||{};
   return `<div class="edit" data-id="${esc(f.id)}"><select class="e-st">${opts}</select>
+  <div class="e-adr"><label for="ea-${esc(f.id)}">Adresse du terrain (si l'agence ou le vendeur la communique)</label>
+  <div class="ac"><input class="a" id="ea-${esc(f.id)}" value="${esc(a.adresse||"")}" placeholder="N°, rue, ${esc(f.commune)}" data-lat="${a.lat??""}" data-lon="${a.lon??""}" autocomplete="off"><div class="sug" hidden></div></div>
+  <div class="r"><input class="p" value="${esc(a.parcelle||"")}" placeholder="Parcelle AB 123" aria-label="Parcelle"><button type="button" class="a-save ghost">Enregistrer l'adresse</button><span class="a-msg" style="font-size:12px"></span></div>
+  <small class="geo">${a.lat!=null?"Point placé sur la carte":"Choisissez une proposition pour placer le point sur la carte"}${a.par?" · par "+esc(a.par):""}</small></div>
   <textarea class="e-note" placeholder="Note (visible de l'équipe)">${esc(f.note||"")}</textarea>
   <div><button class="e-save">Enregistrer</button> <span class="e-msg"></span>${f.par?`<span class="e-msg"> modifié par ${esc(f.par)}</span>`:""}</div></div>`}
 async function save(box){
@@ -250,7 +262,7 @@ function renderAdresses(){const el=document.getElementById("v-adresses");
     <td><input class="p" value="${esc(a.parcelle||"")}" placeholder="AB 123"></td>
     <td><button class="a-save">Enregistrer</button><div class="a-msg" style="font-size:12px"></div></td></tr>`}).join("")}</tbody></table></div>`;
 }
-async function suggest(inp){const tr=inp.closest("tr"),f=DATA.find(x=>x.id===tr.dataset.id),box=inp.nextElementSibling,q=inp.value.trim();
+async function suggest(inp){const tr=inp.closest("[data-id]"),f=DATA.find(x=>x.id===tr.dataset.id),box=inp.nextElementSibling,q=inp.value.trim();
   inp.dataset.lat="";inp.dataset.lon="";tr.querySelector(".geo").textContent="Choisissez une proposition pour placer le point";
   if(q.length<4){box.hidden=true;return}
   try{const u=`https://api-adresse.data.gouv.fr/search/?q=${encodeURIComponent(q)}&limit=6${f&&f.insee?"&citycode="+f.insee:""}`;
@@ -263,14 +275,14 @@ async function saveAdr(tr){const id=tr.dataset.id,inp=tr.querySelector("input.a"
   try{const r=await rpc("maj_adresse",{code:CODE,p_id:id,p_adresse:inp.value.trim(),p_lat:lat,p_lon:lon,p_parcelle:par,p_par:USER});ADR.set(id,r)}
   catch(e){msg.className="a-msg err";msg.textContent="Échec : "+e.message;return}
   msg.className="a-msg saved";msg.textContent=lat!=null?"Enregistré, point placé":"Enregistré (sans point sur la carte)";stats()}
-document.addEventListener("input",e=>{if(e.target.matches("#v-adresses input.a")){clearTimeout(SUGT);const t=e.target;SUGT=setTimeout(()=>suggest(t),250)}});
+document.addEventListener("input",e=>{if(e.target.matches("input.a")){clearTimeout(SUGT);const t=e.target;SUGT=setTimeout(()=>suggest(t),250)}});
 document.addEventListener("click",e=>{
   const s=e.target.closest(".sug button");if(s){const box=s.parentElement,x=box._f[+s.dataset.i],inp=box.previousElementSibling;
     inp.value=x.properties.label;inp.dataset.lat=x.geometry.coordinates[1];inp.dataset.lon=x.geometry.coordinates[0];box.hidden=true;
-    inp.closest("tr").querySelector(".geo").textContent="Point prêt : enregistrez";return}
+    inp.closest("[data-id]").querySelector(".geo").textContent="Point prêt : enregistrez";return}
   if(!e.target.closest(".ac"))document.querySelectorAll(".sug").forEach(b=>b.hidden=true);
   const b=e.target.closest(".e-save");if(b){save(b.closest(".edit"));return}
-  const a=e.target.closest(".a-save");if(a){saveAdr(a.closest("tr"));return}
+  const a=e.target.closest(".a-save");if(a){saveAdr(a.closest("[data-id]"));return}
   const v=e.target.closest("[data-voir]");if(v){voir(v.dataset.voir);return}
   const d=e.target.closest("[data-adr]");if(d){e.preventDefault();const id=d.dataset.adr;location.hash="adresses";
     setTimeout(()=>{const tr=document.getElementById("adr-"+id);if(tr){tr.scrollIntoView({block:"center"});tr.querySelector("input.a").focus()}},80)}

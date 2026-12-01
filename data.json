@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T07:55",
+ "maj": "2026-12-01T09:04",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -202,7 +202,7 @@
    "vuLe": "2026-11-26",
    "score": 27,
    "scoreCommune": 44.6,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 16,4 % pour 20 %, environ 71 LLS manquants, 144 demandes en attente. Surface du terrain non indiquée (alerte ≥ 2 000 m²), vendeur pro.",
    "zonage": {
     "statut": "introuvable",
@@ -340,7 +340,8 @@
     "https://www.bienici.com/annonce/entities-1039527-3849822",
     "https://www.bienici.com/annonce/entities-1039527-3849823",
     "https://www.leboncoin.fr/vi/3301928126.htm",
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTcc5UJvD8swH3xpDrm30CExc-R9id9KJDy6wvbQa4qbWFnaNjjHM17x1V_oMEDuDRtFS_JJXGPkFm8jibwZ3wwHE3DY-llN_0XtLxJmNazJo"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTcc5UJvD8swH3xpDrm30CExc-R9id9KJDy6wvbQa4qbWFnaNjjHM17x1V_oMEDuDRtFS_JJXGPkFm8jibwZ3wwHE3DY-llN_0XtLxJmNazJo",
+    "https://www.bienici.com/annonce/citya-1-981-NDF-ORC-44207"
    ],
    "dateAnnonce": "2026-11-02",
    "vuLe": "2026-11-02",
@@ -505,7 +506,7 @@
    "vuLe": "2026-11-30",
    "score": 55,
    "scoreCommune": 40.7,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 19.1 % (cible 20 %), 22 LLS manquants, 192 demandes en attente. 64 €/m² de terrain (réf. commune 205.1 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -697,7 +698,7 @@
    "vuLe": "2026-11-30",
    "score": 34,
    "scoreCommune": 57.2,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 11.6 % (cible 20 %), 173 LLS manquants, 100 demandes en attente. Surface de terrain non précisée, vendeur pro.",
    "zonage": {
     "statut": "introuvable",
@@ -809,7 +810,7 @@
    "vuLe": "2026-11-30",
    "score": 76,
    "scoreCommune": 59.7,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU non renseigné (cible 20 %), 369 demandes en attente. 8 €/m² de terrain (réf. commune 64.7 €/m²), vendeur particulier.",
    "zonage": {
     "statut": "incertain",
@@ -1114,7 +1115,8 @@
    "manque": 53,
    "pm2Terrain": 89.1,
    "autresAnnonces": [
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFh8WnWWEMv488zfSTmD-vdW7y7k1UMWox8DLt4DDksTFW0HtC5QWwxCpb6i0RVXkKWzyjwR8wp5ORymmP_k_c5zSPXnfLS3FMUTvY6vfpMzw"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFh8WnWWEMv488zfSTmD-vdW7y7k1UMWox8DLt4DDksTFW0HtC5QWwxCpb6i0RVXkKWzyjwR8wp5ORymmP_k_c5zSPXnfLS3FMUTvY6vfpMzw",
+    "https://www.leboncoin.fr/vi/3150823374.htm"
    ]
   },
   {
@@ -1441,7 +1443,7 @@
    "vuLe": "2026-11-30",
    "score": 47,
    "scoreCommune": 61.2,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 19.2 % (cible 25 %), 232 LLS manquants, 407 demandes en attente. 442 €/m² de terrain (réf. commune 306 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -1912,7 +1914,7 @@
    "vuLe": "2026-11-16",
    "score": 66,
    "scoreCommune": 44.2,
-   "statut": "contacte",
+   "statut": "ecarte",
    "pourquoi": "SRU 21 % pour 20 %, environ 0 LLS manquants, 274 demandes en attente. 84 €/m² de terrain (réf. commune 130,5 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -2368,7 +2370,7 @@
    "vuLe": "2026-11-26",
    "score": 56,
    "scoreCommune": 40.7,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 19,1 % pour 20 %, environ 22 LLS manquants, 192 demandes en attente. 95 €/m² de terrain (réf. commune 205,1 €/m²), vendeur pro.",
    "zonage": {
     "statut": "introuvable",
@@ -2403,7 +2405,7 @@
    "vuLe": "2026-11-26",
    "score": 52,
    "scoreCommune": 61.2,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 19,2 % pour 25 %, environ 232 LLS manquants, 407 demandes en attente. 286 €/m² de terrain (réf. commune 306,0 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -2438,7 +2440,7 @@
    "vuLe": "2026-11-26",
    "score": 60,
    "scoreCommune": 59.7,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU non renseigné (cible 20 %), 369 demandes en attente. 187 €/m² de terrain (réf. commune 64,7 €/m²), vendeur pro. Proche de lbc-3299283191 (même commune, prix voisin, surface différente) : peut-être le même bien.",
    "zonage": {
     "statut": "incertain",
@@ -2473,7 +2475,7 @@
    "vuLe": "2026-11-30",
    "score": 23,
    "scoreCommune": 37.5,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Zone A/N probable. Taux SRU 22.2 % (cible 20 %) — objectif SRU atteint, 583 demandes en attente. 91 €/m² de terrain (réf. commune 196.7 €/m²), vendeur pro.",
    "zonage": {
     "statut": "probable",
@@ -4118,7 +4120,9 @@
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFUKwWrJ0EisTKlCav1JMXeqaSOT_GQN94Gcv5uEOMjtZo_HtPxV_RjpDl5jB98oB1RVDAXc2i4YjQICe_43dmLEPsbzt_nI6iJyhmL-lV4Ow",
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFSrUrFNbtsdEE9rIvVNPUg1log8X76WXT6KyUYp_kwIiHQF7skDFyDrmzMV4CBAGk6xI9fspN08R9sfVypYVotMvLU0FGMiyneda0KheAMb52O",
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFSnbDCJ5pF5rXQIAK0ktiN1kp9azem6x6j_2aeWEdMIGgxqsOzxLBIOlNhLiK6y4NR8QvYA0uJKvOaR_jkyJ5SQnSXUR84gucyl58Dz20vpRXp",
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFK-oetDM7HjCBjSYlfOOv4RH3zd285DAvRFI8L6JrXMOA6KG-eMhdUNBREtEkAEJ9SMCt_sX27duL1FpB0z-fkc3uX_8FB5WvQRhtPwYN-Mmc"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFK-oetDM7HjCBjSYlfOOv4RH3zd285DAvRFI8L6JrXMOA6KG-eMhdUNBREtEkAEJ9SMCt_sX27duL1FpB0z-fkc3uX_8FB5WvQRhtPwYN-Mmc",
+    "https://www.leboncoin.fr/vi/3320610578.htm",
+    "https://www.bienici.com/annonce/ubiflow-neuf-563782100"
    ],
    "dateAnnonce": "2026-11-14",
    "vuLe": "2026-11-16",
@@ -4192,7 +4196,8 @@
    "url": "https://www.leboncoin.fr/vi/3311771855.htm",
    "autresAnnonces": [
     "https://www.leboncoin.fr/vi/3312360434.htm",
-    "https://www.leboncoin.fr/vi/3316208956.htm"
+    "https://www.leboncoin.fr/vi/3316208956.htm",
+    "https://www.leboncoin.fr/vi/3320631315.htm"
    ],
    "dateAnnonce": "2026-11-18",
    "vuLe": "2026-11-23",
@@ -4389,7 +4394,7 @@
    "vuLe": "2026-11-25",
    "score": 35,
    "scoreCommune": 35.3,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Zone A/N probable. SRU 12,1 % pour 20 %, environ 190 LLS manquants, 134 demandes en attente. 55 €/m² de terrain (réf. commune 130,7 €/m²), vendeur particulier.",
    "zonage": {
     "statut": "probable",
@@ -4428,7 +4433,7 @@
    "vuLe": "2026-11-25",
    "score": 61,
    "scoreCommune": 33.1,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 18,6 % pour 25 %, environ 127 LLS manquants, 142 demandes en attente. 169 €/m² de terrain (pas de référence communale), vendeur pro.",
    "zonage": {
     "statut": "probable",
@@ -4467,7 +4472,7 @@
    "vuLe": "2026-11-25",
    "score": 51,
    "scoreCommune": 40.9,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 20 % pour 25 %, environ 194 LLS manquants, 449 demandes en attente. 205 €/m² de terrain (réf. commune 253 €/m²), vendeur pro.",
    "zonage": {
     "statut": "probable",
@@ -4506,7 +4511,7 @@
    "vuLe": "2026-11-25",
    "score": 62,
    "scoreCommune": 22.5,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 22,2 % pour 20 %, environ 0 LLS manquants, 583 demandes en attente. 19 €/m² de terrain (réf. commune 196,7 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -4544,7 +4549,7 @@
    "vuLe": "2026-11-25",
    "score": 62,
    "scoreCommune": 22.3,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 22,4 % pour 20 %, environ 0 LLS manquants, 160 demandes en attente. 22 €/m² de terrain (pas de référence communale), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -4579,7 +4584,7 @@
    "vuLe": "2026-11-26",
    "score": 46,
    "scoreCommune": 59.7,
-   "statut": "nouveau",
+   "statut": "a_etudier",
    "pourquoi": "Zone A/N probable. Taux SRU non renseigné (cible 20 %), 369 demandes en attente. 41 €/m² de terrain (réf. commune 64,7 €/m²), vendeur pro.",
    "zonage": {
     "statut": "probable",
@@ -4621,7 +4626,7 @@
    "vuLe": "2026-11-30",
    "score": 65,
    "scoreCommune": 52.9,
-   "statut": "nouveau",
+   "statut": "a_etudier",
    "pourquoi": "Taux SRU 12.9 % (cible 20 %), 125 LLS manquants, 78 demandes en attente. 79 €/m² de terrain (réf. commune 80 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -4656,13 +4661,21 @@
    "vuLe": "2026-11-30",
    "score": 42,
    "scoreCommune": 25.6,
-   "statut": "nouveau",
-   "pourquoi": "Taux SRU 18 % (cible 20 %), 40 LLS manquants, 98 demandes en attente. 155 €/m² de terrain (réf. commune 228.2 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 30/11).",
+   "statut": "a_etudier",
+   "pourquoi": "Taux SRU 18 % (cible 20 %), 40 LLS manquants, 98 demandes en attente. 155 €/m² de terrain (réf. commune 228.2 €/m²), vendeur pro.  (cadastre injoignable le 30/11).",
    "rang": 69,
    "taux": 18,
    "cible": 20,
    "manque": 40,
-   "pm2Terrain": 228.2
+   "pm2Terrain": 228.2,
+   "zonage": {
+    "statut": "probable",
+    "constructible": "oui",
+    "zone": "UCb-I",
+    "zoneLong": "",
+    "lat": 50.632508,
+    "lon": 1.610653
+   }
   },
   {
    "id": "lbc-3318818404",
@@ -4687,7 +4700,7 @@
    "vuLe": "2026-11-30",
    "score": 42,
    "scoreCommune": 37.5,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 22.2 % (cible 20 %) — objectif SRU atteint, 583 demandes en attente. 1 €/m² de terrain (réf. commune 196.7 €/m²), vendeur particulier. Prix manifestement aberrant, à vérifier.",
    "zonage": {
     "statut": "incertain",
@@ -4698,6 +4711,151 @@
    "cible": 20,
    "manque": 0,
    "pm2Terrain": 196.7
+  },
+  {
+   "id": "lbc-3320628199",
+   "titre": "Terrain 5 800 m²",
+   "commune": "Aire-Sur-La-Lys",
+   "insee": "62014",
+   "dep": "62",
+   "type": "Terrain",
+   "surface": 5800,
+   "habitable": null,
+   "prix": 70000,
+   "prixM2": 12,
+   "historiquePrix": [
+    {
+     "date": "2026-12-01",
+     "prix": 70000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3320628199.htm",
+   "dateAnnonce": "2026-12-01",
+   "vuLe": "2026-12-01",
+   "score": 76,
+   "scoreCommune": 59.7,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU non renseigné (cible 20 %), 369 demandes en attente. 12 €/m² de terrain (réf. commune 64,7 €/m²), vendeur pro.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 13,
+   "taux": null,
+   "cible": 20,
+   "manque": null,
+   "pm2Terrain": 64.7
+  },
+  {
+   "id": "lbc-3320674906",
+   "titre": "Terrain 2 028 m²",
+   "commune": "Aire-Sur-La-Lys",
+   "insee": "62014",
+   "dep": "62",
+   "type": "Terrain",
+   "surface": 2028,
+   "habitable": null,
+   "prix": 65000,
+   "prixM2": 32,
+   "historiquePrix": [
+    {
+     "date": "2026-12-01",
+     "prix": 65000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3320674906.htm",
+   "dateAnnonce": "2026-12-01",
+   "vuLe": "2026-12-01",
+   "score": 66,
+   "scoreCommune": 59.7,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU non renseigné (cible 20 %), 369 demandes en attente. 32 €/m² de terrain (réf. commune 64,7 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 01/12).",
+   "rang": 13,
+   "taux": null,
+   "cible": 20,
+   "manque": null,
+   "pm2Terrain": 64.7
+  },
+  {
+   "id": "lbc-3321024902",
+   "titre": "Maison 190 m² sur 5 065 m²",
+   "commune": "Hergnies",
+   "insee": "59301",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 5065,
+   "habitable": 190,
+   "prix": 385000,
+   "prixM2": 76,
+   "historiquePrix": [
+    {
+     "date": "2026-12-01",
+     "prix": 385000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3321024902.htm",
+   "autresAnnonces": [
+    "https://www.bienici.com/annonce/iad-france-2005214",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmtgcnPoLGCtYs2yP40tNMEBnMTymx1uOol8tTxVOrp6v4gWV5Jfs6JJbiGZc0Vq7cqa2cdc6VUSCJULeVpOr_OXYibKeSBxj2OvAf-mwRYw"
+   ],
+   "dateAnnonce": "2026-12-01",
+   "vuLe": "2026-12-01",
+   "score": 72,
+   "scoreCommune": 52.9,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 12,9 % (cible 20 %), 125 LLS manquants, 78 demandes en attente. 76 €/m² de terrain (réf. commune 80 €/m²), vendeur pro. Aussi sur Bien'ici et SeLoger.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 28,
+   "taux": 12.9,
+   "cible": 20,
+   "manque": 125,
+   "pm2Terrain": 80
+  },
+  {
+   "id": "lbc-3321137003",
+   "titre": "Maison 169 m² sur 2 547 m²",
+   "commune": "Billy-Berclau",
+   "insee": "62132",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 2547,
+   "habitable": 169,
+   "prix": 414800,
+   "prixM2": 163,
+   "historiquePrix": [
+    {
+     "date": "2026-12-01",
+     "prix": 414800
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3321137003.htm",
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3320756853.htm",
+    "https://www.bienici.com/annonce/iad-france-2171408",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFm28tZ_Ab7bG0oOVWmio7HHu91vVGcaL0DUwwbBNTBYQdgs6Uz6eTWpDz-rwKwQZEFtGGUhfvzkmRexnXYBuhhIqiQr0PXYOXj2fAyKSKK3Q"
+   ],
+   "dateAnnonce": "2026-12-01",
+   "vuLe": "2026-12-01",
+   "score": 51,
+   "scoreCommune": 46.2,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU 17,1 % (cible 20 %), 59 LLS manquants, 244 demandes en attente. 163 €/m² de terrain (réf. commune 181,7 €/m²), vendeur pro. Même maison aussi proposée à 399 000 € par une autre agence (Leboncoin), et sur Bien'ici et SeLoger.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 35,
+   "taux": 17.1,
+   "cible": 20,
+   "manque": 59,
+   "pm2Terrain": 181.7
   },
   {
    "id": "seloger-amiens-2325",
@@ -4826,7 +4984,7 @@
    "vuLe": "2026-11-25",
    "score": 70,
    "scoreCommune": 30,
-   "statut": "nouveau",
+   "statut": "a_etudier",
    "pourquoi": "SRU 39,5 % pour 20 %, environ 0 LLS manquants, None demandes en attente. 37 €/m² de terrain (réf. commune 114,8 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -4861,7 +5019,7 @@
    "vuLe": "2026-11-25",
    "score": 60,
    "scoreCommune": 34.1,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 17,4 % pour 25 %, environ 167 LLS manquants, 208 demandes en attente. 186 €/m² de terrain (réf. commune 338,3 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -4922,7 +5080,7 @@
    "vuLe": "2026-11-26",
    "score": 61,
    "scoreCommune": 46,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 23,7 % pour 20 %. 29 €/m² de terrain (réf. commune 211,0 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -5100,7 +5258,7 @@
    "vuLe": "2026-11-30",
    "score": 58,
    "scoreCommune": 40.7,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 19.1 % (cible 20 %), 22 LLS manquants, 192 demandes en attente. 85 €/m² de terrain (réf. commune 205.1 €/m²), vendeur non précisé.",
    "zonage": {
     "statut": "incertain",
@@ -5291,7 +5449,7 @@
    "vuLe": "2026-11-25",
    "score": 53,
    "scoreCommune": 31.7,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 12,9 % pour 20 %, environ 125 LLS manquants, 78 demandes en attente. 149 €/m² de terrain (réf. commune 80 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -5326,7 +5484,7 @@
    "vuLe": "2026-11-26",
    "score": 67,
    "scoreCommune": 52.9,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 12,9 % pour 20 %, environ 125 LLS manquants, 78 demandes en attente. 85 €/m² de terrain (réf. commune 80,0 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -5361,7 +5519,7 @@
    "vuLe": "2026-11-25",
    "score": 67,
    "scoreCommune": 31.7,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 12,9 % pour 20 %, environ 125 LLS manquants, 78 demandes en attente. 87 €/m² de terrain (réf. commune 80 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -5382,12 +5540,16 @@
    "type": "Maison + terrain",
    "surface": 6580,
    "habitable": 570.3,
-   "prix": 1030000,
-   "prixM2": 157,
+   "prix": 999000,
+   "prixM2": 152,
    "historiquePrix": [
     {
      "date": "2026-11-25",
      "prix": 1030000
+    },
+    {
+     "date": "2026-12-01",
+     "prix": 999000
     }
    ],
    "source": "SeLoger (pro)",
@@ -5396,8 +5558,8 @@
    "vuLe": "2026-11-25",
    "score": 34,
    "scoreCommune": 34.1,
-   "statut": "nouveau",
-   "pourquoi": "Zone A/N probable. SRU 19 % pour 25 %, environ 189 LLS manquants, 233 demandes en attente. 157 €/m² de terrain (pas de référence communale), vendeur pro.",
+   "statut": "ecarte",
+   "pourquoi": "Zone A/N probable. SRU 19 % pour 25 %, environ 189 LLS manquants, 233 demandes en attente. 157 €/m² de terrain (pas de référence communale), vendeur pro. Prix passé de 1 030 000 à 999 000 € le 01/12.",
    "zonage": {
     "statut": "probable",
     "constructible": "non",
@@ -5410,7 +5572,10 @@
    "taux": 19,
    "cible": 25,
    "manque": 189,
-   "pm2Terrain": null
+   "pm2Terrain": null,
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3282983057.htm"
+   ]
   },
   {
    "id": "seloger-hulluch-4244",
@@ -5490,7 +5655,7 @@
    "vuLe": "2026-11-26",
    "score": 60,
    "scoreCommune": 33.7,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 21,1 % pour 20 %, 225 demandes en attente. 74 €/m² de terrain (réf. commune non renseignée), vendeur pro. Remonté par SeLoger avec des critères élargis.",
    "zonage": {
     "statut": "probable",
@@ -5527,7 +5692,7 @@
    "vuLe": "2026-11-25",
    "score": 60,
    "scoreCommune": 20.2,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 21,1 % pour 20 %, environ 0 LLS manquants, 225 demandes en attente. 76 €/m² de terrain (pas de référence communale), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -5623,7 +5788,7 @@
    "vuLe": "2026-11-30",
    "score": 53,
    "scoreCommune": 44.6,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 16.4 % (cible 20 %), 71 LLS manquants, 144 demandes en attente. 166 €/m² de terrain (réf. commune 71.4 €/m²), vendeur non précisé.",
    "zonage": {
     "statut": "incertain",
@@ -5658,7 +5823,7 @@
    "vuLe": "2026-11-26",
    "score": 37,
    "scoreCommune": 44.6,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Zone A/N probable. SRU 16,4 % pour 20 %, environ 71 LLS manquants, 144 demandes en attente. 64 €/m² de terrain (réf. commune 71,4 €/m²), vendeur pro.",
    "zonage": {
     "statut": "probable",
@@ -5778,7 +5943,7 @@
    "vuLe": "2026-11-26",
    "score": 40,
    "scoreCommune": 52.5,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Zone A/N probable. SRU 17,0 % pour 20 %, environ 120 LLS manquants, 415 demandes en attente. 62 €/m² de terrain (réf. commune 164,9 €/m²), vendeur pro.",
    "zonage": {
     "statut": "probable",
@@ -5817,7 +5982,7 @@
    "vuLe": "2026-11-30",
    "score": 53,
    "scoreCommune": 22,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 26.1 % (cible 20 %) — objectif SRU atteint. 60 €/m² de terrain (réf. commune 54 €/m²), vendeur non précisé.",
    "zonage": {
     "statut": "probable",
@@ -5986,7 +6151,7 @@
    "vuLe": "2026-11-30",
    "score": 46,
    "scoreCommune": 37.6,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 17.3 % (cible 20 %), 45 LLS manquants, 105 demandes en attente. 149 €/m² de terrain (réf. commune 117.7 €/m²), vendeur non précisé.",
    "zonage": {
     "statut": "incertain",
@@ -6202,7 +6367,7 @@
    "vuLe": "2026-11-26",
    "score": 45,
    "scoreCommune": 55.4,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 12,5 % pour 25 %, environ 286 LLS manquants, 156 demandes en attente. 517 €/m² de terrain (réf. commune 229,5 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -6304,7 +6469,7 @@
    "vuLe": "2026-11-30",
    "score": 81,
    "scoreCommune": 68.6,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 9.8 % (cible 20 %), 183 LLS manquants, 146 demandes en attente. 74 €/m² de terrain (réf. commune 42 €/m²), vendeur non précisé. Annonce reçue en baisse de prix : 641 600 → 590 000 € (−8 %).",
    "zonage": {
     "statut": "introuvable",
@@ -6339,7 +6504,7 @@
    "vuLe": "2026-11-30",
    "score": 48,
    "scoreCommune": 46,
-   "statut": "nouveau",
+   "statut": "a_etudier",
    "pourquoi": "Taux SRU 12.6 % (cible 20 %), 121 LLS manquants, 167 demandes en attente. 169 €/m² de terrain (réf. commune 284.3 €/m²), vendeur non précisé.",
    "zonage": {
     "statut": "incertain",
@@ -6374,7 +6539,7 @@
    "vuLe": "2026-11-26",
    "score": 48,
    "scoreCommune": 46,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 12,6 % pour 20 %, environ 121 LLS manquants, 167 demandes en attente. 157 €/m² de terrain (réf. commune 284,3 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -6409,7 +6574,7 @@
    "vuLe": "2026-11-30",
    "score": 56,
    "scoreCommune": 46,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 12.6 % (cible 20 %), 121 LLS manquants, 167 demandes en attente. 121 €/m² de terrain (réf. commune 284.3 €/m²), vendeur non précisé.",
    "zonage": {
     "statut": "incertain",
@@ -6531,7 +6696,7 @@
    "vuLe": "2026-11-26",
    "score": 40,
    "scoreCommune": 30.8,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 22,0 % pour 20 %, 141 demandes en attente. 122 €/m² de terrain (réf. commune non renseignée), vendeur pro. Prix passé de 279 575 à 265 000 € (baisse signalée par SeLoger le 26/11).",
    "zonage": {
     "statut": "incertain",
@@ -6618,7 +6783,7 @@
    "vuLe": "2026-11-26",
    "score": 34,
    "scoreCommune": 32,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 29,8 % pour 20 %. 271 €/m² de terrain (réf. commune 300,3 €/m²), vendeur pro. Remonté par SeLoger avec des critères élargis.",
    "zonage": {
     "statut": "probable",
