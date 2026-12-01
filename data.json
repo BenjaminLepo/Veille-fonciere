@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T09:04",
+ "maj": "2026-12-01T10:15",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -5399,6 +5399,37 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-guines-2448",
+   "titre": "Maison 98 m² sur 2 448 m²",
+   "commune": "Guînes",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 2448,
+   "habitable": 97.66,
+   "prix": 249900,
+   "prixM2": 102,
+   "historiquePrix": [
+    {
+     "date": "2026-12-01",
+     "prix": 249900
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFnAUxJYnWb3nsp-u6ZrgXSQfbXxvMKfGyVhqUWLNxEZLU-qVWcW87UyvB-Vf6Gaa7sQZDljRWJOyAzlLhKJwRZJ-GHwkEZGpg5GMcVO6nKDXun",
+   "dateAnnonce": "2026-12-01",
+   "vuLe": "2026-12-01",
+   "score": null,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
   },
   {
    "id": "seloger-guines-3800",
