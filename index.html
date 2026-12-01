@@ -40,7 +40,7 @@ input[type=search]{flex:1 1 200px}
 .kv span{font-size:11px;color:var(--mute)}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{font-size:12px;border-radius:999px;padding:2px 9px;background:var(--chip);color:var(--mute)}
-.s-nouveau{color:var(--acc)}.s-a_etudier{color:var(--warn)}.s-contacte{color:var(--ok)}.s-retenu{color:var(--ok);font-weight:600}.s-ecarte{color:var(--bad)}
+.s-nouveau{color:var(--acc)}.s-a_etudier{color:var(--warn)}.s-contacte{color:var(--ok)}.s-ecarte{color:var(--bad)}
 .why{font-size:13px;color:var(--mute)}
 .hist{font-size:12px;color:var(--warn)}
 .adr{font-size:13px}
@@ -103,7 +103,7 @@ footer{max-width:1280px;margin:0 auto;padding:8px 16px 32px;color:var(--mute);fo
 <div class="bar"><div>
   <input type="search" id="q" placeholder="Rechercher une commune, un type…">
   <select id="dep"><option value="">Tous départements</option><option value="59">Nord (59)</option><option value="62">Pas-de-Calais (62)</option><option value="60">Oise (60)</option><option value="02">Aisne (02)</option><option value="80">Somme (80)</option><option value="51">Marne (51)</option></select>
-  <select id="st"><option value="actifs">À traiter et suivis</option><option value="">Tous les statuts</option><option value="nouveau">Nouveau</option><option value="a_etudier">À étudier</option><option value="contacte">Contacté</option><option value="retenu">Retenu</option><option value="ecarte">Écarté</option></select>
+  <select id="st"><option value="actifs">À traiter et suivis</option><option value="">Tous les statuts</option><option value="nouveau">Nouveau</option><option value="a_etudier">À étudier</option><option value="contacte">À travailler</option><option value="ecarte">Écarté</option></select>
   <select id="tri"><option value="score">Tri : score</option><option value="date">Tri : plus récents</option><option value="pm2">Tri : €/m² terrain</option><option value="surface">Tri : surface</option></select>
 </div></div>
 <main class="wrap">
@@ -115,7 +115,7 @@ footer{max-width:1280px;margin:0 auto;padding:8px 16px 32px;color:var(--mute);fo
         <b>Fonciers</b>
         <div class="row"><i style="background:#1f5c8a"></i>Nouveau</div>
         <div class="row"><i style="background:#c98a1a"></i>À étudier</div>
-        <div class="row"><i style="background:#2e7d4f"></i>Contacté / retenu</div>
+        <div class="row"><i style="background:#2e7d4f"></i>À travailler</div>
         <div class="row"><i style="background:#a33a3a"></i>Écarté</div>
         <div class="row"><i style="background:#888;border:3px solid #111"></i>Adresse renseignée par l'équipe</div>
         <div class="row"><i style="background:#888"></i>Parcelle probable (cadastre)</div>
@@ -135,8 +135,8 @@ footer{max-width:1280px;margin:0 auto;padding:8px 16px 32px;color:var(--mute);fo
 <script>
 const SUPABASE_URL="https://yfzejzxdaujnvuzxcqvp.supabase.co";
 const SUPABASE_KEY="sb_publishable_i9-JAAq3EXUPXeXvhVetug_Pg34Zo07";
-const LIB={nouveau:"Nouveau",a_etudier:"À étudier",contacte:"Contacté",retenu:"Retenu",ecarte:"Écarté"};
-const COL={nouveau:"#1f5c8a",a_etudier:"#c98a1a",contacte:"#2e7d4f",retenu:"#2e7d4f",ecarte:"#a33a3a"};
+const LIB={nouveau:"Nouveau",a_etudier:"À étudier",contacte:"À travailler",ecarte:"Écarté"};
+const COL={nouveau:"#1f5c8a",a_etudier:"#c98a1a",contacte:"#2e7d4f",ecarte:"#a33a3a"};
 const fmt=n=>n==null?"n.c.":Math.round(n).toLocaleString("fr-FR");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\//.test(u||"")?u:"#";
@@ -206,7 +206,7 @@ function authBar(err){
 async function auth(){const c=ls.get("vf_code"),n=ls.get("vf_nom");
   if(c&&n){try{await connect(c,n)}catch(e){ls.del("vf_code")}}authBar();}
 function stats(){const n=s=>DATA.filter(f=>f.statut===s).length;
-  document.getElementById("stats").innerHTML=[["Fonciers suivis",DATA.length],["Nouveaux",n("nouveau")],["À étudier",n("a_etudier")],["Contactés",n("contacte")],["Retenus",n("retenu")],["Adresses connues",[...ADR.values()].filter(a=>a.adresse).length]].map(([a,b])=>`<div class="stat"><b>${b}</b><span>${a}</span></div>`).join("")}
+  document.getElementById("stats").innerHTML=[["Fonciers suivis",DATA.length],["Nouveaux",n("nouveau")],["À étudier",n("a_etudier")],["À travailler",n("contacte")],["Adresses connues",[...ADR.values()].filter(a=>a.adresse).length]].map(([a,b])=>`<div class="stat"><b>${b}</b><span>${a}</span></div>`).join("")}
 function filtered(){
   const q=document.getElementById("q").value.trim().toLowerCase(),dep=document.getElementById("dep").value,st=document.getElementById("st").value,tri=document.getElementById("tri").value;
   let l=DATA.filter(f=>(!dep||f.dep===dep)&&(st===""||(st==="actifs"?f.statut!=="ecarte":f.statut===st))&&(!q||[f.commune,f.titre,f.type,f.source,(ADR.get(f.id)||{}).adresse].join(" ").toLowerCase().includes(q)));
