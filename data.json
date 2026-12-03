@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T07:29",
+ "maj": "2026-12-03T07:24",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -574,6 +574,37 @@
    "id": "bienici-hektor-abithea62000-102214"
   },
   {
+   "id": "bienici-hektor-abithea62000-102261",
+   "titre": "Maison 7 pièces 315 m²",
+   "commune": "CP 62000",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": null,
+   "habitable": 315,
+   "prix": 595000,
+   "prixM2": null,
+   "historiquePrix": [
+    {
+     "date": "2026-12-02",
+     "prix": 595000
+    }
+   ],
+   "source": "Bien'ici (pro)",
+   "url": "https://www.bienici.com/annonce/hektor-abithea62000-102261",
+   "dateAnnonce": "2026-12-02",
+   "vuLe": "2026-12-03",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "titre": "Maison 6 pièces 269 m²",
    "commune": "Lestrem",
    "insee": "62502",
@@ -630,7 +661,7 @@
    "vuLe": "2026-11-09",
    "score": 15,
    "scoreCommune": 25.6,
-   "statut": "a_etudier",
+   "statut": "ecarte",
    "pourquoi": "SRU 18 % pour 20 %, environ 40 LLS manquants, 98 demandes en attente. Surface du terrain non indiquée (alerte ≥ 2 000 m²), vendeur pro.",
    "zonage": {
     "statut": "introuvable",
@@ -932,12 +963,16 @@
    "type": "Maison + terrain",
    "surface": 3278,
    "habitable": 154,
-   "prix": 696800,
-   "prixM2": 213,
+   "prix": 703500,
+   "prixM2": 215,
    "historiquePrix": [
     {
      "date": "2026-11-12",
      "prix": 696800
+    },
+    {
+     "date": "2026-12-03",
+     "prix": 703500
     }
    ],
    "source": "Leboncoin (pro)",
@@ -947,7 +982,7 @@
    "score": 32,
    "scoreCommune": 25.6,
    "statut": "ecarte",
-   "pourquoi": "SRU 18 % pour 20 %, environ 40 LLS manquants, 98 demandes en attente. 213 €/m² de terrain (réf. commune 228,2 €/m²), vendeur pro.",
+   "pourquoi": "SRU 18 % pour 20 %, environ 40 LLS manquants, 98 demandes en attente. 213 €/m² de terrain (réf. commune 228,2 €/m²), vendeur pro. Prix passé de 696 800 à 703 500 € le 03/12 (annonce SeLoger).",
    "zonage": {
     "statut": "probable",
     "constructible": "oui",
@@ -961,7 +996,10 @@
    "taux": 18,
    "cible": 20,
    "manque": 40,
-   "pm2Terrain": 228.2
+   "pm2Terrain": 228.2,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7IjQiOjUwNzgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFqHehBVETmVBGRGh0uc3lUyLJ8wjeR1--2nLNByrrI6aSSBr1Bc2VNX-AWEUa521JwW8DgG6e-3wi5F13OSglVIIa1QYPs67d7DznMzp5rIvh2"
+   ]
   },
   {
    "titre": "Maison 8 pièces 196 m²",
@@ -1651,12 +1689,16 @@
    "type": "Maison + terrain",
    "surface": 2375,
    "habitable": 99,
-   "prix": 299000,
-   "prixM2": 126,
+   "prix": 259000,
+   "prixM2": 109,
    "historiquePrix": [
     {
      "date": "2026-10-31",
      "prix": 299000
+    },
+    {
+     "date": "2026-12-03",
+     "prix": 259000
     }
    ],
    "source": "Leboncoin (pro)",
@@ -1666,13 +1708,16 @@
    "score": 47,
    "scoreCommune": 40.7,
    "statut": "ecarte",
-   "pourquoi": "SRU 19,1 % pour 20 %, environ 22 LLS manquants, 192 demandes en attente. 126 €/m² de terrain (réf. commune 205 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 02/11).",
+   "pourquoi": "SRU 19,1 % pour 20 %, environ 22 LLS manquants, 192 demandes en attente. 126 €/m² de terrain (réf. commune 205 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 02/11). Prix passé de 299 000 à 259 000 € le 03/12 (annonce SeLoger SAFTI).",
    "id": "lbc-3262695443",
    "rang": 45,
    "taux": 19.1,
    "cible": 20,
    "manque": 22,
-   "pm2Terrain": 205.1
+   "pm2Terrain": 205.1,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7IjQiOjUwNzgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFqHkISlDf7bt5RQlXYLbSDaGsF06DAYYD2mPuQUd9HUQaPMfKDEDyTvfpS19ZbSaW5z-Nx-D9J7kqVNivr9aN8Z3sH_in39TKRfH_CGp2Uzetj"
+   ]
   },
   {
    "titre": "Maison 9 pièces 170 m² sur 3 000 m²",
@@ -2003,8 +2048,8 @@
    "type": "Maison + terrain",
    "surface": 6794,
    "habitable": 292,
-   "prix": 469000,
-   "prixM2": 69,
+   "prix": 455000,
+   "prixM2": 67,
    "historiquePrix": [
     {
      "date": "2026-11-13",
@@ -2013,6 +2058,10 @@
     {
      "date": "2026-11-20",
      "prix": 469000
+    },
+    {
+     "date": "2026-12-03",
+     "prix": 455000
     }
    ],
    "source": "Leboncoin (pro)",
@@ -2025,7 +2074,7 @@
    "score": 37,
    "scoreCommune": 44.2,
    "statut": "ecarte",
-   "pourquoi": "Zone A/N probable (Ast). SRU 21 % pour 20 %, environ 0 LLS manquants, 274 demandes en attente. 70 €/m² de terrain (réf. commune 130,5 €/m²), vendeur pro. Prix passé de 475 940 à 469 000 € le 20/11.",
+   "pourquoi": "Zone A/N probable (Ast). SRU 21 % pour 20 %, environ 0 LLS manquants, 274 demandes en attente. 70 €/m² de terrain (réf. commune 130,5 €/m²), vendeur pro. Prix passé de 475 940 à 469 000 € le 20/11. Prix passé de 469 000 à 455 000 € le 03/12.",
    "zonage": {
     "statut": "probable",
     "constructible": "non",
@@ -2263,7 +2312,7 @@
    "vuLe": "2026-11-23",
    "score": 65,
    "scoreCommune": 50.5,
-   "statut": "a_etudier",
+   "statut": "ecarte",
    "pourquoi": "SRU 18,8 % pour 20 %, environ 24 LLS manquants, 134 demandes en attente. 44 €/m² de terrain (réf. commune 9 €/m²), vendeur pro. Aussi annoncé à 129 000 € (autre annonce Leboncoin, Bien'ici, SeLoger).",
    "zonage": {
     "statut": "incertain",
@@ -2493,6 +2542,41 @@
    "cible": 20,
    "manque": 0,
    "pm2Terrain": 196.7
+  },
+  {
+   "id": "lbc-3284002851",
+   "titre": "Terrain 3 700 m²",
+   "commune": "Aire-Sur-La-Lys",
+   "insee": "62014",
+   "dep": "62",
+   "type": "Terrain",
+   "surface": 3700,
+   "habitable": null,
+   "prix": 59000,
+   "prixM2": 16,
+   "historiquePrix": [
+    {
+     "date": "2026-12-03",
+     "prix": 59000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3284002851.htm",
+   "dateAnnonce": "2026-12-03",
+   "vuLe": "2026-12-03",
+   "score": 75,
+   "scoreCommune": 59.7,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU non renseigné (cible 20 %), 369 demandes en attente. 16 €/m² de terrain (réf. commune 64,7 €/m²), vendeur pro. Zonage incertain : 12 parcelles candidates (7 A, 2 N, 2 U, 1 AUc).",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 13,
+   "taux": null,
+   "cible": 20,
+   "manque": null,
+   "pm2Terrain": 64.7
   },
   {
    "titre": "Maison plain-pied 5 pièces 110 m² sur 2 000 m²",
@@ -2754,7 +2838,7 @@
    "vuLe": "2026-11-02",
    "score": 56,
    "scoreCommune": 72.5,
-   "statut": "a_etudier",
+   "statut": "ecarte",
    "pourquoi": "SRU 20 % pour 25 %, environ 875 LLS manquants, 1643 demandes en attente. 584 €/m² de terrain (réf. commune 404 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -2932,7 +3016,7 @@
    "vuLe": "2026-11-02",
    "score": 65,
    "scoreCommune": 47.9,
-   "statut": "a_etudier",
+   "statut": "ecarte",
    "pourquoi": "SRU 21,4 % pour 25 %, environ 117 LLS manquants, 284 demandes en attente. 53 €/m² de terrain (réf. commune 196 €/m²), vendeur pro. Aussi sur Bien'ici (iad France).",
    "zonage": {
     "statut": "probable",
@@ -4884,7 +4968,7 @@
    "vuLe": "2026-12-02",
    "score": 67,
    "scoreCommune": 44.2,
-   "statut": "nouveau",
+   "statut": "contacte",
    "pourquoi": "Taux SRU 21 % (cible 20 %), 274 demandes en attente. 63 €/m² de terrain (réf. commune 130,5 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
