@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T07:32",
+ "maj": "2026-12-07T11:27",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -675,6 +675,41 @@
    "pm2Terrain": 228.2
   },
   {
+   "id": "bienici-iad-france-2053644",
+   "titre": "Maison 11 pièces 300 m²",
+   "commune": "Estaires",
+   "insee": "59212",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": null,
+   "habitable": 300,
+   "prix": 395000,
+   "prixM2": null,
+   "historiquePrix": [
+    {
+     "date": "2026-12-05",
+     "prix": 395000
+    }
+   ],
+   "source": "Bien'ici (pro)",
+   "url": "https://www.bienici.com/annonce/iad-france-2053644",
+   "dateAnnonce": "2026-12-05",
+   "vuLe": "2026-12-07",
+   "score": 37,
+   "scoreCommune": 61.2,
+   "statut": "nouveau",
+   "pourquoi": "SRU 18,3 % pour 20 %, environ 46 LLS manquants, 216 demandes en attente. Surface du terrain non indiquée (alerte ≥ 2 000 m²), vendeur pro.",
+   "zonage": {
+    "statut": "introuvable",
+    "constructible": "inconnu"
+   },
+   "rang": 11,
+   "taux": 18.3,
+   "cible": 20,
+   "manque": 46,
+   "pm2Terrain": 156.7
+  },
+  {
    "titre": "Maison 180 m²",
    "commune": "Billy-Berclau",
    "insee": "62132",
@@ -708,6 +743,41 @@
    "cible": 20,
    "manque": 59,
    "pm2Terrain": 181.7
+  },
+  {
+   "id": "bienici-immo-facile-61646504",
+   "titre": "Maison 8 pièces 380 m²",
+   "commune": "Marcq-en-Barœul",
+   "insee": "59378",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": null,
+   "habitable": 380,
+   "prix": 1575000,
+   "prixM2": null,
+   "historiquePrix": [
+    {
+     "date": "2026-12-05",
+     "prix": 1575000
+    }
+   ],
+   "source": "Bien'ici (pro)",
+   "url": "https://www.bienici.com/annonce/immo-facile-61646504",
+   "dateAnnonce": "2026-12-05",
+   "vuLe": "2026-12-07",
+   "score": 44,
+   "scoreCommune": 72.5,
+   "statut": "nouveau",
+   "pourquoi": "SRU 20 % pour 25 %, environ 875 LLS manquants, 1643 demandes en attente. Surface du terrain non indiquée (alerte ≥ 2 000 m²), vendeur pro.",
+   "zonage": {
+    "statut": "introuvable",
+    "constructible": "inconnu"
+   },
+   "rang": 2,
+   "taux": 20,
+   "cible": 25,
+   "manque": 875,
+   "pm2Terrain": 403.8
   },
   {
    "id": "bienici-immo-facile-61667848",
@@ -924,7 +994,10 @@
    "taux": 9.8,
    "cible": 20,
    "manque": 183,
-   "pm2Terrain": 42
+   "pm2Terrain": 42,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwbj-4F_93Z3aN99xTL6bzuY9P4D0KX1OAJQ7NWL2SYut0wRv7-huAFlj8XObSEhrX3N7z2yuJydaVLg4QSkvwyitJsOIt3DS7mW-B-CPquA"
+   ]
   },
   {
    "titre": "Terrain 5 300 m²",
@@ -1130,12 +1203,16 @@
    "type": "Maison + terrain",
    "surface": 2077,
    "habitable": 205,
-   "prix": 329000,
-   "prixM2": 158,
+   "prix": 326950,
+   "prixM2": 157,
    "historiquePrix": [
     {
      "date": "2026-11-15",
      "prix": 329000
+    },
+    {
+     "date": "2026-12-07",
+     "prix": 326950
     }
    ],
    "source": "Leboncoin (pro)",
@@ -1145,7 +1222,7 @@
    "score": 43,
    "scoreCommune": 37.9,
    "statut": "a_etudier",
-   "pourquoi": "SRU 17,1 % pour 20 %, environ 53 LLS manquants, 101 demandes en attente. 158 €/m² de terrain (réf. commune 89,1 €/m²), vendeur pro.",
+   "pourquoi": "SRU 17,1 % pour 20 %, environ 53 LLS manquants, 101 demandes en attente. 158 €/m² de terrain (réf. commune 89,1 €/m²), vendeur pro. Prix passé de 329 000 à 326 950 € le 07/12 (annonce SeLoger).",
    "zonage": {
     "statut": "incertain",
     "constructible": "inconnu"
@@ -1158,7 +1235,8 @@
    "pm2Terrain": 89.1,
    "autresAnnonces": [
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFh8WnWWEMv488zfSTmD-vdW7y7k1UMWox8DLt4DDksTFW0HtC5QWwxCpb6i0RVXkKWzyjwR8wp5ORymmP_k_c5zSPXnfLS3FMUTvY6vfpMzw",
-    "https://www.leboncoin.fr/vi/3150823374.htm"
+    "https://www.leboncoin.fr/vi/3150823374.htm",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFvX4ax5uP65PV9dgTBMiPOOi0eiNoP_W2rAjrqpagpCe2QPWyNtd2qNhtnKQz9WBESvUhwceuvaadeMO0O6rVJ6u0Ok2UrkdHSLSTlivhh7-8"
    ]
   },
   {
@@ -1628,7 +1706,7 @@
    "vuLe": "2026-12-04",
    "score": 45,
    "scoreCommune": 56.8,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 17,4 % (cible 25 %), 167 LLS manquants, 208 demandes en attente. 351 €/m² de terrain (réf. commune 338,3 €/m²), vendeur pro. Proche de l'annonce SeLoger à 790 000 € (218 m² sur 2 100 m²) écartée le 03/12 : peut-être le même bien. Zonage incertain : les 2 parcelles possibles sont en zone UAR.",
    "zonage": {
     "statut": "incertain",
@@ -2615,6 +2693,45 @@
    "pm2Terrain": 64.7
   },
   {
+   "id": "lbc-3285192634",
+   "titre": "Terrain 2 777 m²",
+   "commune": "Brebières",
+   "insee": "62173",
+   "dep": "62",
+   "type": "Terrain",
+   "surface": 2777,
+   "habitable": null,
+   "prix": 144999,
+   "prixM2": 52,
+   "historiquePrix": [
+    {
+     "date": "2026-12-05",
+     "prix": 144999
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3285192634.htm",
+   "dateAnnonce": "2026-12-05",
+   "vuLe": "2026-12-07",
+   "score": 53,
+   "scoreCommune": 30.7,
+   "statut": "nouveau",
+   "pourquoi": "SRU 20,3 % pour 20 %, objectif SRU atteint (0 LLS manquant), 297 demandes en attente. 52 €/m² de terrain (réf. commune 20,4 €/m²), vendeur pro. Zonage probable UB (parcelle ZL 299).",
+   "zonage": {
+    "statut": "probable",
+    "constructible": "oui",
+    "zone": "UB",
+    "zoneLong": "Zone urbaine mixte de faible densité",
+    "lat": 50.342749,
+    "lon": 3.012308
+   },
+   "rang": 66,
+   "taux": 20.3,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": 20.4
+  },
+  {
    "titre": "Maison plain-pied 5 pièces 110 m² sur 2 000 m²",
    "commune": "Sailly-sur-la-Lys",
    "insee": "62736",
@@ -2981,7 +3098,8 @@
     "https://www.leboncoin.fr/vi/3319448206.htm",
     "https://www.leboncoin.fr/vi/3318264000.htm",
     "https://www.leboncoin.fr/vi/3321272158.htm",
-    "https://www.leboncoin.fr/vi/3322481496.htm"
+    "https://www.leboncoin.fr/vi/3322481496.htm",
+    "https://www.leboncoin.fr/vi/3323937350.htm"
    ],
    "dateAnnonce": "2026-11-01",
    "vuLe": "2026-11-02",
@@ -5076,7 +5194,7 @@
    "vuLe": "2026-12-04",
    "score": 57,
    "scoreCommune": 34.7,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 24,9 % (cible 25 %), 2 LLS manquants, 227 demandes en attente. 34 €/m² de terrain (réf. commune 777,8 €/m²), vendeur particulier. Prix très bas pour la commune et zonage incertain (7 parcelles possibles sur 9 en zone A, 1 en N) : terrain probablement agricole, à vérifier.",
    "zonage": {
     "statut": "incertain",
@@ -5337,6 +5455,130 @@
    "pm2Terrain": 338.3
   },
   {
+   "id": "seloger-bethune-3100",
+   "titre": "Maison 530 m² sur terrain 3 100 m²",
+   "commune": "Béthune",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 3100,
+   "habitable": 530,
+   "prix": 650000,
+   "prixM2": 210,
+   "historiquePrix": [
+    {
+     "date": "2026-12-04",
+     "prix": 650000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFvnFNoxOGDJf_aqROtdIDrpel7VFNA5YYy_wuHzhNpsX6ujtfPheUgRlwPEeTnqI8XuL3qyM5oKjggrgr_lsUFbDYG8Hoge80zCcMSGdjb6Lz2",
+   "dateAnnonce": "2026-12-04",
+   "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
+   "id": "seloger-bethune-4709",
+   "titre": "Terrain 4 709 m²",
+   "commune": "Béthune",
+   "insee": null,
+   "dep": "62",
+   "type": "Terrain",
+   "surface": 4709,
+   "habitable": null,
+   "prix": 222500,
+   "prixM2": 47,
+   "historiquePrix": [
+    {
+     "date": "2026-12-05",
+     "prix": 222500
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwu5wNtvZR7MV4wVoqalZO_Jj0ZI48zrzcPRrV6bzfXa7iUqHpPa5xGG8PKM4Tec0L_kVphzy_yvCgIu9ZIdxOgxpiF9iOjltC22TPz1Vv1JsF",
+   "dateAnnonce": "2026-12-05",
+   "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
+   "id": "seloger-biache-saint-vaast-5000",
+   "titre": "Terrain 5 000 m²",
+   "commune": "Biache-Saint-Vaast",
+   "insee": null,
+   "dep": "62",
+   "type": "Terrain",
+   "surface": 5000,
+   "habitable": null,
+   "prix": 312000,
+   "prixM2": 62,
+   "historiquePrix": [
+    {
+     "date": "2026-12-06",
+     "prix": 312000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFw0MRpBbfNuDI3r4irPoViz4rsvanw2fyzukCZ2xeCM_3XXRkwAlE-7YABMt6odFBh6YE3rdecT7N5DahyuCggCfRTrjFl5suzvIGcEQ9ZyGj9",
+   "dateAnnonce": "2026-12-06",
+   "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
+   "id": "seloger-biache-saint-vaast-7004",
+   "titre": "Maison 433 m² sur terrain 7 004 m²",
+   "commune": "Biache-Saint-Vaast",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 7004,
+   "habitable": 433,
+   "prix": 595000,
+   "prixM2": 85,
+   "historiquePrix": [
+    {
+     "date": "2026-12-06",
+     "prix": 595000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFw6kRnkebCRhSkd-0OdjXsO7QLVfFu4Lyc5QCibQL8sh5XwpM-6tB6RNwm3zeuhqOA9dq2kNPbWVjJmW9AeudjM04TiIiTsJxAYVQjUm9Iytdq",
+   "dateAnnonce": "2026-12-06",
+   "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "id": "seloger-bully-les-mines-2300",
    "titre": "Maison 180 m² sur terrain 2 300 m²",
    "commune": "Bully-les-Mines",
@@ -5567,6 +5809,37 @@
    "pourquoi": "Commune hors cible SRU"
   },
   {
+   "id": "seloger-corbehem-20827",
+   "titre": "Maison 273 m² sur terrain 20 827 m²",
+   "commune": "Corbehem",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 20827,
+   "habitable": 273,
+   "prix": 925000,
+   "prixM2": 44,
+   "historiquePrix": [
+    {
+     "date": "2026-12-04",
+     "prix": 925000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFukpuzxxs_xJBhKIjhFTVRgtbFDiMJZFxicxHjd7Rhjua2T5aj6XAGzVtQRIK67UZGs8GHL14W4MpZmjDV1dKMZ-Ku9Tl5NHHQovVGcNP1BqDz",
+   "dateAnnonce": "2026-12-04",
+   "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "titre": "Terrain 2 084 m²",
    "commune": "Cormontreuil",
    "insee": "51172",
@@ -5665,6 +5938,37 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-don-2870",
+   "titre": "Maison 267 m² sur terrain 2 870 m²",
+   "commune": "Don",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2870,
+   "habitable": 267,
+   "prix": 586000,
+   "prixM2": 204,
+   "historiquePrix": [
+    {
+     "date": "2026-12-05",
+     "prix": 586000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwgGHlCPhwz_12K42_oHs2-EoT-IvOwo_kcDg3LpHdwO_KiEMi2rkK_Ru0cwXcFwbRw4NWCFISe2Kb3pcznGyqrBo53JYOPqJZayiDojIasvSJ",
+   "dateAnnonce": "2026-12-05",
+   "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
   },
   {
    "id": "seloger-faumont-4950",
@@ -5880,6 +6184,37 @@
    "pourquoi": "Commune hors cible SRU"
   },
   {
+   "id": "seloger-ham-en-artois-2712",
+   "titre": "Maison 121 m² sur terrain 2 712 m²",
+   "commune": "Ham-en-Artois",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 2712,
+   "habitable": 121,
+   "prix": 328000,
+   "prixM2": 121,
+   "historiquePrix": [
+    {
+     "date": "2026-12-04",
+     "prix": 328000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtog8XG42tdqtrh2oWlWDIU8XVRVrGXvA-FXD2ibxBvzw0Iig246lvUQEzf6Xz77qsY9i8sxEaBQSw6MsDc3VW7SAdqiV_8FiXOHdgTs0xrZUg",
+   "dateAnnonce": "2026-12-04",
+   "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "id": "seloger-hergnies-2175",
    "titre": "Maison 135 m² sur terrain 2 175 m²",
    "commune": "Hergnies",
@@ -6084,6 +6419,37 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-la-bassee-2418",
+   "titre": "Terrain 2 418 m²",
+   "commune": "La Bassée",
+   "insee": null,
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 2418,
+   "habitable": null,
+   "prix": 269900,
+   "prixM2": 112,
+   "historiquePrix": [
+    {
+     "date": "2026-12-05",
+     "prix": 269900
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwmMLjFHwd6dBwaQYBumY5a3ejfOh4vG1h606yVF4On6avw0iRxB1qiLQrQtQr-YJjV91a-vjqUjPJJQlnRxJ5AH-nUfeC9O7tblIhmq-ZGTdn",
+   "dateAnnonce": "2026-12-05",
+   "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
   },
   {
    "id": "seloger-la-gorgue-16958",
@@ -6681,6 +7047,37 @@
    "pm2Terrain": 117.7
   },
   {
+   "id": "seloger-recquignies-5178",
+   "titre": "Maison 208 m² sur terrain 5 178 m²",
+   "commune": "Recquignies",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 5178,
+   "habitable": 208,
+   "prix": 399900,
+   "prixM2": 77,
+   "historiquePrix": [
+    {
+     "date": "2026-12-04",
+     "prix": 399900
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFu2j-90eFKyV15IlPt-Jbuu0SEDlwZ0yTuFs4r0sUuyL2YFRrNhcG_vEQMu_QmgxSQZxUTCsJdutpoZk3yu9aL8gwovbfN2w7V-ilK1-GRK2lc",
+   "dateAnnonce": "2026-12-04",
+   "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "id": "seloger-rieux-4900",
    "titre": "Maison 340 m² sur 4 900 m²",
    "commune": "Rieux",
@@ -6825,6 +7222,37 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-saleux-4404",
+   "titre": "Maison 450 m² sur terrain 4 404 m²",
+   "commune": "Saleux",
+   "insee": null,
+   "dep": "80",
+   "type": "Maison + terrain",
+   "surface": 4404,
+   "habitable": 450,
+   "prix": 1091800,
+   "prixM2": 248,
+   "historiquePrix": [
+    {
+     "date": "2026-12-06",
+     "prix": 1091800
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFw9yZ9XI4bjumF4271LiKq3Cs0lcTxS71Fca3g3KoAXsRfq9-xgCZmX9rwbbRVLurhqkh9yCnp9Ok_7PfZTPlJsx6O_8Iq8TmcX_okSDvf-TeI",
+   "dateAnnonce": "2026-12-06",
+   "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
   },
   {
    "id": "seloger-santes-2300",
@@ -7154,6 +7582,41 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-vimy-3131",
+   "titre": "Maison 6 pièces 195 m² sur 3 131 m²",
+   "commune": "Vimy",
+   "insee": "62861",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 3131,
+   "habitable": 195,
+   "prix": 485000,
+   "prixM2": 155,
+   "historiquePrix": [
+    {
+     "date": "2026-12-06",
+     "prix": 485000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxpeqAk8a0O3lisAB9zz0K6Bioz-UaevxzxQLbUEeXALOYA5bUBy2o9279gQDxWsafdYCz-CNDIA2iCVg5SYlZFq977Rj7JeTM2IrAja2d0A",
+   "dateAnnonce": "2026-12-06",
+   "vuLe": "2026-12-07",
+   "score": 49,
+   "scoreCommune": 37.9,
+   "statut": "nouveau",
+   "pourquoi": "SRU 17,1 % pour 20 %, environ 53 LLS manquants, 101 demandes en attente. 155 €/m² de terrain (réf. commune 89,1 €/m²). Remonté par SeLoger avec des critères élargis. Zonage incertain : 3 parcelles possibles sur 4 en zone U (UB), 1 en zone A.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 49,
+   "taux": 17.1,
+   "cible": 20,
+   "manque": 53,
+   "pm2Terrain": 89.1
   },
   {
    "id": "seloger-violaines-2171",
