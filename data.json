@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T07:34",
+ "maj": "2026-12-09T07:24",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -698,7 +698,7 @@
    "vuLe": "2026-12-07",
    "score": 37,
    "scoreCommune": 61.2,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 18,3 % pour 20 %, environ 46 LLS manquants, 216 demandes en attente. Surface du terrain non indiquée (alerte ≥ 2 000 m²), vendeur pro.",
    "zonage": {
     "statut": "introuvable",
@@ -862,12 +862,16 @@
    "type": "Maison + terrain",
    "surface": null,
    "habitable": 177,
-   "prix": 320000,
+   "prix": 310000,
    "prixM2": null,
    "historiquePrix": [
     {
      "date": "2026-11-14",
      "prix": 320000
+    },
+    {
+     "date": "2026-12-09",
+     "prix": 310000
     }
    ],
    "source": "Bien'ici (pro)",
@@ -877,7 +881,7 @@
    "score": 22,
    "scoreCommune": 36.6,
    "statut": "ecarte",
-   "pourquoi": "SRU 21,2 % pour 20 %, environ 0 LLS manquants, 272 demandes en attente. Surface du terrain non précisée (alerte ≥ 2 000 m²), vendeur pro.",
+   "pourquoi": "SRU 21,2 % pour 20 %, environ 0 LLS manquants, 272 demandes en attente. Surface du terrain non précisée (alerte ≥ 2 000 m²), vendeur pro. Prix passé de 320 000 à 310 000 € le 09/12 (republiée sur Bien'ici).",
    "zonage": {
     "statut": "introuvable",
     "constructible": "inconnu"
@@ -889,7 +893,8 @@
    "manque": 0,
    "pm2Terrain": 123.8,
    "autresAnnonces": [
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjyFz0YfH2H_u7bkGKaavkIYDsAAP4xZ5kHZNAzSEYUnZ7LANF-5TpNynHtZBlpT5z6zvfsCr4IWa2SflGomdQfFyWArGln2DJ8dP-cAxjpbkK"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjyFz0YfH2H_u7bkGKaavkIYDsAAP4xZ5kHZNAzSEYUnZ7LANF-5TpNynHtZBlpT5z6zvfsCr4IWa2SflGomdQfFyWArGln2DJ8dP-cAxjpbkK",
+    "https://www.bienici.com/annonce/safti-1-1750909"
    ]
   },
   {
@@ -950,7 +955,7 @@
    "vuLe": "2026-12-08",
    "score": 61,
    "scoreCommune": 46,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 23,7 % (cible 20 %). 25 €/m² de terrain (réf. commune 211 €/m²), vendeur particulier. Même surface que seloger-camon-2585 (75 000 €, écarté) : probablement le même terrain, ici en direct. Zonage incertain : 7 parcelles possibles, réparties 7 en N.",
    "zonage": {
     "statut": "incertain",
@@ -1134,7 +1139,7 @@
    "vuLe": "2026-12-08",
    "score": 35,
    "scoreCommune": 58.8,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Zone A/N probable (Nzh). Taux SRU 12,1 % (cible 20 %), 190 LLS manquants, 134 demandes en attente. 59 €/m² de terrain (réf. commune 130,7 €/m²), vendeur pro. Même surface que lbc-3316193166 (110 000 €, particulier, écarté).",
    "zonage": {
     "statut": "probable",
@@ -1673,7 +1678,7 @@
    "vuLe": "2026-12-08",
    "score": 56,
    "scoreCommune": 55.9,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 13,9 % (cible 20 %), 102 LLS manquants, 96 demandes en attente. 117 €/m² de terrain (réf. commune 144,7 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 08/12).",
    "rang": 23,
    "taux": 13.9,
@@ -1812,7 +1817,7 @@
    "vuLe": "2026-12-08",
    "score": 68,
    "scoreCommune": 46,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 23,7 % (cible 20 %). 8 €/m² de terrain (réf. commune 211 €/m²), vendeur particulier. Zonage incertain : 2 parcelles possibles, réparties 1 en A, 1 en N.",
    "zonage": {
     "statut": "incertain",
@@ -2562,7 +2567,9 @@
    "autresAnnonces": [
     "https://www.leboncoin.fr/vi/3312926188.htm",
     "https://www.bienici.com/annonce/netty-byzance2-land-539",
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFRudGMtcw78J5sS242XPP9f8V6ZzxAVr5RQTdp4ej22hvLMcpzOagppiZ7528ZYP4nBWPHeIZm1LLZxE5IhKzlm1pjcbOF6NjjbAZM48A8xlM"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFRudGMtcw78J5sS242XPP9f8V6ZzxAVr5RQTdp4ej22hvLMcpzOagppiZ7528ZYP4nBWPHeIZm1LLZxE5IhKzlm1pjcbOF6NjjbAZM48A8xlM",
+    "https://www.leboncoin.fr/vi/3325819965.htm",
+    "https://www.bienici.com/annonce/ubiflow-neuf-565780994"
    ],
    "dateAnnonce": "2026-11-19",
    "vuLe": "2026-11-23",
@@ -2857,7 +2864,7 @@
    "vuLe": "2026-12-07",
    "score": 53,
    "scoreCommune": 30.7,
-   "statut": "nouveau",
+   "statut": "a_etudier",
    "pourquoi": "SRU 20,3 % pour 20 %, objectif SRU atteint (0 LLS manquant), 297 demandes en attente. 52 €/m² de terrain (réf. commune 20,4 €/m²), vendeur pro. Zonage probable UB (parcelle ZL 299).",
    "zonage": {
     "statut": "probable",
@@ -3241,7 +3248,8 @@
     "https://www.leboncoin.fr/vi/3318264000.htm",
     "https://www.leboncoin.fr/vi/3321272158.htm",
     "https://www.leboncoin.fr/vi/3322481496.htm",
-    "https://www.leboncoin.fr/vi/3323937350.htm"
+    "https://www.leboncoin.fr/vi/3323937350.htm",
+    "https://www.leboncoin.fr/vi/3325599696.htm"
    ],
    "dateAnnonce": "2026-11-01",
    "vuLe": "2026-11-02",
@@ -5441,6 +5449,37 @@
    "pourquoi": "Commune hors cible SRU"
   },
   {
+   "id": "seloger-amiens-5000",
+   "titre": "Maison 514 m² sur terrain 5 000 m²",
+   "commune": "Amiens",
+   "insee": null,
+   "dep": "80",
+   "type": "Maison + terrain",
+   "surface": 5000,
+   "habitable": 514,
+   "prix": 1525000,
+   "prixM2": 305,
+   "historiquePrix": [
+    {
+     "date": "2026-12-08",
+     "prix": 1525000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF0QDcwPvRilnyIUSgn0tXv3Qm-C0t1tlxrvChhbxTw8Xp6uQhjAcFSzm9OO7XEwDXHDNzl4fwa6Kc2W942nXDqlV2r74N05TMCCxGuMqIVcaZW",
+   "dateAnnonce": "2026-12-08",
+   "vuLe": "2026-12-09",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "id": "seloger-anhiers-3180",
    "titre": "Terrain 3 180 m²",
    "commune": "Anhiers",
@@ -6196,6 +6235,37 @@
    "pourquoi": "Commune hors cible SRU"
   },
   {
+   "id": "seloger-gruson-2500",
+   "titre": "Maison 185 m² sur terrain 2 500 m²",
+   "commune": "Gruson",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2500,
+   "habitable": 185,
+   "prix": 850000,
+   "prixM2": 340,
+   "historiquePrix": [
+    {
+     "date": "2026-12-08",
+     "prix": 850000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF1BiVFWfahhBN3eC0KHGgr2U5LisWzHtaDOv9Ad4LcqEvE_97ikwK4jAkN5XI7NVv4o_PP3Cni_y8BEP6GTmSNcC6oRDDKZLkVCCqprncYKBmo",
+   "dateAnnonce": "2026-12-08",
+   "vuLe": "2026-12-09",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "id": "seloger-gruson-3047",
    "titre": "Terrain 3 047 m²",
    "commune": "Gruson",
@@ -6854,7 +6924,7 @@
    "vuLe": "2026-12-08",
    "score": 80,
    "scoreCommune": 67,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 23,9 % (cible 20 %). 59 €/m² de terrain (réf. commune 70,1 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 08/12).",
    "rang": 75,
    "taux": 23.9,
@@ -7075,6 +7145,37 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-moncheaux-6474",
+   "titre": "Maison 227 m² sur terrain 6 474 m²",
+   "commune": "Moncheaux",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 6474,
+   "habitable": 227,
+   "prix": 659900,
+   "prixM2": 102,
+   "historiquePrix": [
+    {
+     "date": "2026-12-08",
+     "prix": 659900
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF1rL78OlUUol1Z0cv4nNo84u4Ax35k46LjtrPhLZHubrpSjlzb7xx7B0flX-FxhbVC2WvOI5op2OKFEU0j9yynRHuZJyR2UJhBTluBmkeU8IFE",
+   "dateAnnonce": "2026-12-08",
+   "vuLe": "2026-12-09",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
   },
   {
    "id": "seloger-monchy-saint-eloi-3216",
@@ -7784,7 +7885,7 @@
    "vuLe": "2026-12-07",
    "score": 49,
    "scoreCommune": 37.9,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 17,1 % pour 20 %, environ 53 LLS manquants, 101 demandes en attente. 155 €/m² de terrain (réf. commune 89,1 €/m²). Remonté par SeLoger avec des critères élargis. Zonage incertain : 3 parcelles possibles sur 4 en zone U (UB), 1 en zone A.",
    "zonage": {
     "statut": "incertain",
