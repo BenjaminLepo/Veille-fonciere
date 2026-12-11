@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T07:26",
+ "maj": "2026-12-11T07:29",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -2912,6 +2912,45 @@
    "pm2Terrain": 199.9
   },
   {
+   "id": "lbc-3288953780",
+   "titre": "Maison 194 m² sur 2 541 m²",
+   "commune": "Bondues",
+   "insee": "59090",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2541,
+   "habitable": 194,
+   "prix": 1060000,
+   "prixM2": 417,
+   "historiquePrix": [
+    {
+     "date": "2026-12-11",
+     "prix": 1060000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3288953780.htm",
+   "dateAnnonce": "2026-12-11",
+   "vuLe": "2026-12-11",
+   "score": 50,
+   "scoreCommune": 61.2,
+   "statut": "nouveau",
+   "pourquoi": "SRU 19,2 % pour 25 %, environ 232 LLS manquants, 407 demandes en attente. 417 €/m² de terrain (réf. commune 306 €/m²), vendeur pro ; zone UAR6.1 probable.",
+   "zonage": {
+    "statut": "probable",
+    "constructible": "oui",
+    "zone": "UAR6.1",
+    "zoneLong": "Villes d'appui et villes relais - Tissu résidentiel pavillonnaire",
+    "lat": 50.71916,
+    "lon": 3.119298
+   },
+   "rang": 12,
+   "taux": 19.2,
+   "cible": 25,
+   "manque": 232,
+   "pm2Terrain": 306
+  },
+  {
    "titre": "Maison 6-7 pièces 135 m² sur 2 339 m²",
    "commune": "Isbergues",
    "insee": "62473",
@@ -4173,7 +4212,7 @@
    "vuLe": "2026-11-16",
    "score": 64,
    "scoreCommune": 56.5,
-   "statut": "a_etudier",
+   "statut": "ecarte",
    "pourquoi": "SRU 17 % pour 20 %, environ 114 LLS manquants, 218 demandes en attente. 82 €/m² de terrain (réf. commune 28 €/m²), vendeur pro.",
    "zonage": {
     "statut": "probable",
@@ -5423,7 +5462,7 @@
    "vuLe": "2026-12-10",
    "score": 49,
    "scoreCommune": 58.4,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Commune carencée : SRU 23,9 % pour 25 %, environ 105 LLS manquants, 1 048 demandes en attente. 526 €/m² de terrain (réf. commune 157 €/m²), vendeur pro ; zonage incertain mais tous les candidats en zone U.",
    "zonage": {
     "statut": "incertain",
@@ -5982,6 +6021,37 @@
    "pourquoi": "Commune hors cible SRU"
   },
   {
+   "id": "seloger-compiegne-3000",
+   "titre": "Terrain 3 000 m²",
+   "commune": "Compiègne",
+   "insee": null,
+   "dep": "60",
+   "type": "Terrain",
+   "surface": 3000,
+   "habitable": null,
+   "prix": 710000,
+   "prixM2": 237,
+   "historiquePrix": [
+    {
+     "date": "2026-12-10",
+     "prix": 710000
+    }
+   ],
+   "source": "SeLoger (pro)",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF4oakSuaBwI6srZutz1MFFzzBY9hezNG8W32Wp13D9jf0nmadHesasyBAuK7Ub29zcCgwK1nGwUOcVkjZoKIm-YH5bgOz6rgEbqGf01NcpkblC",
+   "dateAnnonce": "2026-12-10",
+   "vuLe": "2026-12-11",
+   "score": null,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "id": "seloger-condette-5000",
    "titre": "Maison sur terrain 5 000 m²",
    "commune": "Condette",
@@ -6101,7 +6171,10 @@
    "taux": 21,
    "cible": 20,
    "manque": 0,
-   "pm2Terrain": 29.4
+   "pm2Terrain": 29.4,
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3222827084.htm"
+   ]
   },
   {
    "id": "seloger-coulogne-2586",
@@ -6277,6 +6350,41 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-gauchy-2000",
+   "titre": "Maison 160 m² sur 2 000 m²",
+   "commune": "Gauchy",
+   "insee": "02340",
+   "dep": "02",
+   "type": "Maison + terrain",
+   "surface": 2000,
+   "habitable": 160,
+   "prix": 169900,
+   "prixM2": 85,
+   "historiquePrix": [
+    {
+     "date": "2026-12-10",
+     "prix": 169900
+    }
+   ],
+   "source": "SeLoger (pro)",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFcry3yZeef5YexHy0bARA4UVgluQb98OxJ550BI8ShJQgIgrMUq33bNFtRIT3ZGXEFfuRUrD6IsxFaFw4q6SJsVkcBPWlclf53ySumlBjtl1h",
+   "dateAnnonce": "2026-12-10",
+   "vuLe": "2026-12-11",
+   "score": 59,
+   "scoreCommune": 48,
+   "statut": "nouveau",
+   "pourquoi": "SRU 23,6 % pour 20 %, environ 0 LLS manquants, demandes en attente non renseignées. 85 €/m² de terrain (pas de référence communale), vendeur pro ; zonage incertain mais tous les candidats en zone U.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "oui"
+   },
+   "rang": 78,
+   "taux": 23.6,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": null
   },
   {
    "id": "seloger-gonnehem-2749",
@@ -6469,6 +6577,37 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-guines-8302",
+   "titre": "Maison 125 m² sur 8 302 m²",
+   "commune": "Guînes",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 8302,
+   "habitable": 125,
+   "prix": 349900,
+   "prixM2": 42,
+   "historiquePrix": [
+    {
+     "date": "2026-12-10",
+     "prix": 349900
+    }
+   ],
+   "source": "SeLoger (pro)",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF42YEhL8fkBBl95rF6Zw43YrydHPYML_GbAS9JIxPvDzQvQmulmvyx7iL2B82bRMu-1DwlaAKfxOhxy6SXbfXV-VjY-Lr-XvvqLsIExfVMzdKm",
+   "dateAnnonce": "2026-12-10",
+   "vuLe": "2026-12-11",
+   "score": null,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
   },
   {
    "id": "seloger-ham-en-artois-2712",
@@ -6679,6 +6818,37 @@
    "pourquoi": "Commune hors cible SRU"
   },
   {
+   "id": "seloger-jaux-2814",
+   "titre": "Terrain 2 814 m²",
+   "commune": "Jaux",
+   "insee": null,
+   "dep": "60",
+   "type": "Terrain",
+   "surface": 2814,
+   "habitable": null,
+   "prix": 310000,
+   "prixM2": 110,
+   "historiquePrix": [
+    {
+     "date": "2026-12-10",
+     "prix": 310000
+    }
+   ],
+   "source": "SeLoger (pro)",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF6qYGTUzw8vEJ7S8rF0WcQIBJ10nJz-5UEZefEzqnkcryU68cbNtTzZvSqPfVJsVXxnxHetGVmAGKu69s8ACNLFkJ-k6OnhGhkC_r7_kk3hG5e",
+   "dateAnnonce": "2026-12-10",
+   "vuLe": "2026-12-11",
+   "score": null,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "id": "seloger-jaux-3550",
    "titre": "Terrain 3 550 m²",
    "commune": "Jaux",
@@ -6861,6 +7031,37 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-les-attaques-2500",
+   "titre": "Maison 205 m² sur 2 500 m²",
+   "commune": "Les Attaques",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 2500,
+   "habitable": 205,
+   "prix": 369500,
+   "prixM2": 148,
+   "historiquePrix": [
+    {
+     "date": "2026-12-10",
+     "prix": 369500
+    }
+   ],
+   "source": "SeLoger (pro)",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmvTzOh7FVdFYjyWjCkj3vPkc8JHZbYXizVNQzMn6Plbzr2lE4AGvhbYpqmyYiX9Ykq46OGZlTdMzG-nkouUhoz6xZWsDZWMAZv_R7ZpX3rFq",
+   "dateAnnonce": "2026-12-10",
+   "vuLe": "2026-12-11",
+   "score": null,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
   },
   {
    "titre": "Terrain 2 852 m²",
@@ -7329,6 +7530,41 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-neufchatel-hardelot-3000",
+   "titre": "Maison 254 m² sur 3 000 m²",
+   "commune": "Neufchâtel-Hardelot",
+   "insee": "62604",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 3000,
+   "habitable": 254,
+   "prix": 1144000,
+   "prixM2": 381,
+   "historiquePrix": [
+    {
+     "date": "2026-12-10",
+     "prix": 1144000
+    }
+   ],
+   "source": "SeLoger (pro)",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFpiNwJPTJTfeg35NKEqqe0K6iVMbC5hNvwe6nNSi4g2DEFmbw_DK197kJCG1xlYmq7noAT0CH-6N-rZFCDN-weZ1BsSUQuqIT5x_aqFGgeA",
+   "dateAnnonce": "2026-12-10",
+   "vuLe": "2026-12-11",
+   "score": 31,
+   "scoreCommune": 25.6,
+   "statut": "nouveau",
+   "pourquoi": "SRU 18 % pour 20 %, environ 40 LLS manquants, 98 demandes en attente. 381 €/m² de terrain (réf. commune 228,2 €/m²), vendeur pro ; zonage incertain mais tous les candidats en zone U.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "oui"
+   },
+   "rang": 69,
+   "taux": 18,
+   "cible": 20,
+   "manque": 40,
+   "pm2Terrain": 228.2
   },
   {
    "id": "seloger-premesques-5559",
@@ -7828,7 +8064,7 @@
    "vuLe": "2026-11-30",
    "score": 48,
    "scoreCommune": 46,
-   "statut": "contacte",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 12.6 % (cible 20 %), 121 LLS manquants, 167 demandes en attente. 169 €/m² de terrain (réf. commune 284.3 €/m²), vendeur non précisé.",
    "zonage": {
     "statut": "incertain",
