@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T07:26",
+ "maj": "2026-12-14T17:22",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -1706,6 +1706,41 @@
    "pm2Terrain": 144.7
   },
   {
+   "id": "lbc-3224632557",
+   "titre": "Terrain 2 090 m² – Bresles",
+   "commune": "Bresles",
+   "insee": "60103",
+   "dep": "60",
+   "type": "Terrain",
+   "surface": 2090,
+   "habitable": null,
+   "prix": 99000,
+   "prixM2": 47,
+   "historiquePrix": [
+    {
+     "date": "2026-12-14",
+     "prix": 99000
+    }
+   ],
+   "source": "Leboncoin",
+   "url": "https://www.leboncoin.fr/vi/3224632557.htm",
+   "dateAnnonce": "2026-12-14",
+   "vuLe": "2026-12-14",
+   "score": 49,
+   "scoreCommune": 31,
+   "statut": "nouveau",
+   "pourquoi": "Bresles : taux SRU 22,2 % pour une cible de 20 %, aucun LLS manquant, 138 demandes en attente. Terrain à 47 €/m² contre 144 €/m² en moyenne dans la commune, annonce pro ; zonage incertain, les 12 parcelles candidates sont toutes en zone A ou N.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "non"
+   },
+   "rang": 64,
+   "taux": 22.2,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": 144.2
+  },
+  {
    "titre": "Maison 10 pièces 270 m² sur 2 742 m²",
    "commune": "Vimy",
    "insee": "62861",
@@ -2992,7 +3027,7 @@
    "vuLe": "2026-12-12",
    "score": 63,
    "scoreCommune": 55.4,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 12.5 % (cible 25 %), 286 LLS manquants, 156 demandes en attente. 102 €/m² de terrain (réf. commune 229.5 €/m²), vendeur pro. Zonage incertain : 2 parcelles candidates, toutes en zone A (à vérifier).",
    "zonage": {
     "statut": "incertain",
@@ -3346,7 +3381,9 @@
     "https://www.leboncoin.fr/vi/3322481496.htm",
     "https://www.leboncoin.fr/vi/3323937350.htm",
     "https://www.leboncoin.fr/vi/3325599696.htm",
-    "https://www.leboncoin.fr/vi/3326305060.htm"
+    "https://www.leboncoin.fr/vi/3326305060.htm",
+    "https://www.leboncoin.fr/vi/3328524768.htm",
+    "https://www.leboncoin.fr/vi/3327886984.htm"
    ],
    "dateAnnonce": "2026-11-01",
    "vuLe": "2026-11-02",
@@ -4504,7 +4541,10 @@
    "taux": 18,
    "cible": 20,
    "manque": 40,
-   "pm2Terrain": 228.2
+   "pm2Terrain": 228.2,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF-VISM-Kv5XFdNinu5ugj2X8aSnqM2FyO3RoBMHQZbzmD2XjsuFV3KJ1ukTGwg5PksXty8ehUgbSiz_Z4TdvDGdKYAEam-ENbiirnFVffCjw"
+   ]
   },
   {
    "titre": "Maison 395 m² sur terrain 10 000 m²",
@@ -8211,7 +8251,7 @@
    "vuLe": "2026-12-12",
    "score": 71,
    "scoreCommune": 68.6,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Taux SRU 9.8 % (cible 20 %), 183 LLS manquants, 146 demandes en attente. 165 €/m² de terrain (réf. commune 42 €/m²), vendeur pro. Zonage incertain : 2 parcelles candidates, toutes en zone A (à vérifier).",
    "zonage": {
     "statut": "incertain",
