@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T00:05",
+ "maj": "2026-12-16T00:22",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -1175,6 +1175,45 @@
    ]
   },
   {
+   "id": "lbc-3159414653",
+   "titre": "Maison 273 m² sur 4 779 m²",
+   "commune": "Wavrin",
+   "insee": "59653",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 4779,
+   "habitable": 273,
+   "prix": 695000,
+   "prixM2": 145,
+   "historiquePrix": [
+    {
+     "date": "2026-12-15",
+     "prix": 695000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3159414653.htm",
+   "dateAnnonce": "2026-12-15",
+   "vuLe": "2026-12-16",
+   "score": 29,
+   "scoreCommune": 47.9,
+   "statut": "nouveau",
+   "pourquoi": "Zone A/N probable (N). SRU 21,4 % pour 25 %, environ 117 LLS manquants, 284 demandes en attente. 145 €/m² de terrain (réf. commune 195,7 €/m²), vendeur pro. Même prix que lbc-3212711389 (302 m² sur 4 700 m², zone UGE6.1 probable) : peut-être le même bien.",
+   "zonage": {
+    "statut": "probable",
+    "constructible": "non",
+    "zone": "N",
+    "zoneLong": "Zone naturelle",
+    "lat": 50.572518,
+    "lon": 2.942616
+   },
+   "rang": 32,
+   "taux": 21.4,
+   "cible": 25,
+   "manque": 117,
+   "pm2Terrain": 195.7
+  },
+  {
    "titre": "Maison 8 pièces 196 m²",
    "commune": "Verneuil-En-Halatte",
    "insee": "60670",
@@ -1335,7 +1374,8 @@
    "autresAnnonces": [
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFh8WnWWEMv488zfSTmD-vdW7y7k1UMWox8DLt4DDksTFW0HtC5QWwxCpb6i0RVXkKWzyjwR8wp5ORymmP_k_c5zSPXnfLS3FMUTvY6vfpMzw",
     "https://www.leboncoin.fr/vi/3150823374.htm",
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFvX4ax5uP65PV9dgTBMiPOOi0eiNoP_W2rAjrqpagpCe2QPWyNtd2qNhtnKQz9WBESvUhwceuvaadeMO0O6rVJ6u0Ok2UrkdHSLSTlivhh7-8"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFvX4ax5uP65PV9dgTBMiPOOi0eiNoP_W2rAjrqpagpCe2QPWyNtd2qNhtnKQz9WBESvUhwceuvaadeMO0O6rVJ6u0Ok2UrkdHSLSTlivhh7-8",
+    "https://www.leboncoin.fr/vi/3063319371.htm"
    ]
   },
   {
@@ -2181,7 +2221,8 @@
    "manque": 0,
    "pm2Terrain": 130.5,
    "autresAnnonces": [
-    "https://www.bienici.com/annonce/citya-1-961-NDF-HAZE-42974"
+    "https://www.bienici.com/annonce/citya-1-961-NDF-HAZE-42974",
+    "https://www.leboncoin.fr/vi/3192054558.htm"
    ]
   },
   {
@@ -6307,6 +6348,32 @@
    "pm2Terrain": 205.1
   },
   {
+   "id": "seloger-coutiches-6200",
+   "titre": "Maison 450 m² sur 6 200 m²",
+   "commune": "Coutiches",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 6200,
+   "habitable": 450,
+   "prix": 980000,
+   "prixM2": 158,
+   "historiquePrix": [
+    {
+     "date": "2026-12-15",
+     "prix": 980000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGDhEU8g7DxpC_P1aA0IAxjGLBtRljdx1rI-7ykU1JU38FY6R_pscW-ikHh_ofVexQNKehPkXpKGfHLT0_wFQqkP1Hxhsg-AdNhEs-gjdO-QW34",
+   "dateAnnonce": "2026-12-15",
+   "vuLe": "2026-12-16",
+   "score": null,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
+  },
+  {
    "id": "seloger-don-2500",
    "titre": "Maison 317 m² sur 2 500 m²",
    "commune": "Don",
@@ -6441,6 +6508,32 @@
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFoVeBMMhByFsjUpcVKUS3_fl1lc1hYUCL9ryuHwVsTsdr8-h2ZGter8iyjYFsOlgskrD-XdLn-weLMTDhQjICQAzGCuytkPiH-6p-6Enk_abfg",
    "dateAnnonce": "2026-12-01",
    "vuLe": "2026-12-02",
+   "score": null,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-fresnes-les-montauban-4832",
+   "titre": "Terrain à bâtir 4 832 m²",
+   "commune": "Fresnes-lès-Montauban",
+   "insee": null,
+   "dep": "62",
+   "type": "Terrain à bâtir",
+   "surface": 4832,
+   "habitable": null,
+   "prix": 259000,
+   "prixM2": 54,
+   "historiquePrix": [
+    {
+     "date": "2026-12-15",
+     "prix": 259000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGDUlGYKNZd6BTQU0UEgXs83VnPJb6GmVo41FqUOKYyJ0cPEZfv8GycqFmd-1CubK66oPIpOx6jxeabv922N4groUPks_x72BMOhJswy3swvmPD",
+   "dateAnnonce": "2026-12-15",
+   "vuLe": "2026-12-16",
    "score": null,
    "scoreCommune": null,
    "statut": "ecarte",
@@ -8198,12 +8291,16 @@
    "type": "Maison + terrain",
    "surface": 2500,
    "habitable": 355,
-   "prix": 473800,
-   "prixM2": 190,
+   "prix": 443000,
+   "prixM2": 177,
    "historiquePrix": [
     {
      "date": "2026-11-22",
      "prix": 473800
+    },
+    {
+     "date": "2026-12-16",
+     "prix": 443000
     }
    ],
    "source": "SeLoger",
@@ -8213,7 +8310,7 @@
    "score": 64,
    "scoreCommune": 68.6,
    "statut": "ecarte",
-   "pourquoi": "SRU 9,8 % pour 20 %, environ 183 LLS manquants, 146 demandes en attente. 190 €/m² de terrain (réf. commune 42 €/m²), vendeur non précisé.",
+   "pourquoi": "SRU 9,8 % pour 20 %, environ 183 LLS manquants, 146 demandes en attente. 177 €/m² de terrain (réf. commune 42 €/m²), vendeur non précisé. Prix passé de 473 800 à 443 000 € le 16/12 (baisse signalée par SeLoger et Leboncoin le 15/12).",
    "zonage": {
     "statut": "incertain",
     "constructible": "inconnu"
