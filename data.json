@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T00:22",
+ "maj": "2026-12-17T00:16",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -178,6 +178,42 @@
    "cible": 25,
    "manque": 875,
    "pm2Terrain": 403.8
+  },
+  {
+   "id": "bienici-century-21-202_3833_1076",
+   "titre": "Terrain 3 860 m²",
+   "commune": "Santes",
+   "insee": "59553",
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 3860,
+   "habitable": null,
+   "prix": 506400,
+   "prixM2": 131,
+   "historiquePrix": [
+    {
+     "date": "2026-12-16",
+     "prix": 506400
+    }
+   ],
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/century-21-202_3833_1076",
+   "autresAnnonces": [],
+   "dateAnnonce": "2026-12-16",
+   "vuLe": "2026-12-17",
+   "score": 63,
+   "scoreCommune": 55.4,
+   "statut": "nouveau",
+   "pourquoi": "SRU 12,5 % pour 25 %, environ 286 LLS manquants, 156 demandes en attente. 131 €/m² de terrain (réf. commune 229,5 €/m²), vendeur non précisé (référence Century 21). Parcelle non identifiée avec certitude, mais les 2 pistes trouvées sont en zone A : à vérifier.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "non"
+   },
+   "rang": 25,
+   "taux": 12.5,
+   "cible": 25,
+   "manque": 286,
+   "pm2Terrain": 229.5
   },
   {
    "id": "bienici-citya-1-947-TMAI947-230065",
@@ -1779,6 +1815,46 @@
    "cible": 20,
    "manque": 0,
    "pm2Terrain": 144.2
+  },
+  {
+   "id": "lbc-3225763583",
+   "titre": "Maison 128 m² sur 2 254 m²",
+   "commune": "Neufchâtel-Hardelot",
+   "insee": "62604",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 2254,
+   "habitable": 128,
+   "prix": 572000,
+   "prixM2": 254,
+   "historiquePrix": [
+    {
+     "date": "2026-12-16",
+     "prix": 572000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3225763583.htm",
+   "autresAnnonces": [],
+   "dateAnnonce": "2026-12-16",
+   "vuLe": "2026-12-17",
+   "score": 27,
+   "scoreCommune": 25.6,
+   "statut": "nouveau",
+   "pourquoi": "SRU 18 % pour 20 %, environ 40 LLS manquants, 98 demandes en attente. 254 €/m² de terrain (réf. commune 228,2 €/m²), vendeur pro. Même prix et même surface habitable que lbc-3229477319 (2 481 m², déjà écarté) : probablement le même bien.",
+   "zonage": {
+    "statut": "probable",
+    "constructible": "oui",
+    "zone": "UCb-I",
+    "zoneLong": "",
+    "lat": 50.63103,
+    "lon": 1.602206
+   },
+   "rang": 69,
+   "taux": 18,
+   "cible": 20,
+   "manque": 40,
+   "pm2Terrain": 228.2
   },
   {
    "titre": "Maison 10 pièces 270 m² sur 2 742 m²",
@@ -4770,7 +4846,8 @@
     "https://www.leboncoin.fr/vi/3312360434.htm",
     "https://www.leboncoin.fr/vi/3316208956.htm",
     "https://www.leboncoin.fr/vi/3320631315.htm",
-    "https://www.leboncoin.fr/vi/3325416265.htm"
+    "https://www.leboncoin.fr/vi/3325416265.htm",
+    "https://www.leboncoin.fr/vi/3330106641.htm"
    ],
    "dateAnnonce": "2026-11-18",
    "vuLe": "2026-11-23",
@@ -7957,7 +8034,10 @@
    "taux": 17.3,
    "cible": 20,
    "manque": 45,
-   "pm2Terrain": 117.7
+   "pm2Terrain": 117.7,
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3192851023.htm"
+   ]
   },
   {
    "id": "seloger-recquignies-5178",
