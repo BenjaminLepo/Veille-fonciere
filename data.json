@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T00:16",
+ "maj": "2026-12-18T00:14",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -198,7 +198,9 @@
    ],
    "source": "Bien'ici",
    "url": "https://www.bienici.com/annonce/century-21-202_3833_1076",
-   "autresAnnonces": [],
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3330745448.htm"
+   ],
    "dateAnnonce": "2026-12-16",
    "vuLe": "2026-12-17",
    "score": 63,
@@ -541,7 +543,8 @@
     "https://www.bienici.com/annonce/entities-1054227-3970249",
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiTzU8kU20dMUv2jqYACbhRMS9eF8JVOPbJkSZc5wNWKqAr-fa54A50EX_MSRQkaWHuA-lJHxTgQmDUmDQ3rwNEsNdENZ6NAmVVeqzhjvjHSwH",
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFgzQjzAo1WTwyusBq4TZmITU3DSdF5P2TtueGqTzlNoSJz3aEKHeDBwqQCWlLTE0OVqqHf3USmA8T-Kf49nzQz9kR-RPD65P5oTIDkXxEqyA",
-    "https://www.bienici.com/annonce/entities-1054227-3970250"
+    "https://www.bienici.com/annonce/entities-1054227-3970250",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGGh4y0zPPSDPVoJBat0ff_CXRfn5m1XgUBFGRTFop8ScikBETZi_ezKtuqQj4Ycon2ZPpFcBCPy8a-ByBxeHP8LPKh2dkk5pmUf5dJ7jyuyA"
    ],
    "dateAnnonce": "2026-11-27",
    "vuLe": "2026-11-30",
@@ -1046,6 +1049,42 @@
    "pm2Terrain": 89.1
   },
   {
+   "id": "lbc-3098116354",
+   "titre": "Terrain 9 210 m²",
+   "commune": "Aire-Sur-La-Lys",
+   "insee": "62014",
+   "dep": "62",
+   "type": "Terrain",
+   "surface": 9210,
+   "habitable": null,
+   "prix": 168000,
+   "prixM2": 18,
+   "historiquePrix": [
+    {
+     "date": "2026-12-17",
+     "prix": 168000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3098116354.htm",
+   "autresAnnonces": [],
+   "dateAnnonce": "2026-12-17",
+   "vuLe": "2026-12-18",
+   "score": 76,
+   "scoreCommune": 59.7,
+   "statut": "nouveau",
+   "pourquoi": "Taux SRU et LLS manquants non renseignés (cible 20 %), 369 demandes en attente. 18 €/m² de terrain (réf. commune 64,7 €/m²), vendeur pro. Zonage incertain : 11 des 12 parcelles possibles sont en zone A ou N, à vérifier en priorité.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 13,
+   "taux": null,
+   "cible": 20,
+   "manque": null,
+   "pm2Terrain": 64.7
+  },
+  {
    "titre": "Maison 328 m² sur terrain 8 015 m²",
    "commune": "Steenvoorde",
    "insee": "59580",
@@ -1207,7 +1246,8 @@
    "manque": 190,
    "pm2Terrain": 130.7,
    "autresAnnonces": [
-    "https://www.leboncoin.fr/vi/3327412891.htm"
+    "https://www.leboncoin.fr/vi/3327412891.htm",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGGiFwjqq8mqc15qWuxoj5Bpv6vWbsnyiiIeQkhJxFxQIpI2kawEW3GikwP0mNbRZ4VaUxcG85UKc2p3KCcprzszPurhytOZH08VuR9Et2S0Ig"
    ]
   },
   {
@@ -1840,7 +1880,7 @@
    "vuLe": "2026-12-17",
    "score": 27,
    "scoreCommune": 25.6,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 18 % pour 20 %, environ 40 LLS manquants, 98 demandes en attente. 254 €/m² de terrain (réf. commune 228,2 €/m²), vendeur pro. Même prix et même surface habitable que lbc-3229477319 (2 481 m², déjà écarté) : probablement le même bien.",
    "zonage": {
     "statut": "probable",
@@ -1855,6 +1895,42 @@
    "cible": 20,
    "manque": 40,
    "pm2Terrain": 228.2
+  },
+  {
+   "id": "lbc-3226257100",
+   "titre": "Maison 6 pièces 250 m² sur 2 770 m²",
+   "commune": "Faches-Thumesnil",
+   "insee": "59220",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2770,
+   "habitable": 250,
+   "prix": 998000,
+   "prixM2": 360,
+   "historiquePrix": [
+    {
+     "date": "2026-12-17",
+     "prix": 998000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3226257100.htm",
+   "autresAnnonces": [],
+   "dateAnnonce": "2026-12-17",
+   "vuLe": "2026-12-18",
+   "score": 57,
+   "scoreCommune": 71.3,
+   "statut": "nouveau",
+   "pourquoi": "SRU 19,9 % pour 25 %, environ 387 LLS manquants, 907 demandes en attente. 360 €/m² de terrain (réf. commune 63,2 €/m²), vendeur pro. Même prix et même surface habitable que lbc-3302995758 (2 600 m², déjà écarté) : probablement le même bien remis en ligne.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "oui"
+   },
+   "rang": 3,
+   "taux": 19.9,
+   "cible": 25,
+   "manque": 387,
+   "pm2Terrain": 63.2
   },
   {
    "titre": "Maison 10 pièces 270 m² sur 2 742 m²",
@@ -2033,6 +2109,46 @@
    "cible": 25,
    "manque": 167,
    "pm2Terrain": 338.3
+  },
+  {
+   "id": "lbc-3257317096",
+   "titre": "Maison 8 pièces 257 m² sur 2 371 m² avec piscine",
+   "commune": "Verneuil-En-Halatte",
+   "insee": "60670",
+   "dep": "60",
+   "type": "Maison + terrain",
+   "surface": 2371,
+   "habitable": 257,
+   "prix": 535000,
+   "prixM2": 226,
+   "historiquePrix": [
+    {
+     "date": "2026-12-17",
+     "prix": 535000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3257317096.htm",
+   "autresAnnonces": [],
+   "dateAnnonce": "2026-12-17",
+   "vuLe": "2026-12-18",
+   "score": 37,
+   "scoreCommune": 41.1,
+   "statut": "nouveau",
+   "pourquoi": "SRU 17,6 % pour 20 %, environ 47 LLS manquants, 171 demandes en attente. 226 €/m² de terrain, vendeur pro.",
+   "zonage": {
+    "statut": "probable",
+    "constructible": "oui",
+    "zone": "UB",
+    "zoneLong": "Zone mixte urbanisée et équipée",
+    "lat": 49.265873,
+    "lon": 2.531028
+   },
+   "rang": 44,
+   "taux": 17.6,
+   "cible": 20,
+   "manque": 47,
+   "pm2Terrain": null
   },
   {
    "titre": "Maison 138 m² sur 2 100 m²",
@@ -2498,7 +2614,8 @@
    "source": "Leboncoin (pro)",
    "url": "https://www.leboncoin.fr/vi/3271546794.htm",
    "autresAnnonces": [
-    "https://www.leboncoin.fr/vi/3275990691.htm"
+    "https://www.leboncoin.fr/vi/3275990691.htm",
+    "https://www.leboncoin.fr/vi/3330800656.htm"
    ],
    "dateAnnonce": "2026-11-13",
    "vuLe": "2026-11-16",
@@ -4770,7 +4887,8 @@
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFSnbDCJ5pF5rXQIAK0ktiN1kp9azem6x6j_2aeWEdMIGgxqsOzxLBIOlNhLiK6y4NR8QvYA0uJKvOaR_jkyJ5SQnSXUR84gucyl58Dz20vpRXp",
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFK-oetDM7HjCBjSYlfOOv4RH3zd285DAvRFI8L6JrXMOA6KG-eMhdUNBREtEkAEJ9SMCt_sX27duL1FpB0z-fkc3uX_8FB5WvQRhtPwYN-Mmc",
     "https://www.leboncoin.fr/vi/3320610578.htm",
-    "https://www.bienici.com/annonce/ubiflow-neuf-563782100"
+    "https://www.bienici.com/annonce/ubiflow-neuf-563782100",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGG_zLcipGcXusbOLVJQRtVyFmX0h8xvooODF4dIbDBEZ9JJ8W4SHi4T6r68sInM1DlL4cFKxu4wLwV9j6Y9A9W99XjAwTdzh3MmJg4KwzD5uA"
    ],
    "dateAnnonce": "2026-11-14",
    "vuLe": "2026-11-16",
@@ -5688,6 +5806,42 @@
    "pm2Terrain": 156.5
   },
   {
+   "id": "lbc-3330743716",
+   "titre": "Maison 18 pièces 190 m² sur 2 279 m²",
+   "commune": "Bauvin",
+   "insee": "59052",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2279,
+   "habitable": 190,
+   "prix": 449000,
+   "prixM2": 197,
+   "historiquePrix": [
+    {
+     "date": "2026-12-17",
+     "prix": 449000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3330743716.htm",
+   "autresAnnonces": [],
+   "dateAnnonce": "2026-12-17",
+   "vuLe": "2026-12-18",
+   "score": 43,
+   "scoreCommune": 34.7,
+   "statut": "nouveau",
+   "pourquoi": "SRU 24,9 % pour 25 %, environ 2 LLS manquants, 227 demandes en attente. 197 €/m² de terrain (réf. commune 777,8 €/m²), vendeur pro. Zonage incertain : 4 parcelles possibles, 2 en zone U et 2 en zone A/N.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 56,
+   "taux": 24.9,
+   "cible": 25,
+   "manque": 2,
+   "pm2Terrain": 777.8
+  },
+  {
    "id": "seloger-amiens-2325",
    "titre": "Terrain 2 325 m²",
    "commune": "Amiens",
@@ -6537,6 +6691,33 @@
    "cible": null,
    "manque": null,
    "pm2Terrain": null
+  },
+  {
+   "id": "seloger-faumont-2072",
+   "titre": "Maison semi plain-pied 210 m² sur 2 072 m²",
+   "commune": "Faumont",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2072,
+   "habitable": 210,
+   "prix": 449000,
+   "prixM2": 217,
+   "historiquePrix": [
+    {
+     "date": "2026-12-17",
+     "prix": 449000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGILbxM4xx_Gl3jv8r7nCnvGPK5R-mMpy2QLWbLDpb5n11eHZUyJD6pFuF0opok4kemavSrwzZaeDD76mgsH970rHl23Xm-wcJhw_4lnl3DETxL",
+   "autresAnnonces": [],
+   "dateAnnonce": "2026-12-17",
+   "vuLe": "2026-12-18",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
   },
   {
    "id": "seloger-faumont-4950",
@@ -7907,7 +8088,10 @@
    "taux": 18,
    "cible": 20,
    "manque": 40,
-   "pm2Terrain": 228.2
+   "pm2Terrain": 228.2,
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3292658515.htm"
+   ]
   },
   {
    "id": "seloger-premesques-5559",
