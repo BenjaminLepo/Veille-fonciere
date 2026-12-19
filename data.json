@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T00:16",
+ "maj": "2026-12-20T00:15",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -645,6 +645,41 @@
    "cible": null,
    "manque": null,
    "pm2Terrain": null
+  },
+  {
+   "id": "bienici-iad-france-1983366",
+   "titre": "Maison 172 m²",
+   "commune": "Lestrem",
+   "insee": "62502",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": null,
+   "habitable": 172,
+   "prix": 398000,
+   "prixM2": null,
+   "historiquePrix": [
+    {
+     "date": "2026-12-19",
+     "prix": 398000
+    }
+   ],
+   "source": "Bien'ici (pro)",
+   "url": "https://www.bienici.com/annonce/iad-france-1983366",
+   "dateAnnonce": "2026-12-19",
+   "vuLe": "2026-12-20",
+   "score": 27,
+   "scoreCommune": 44.6,
+   "statut": "nouveau",
+   "pourquoi": "SRU 16,4 % pour 20 %, environ 71 LLS manquants, 144 demandes en attente. Surface du terrain non indiquée (alerte ≥ 2 000 m²), vendeur pro (IAD). Même prix qu'une annonce Citya déjà écartée (169 m²) : peut-être le même bien.",
+   "zonage": {
+    "statut": "introuvable",
+    "constructible": "inconnu"
+   },
+   "rang": 39,
+   "taux": 16.4,
+   "cible": 20,
+   "manque": 71,
+   "pm2Terrain": 71.4
   },
   {
    "titre": "Maison 6 pièces 269 m²",
@@ -2116,7 +2151,10 @@
    "taux": 16.4,
    "cible": 20,
    "manque": 65,
-   "pm2Terrain": 52.4
+   "pm2Terrain": 52.4,
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3331828082.htm"
+   ]
   },
   {
    "id": "lbc-3246999678",
@@ -3990,7 +4028,8 @@
    "autresAnnonces": [
     "https://www.bienici.com/annonce/immo-facile-61667213",
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFh1Xw1GFBWPgo-0djonwj21O_skT2UUryqHgNQC3uAuLbB3j5GibEkbLbsZX4dK0UNd49iTRukNW_pHOijM3-xcaj02T9qFR1vZCJZKUN77B0",
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGJjue1QI0BRwbYQa2p3K0pg1XNltMTKngCkfR_Xmuw5ScH87UUATP-i4jbdyysfSu_VVgtm5wKviMno54OnE3qh_zz-dgmoqxMMoitd3QBiXks"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGJjue1QI0BRwbYQa2p3K0pg1XNltMTKngCkfR_Xmuw5ScH87UUATP-i4jbdyysfSu_VVgtm5wKviMno54OnE3qh_zz-dgmoqxMMoitd3QBiXks",
+    "https://www.leboncoin.fr/vi/3331447802.htm"
    ],
    "dateAnnonce": "2026-11-04",
    "vuLe": "2026-11-09",
@@ -4628,7 +4667,10 @@
    "taux": 11.2,
    "cible": 20,
    "manque": 142,
-   "pm2Terrain": 199.9
+   "pm2Terrain": 199.9,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGL_dIDRdSR5Z83G1bCDecLiPEdZ7EmVs-csKYk3csqVcwZ0zqd3w5709JZpnSKyHV50Yj0n08SY_W6VgfJzzO_z34iWs9ZLZTwxy9Btm-OmNxG"
+   ]
   },
   {
    "titre": "Maison 110 m² sur terrain 2 075 m²",
@@ -8129,6 +8171,32 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-millonfosse-2441",
+   "titre": "Longère 177 m² sur 2 441 m² (viager)",
+   "commune": "Millonfosse",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2441,
+   "habitable": 177,
+   "prix": 205515,
+   "prixM2": 84,
+   "historiquePrix": [
+    {
+     "date": "2026-12-19",
+     "prix": 205515
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGMERzoMkLAVn_fp5qNzQNFMcJUDQYVON_3J1vX1j7c5VouhAejt-UcBs7rjbDkQNu2NZoT7PcFGlv3eoRiT5lS0KMOqQogL-gNdfGxM27hRLf1",
+   "dateAnnonce": "2026-12-19",
+   "vuLe": "2026-12-20",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU. Viager : bouquet 205 515 € + 1 537 €/mois."
   },
   {
    "id": "seloger-millonfosse-2500",
