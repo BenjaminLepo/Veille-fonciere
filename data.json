@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T00:15",
+ "maj": "2026-12-21T00:19",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -421,7 +421,8 @@
     "https://www.leboncoin.fr/vi/3306663022.htm",
     "https://www.leboncoin.fr/vi/3306445773.htm",
     "https://www.leboncoin.fr/vi/3325579214.htm",
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF9Yl4BQwWZRHeYoIJNELviVxAhtiks_nheDLrb7wFVmTAtC5egsjGuY9kxUbIbMm5-GI_2kP527rpnoa73TUxGBsB9qzt25bGD9GstRb96_Goi"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF9Yl4BQwWZRHeYoIJNELviVxAhtiks_nheDLrb7wFVmTAtC5egsjGuY9kxUbIbMm5-GI_2kP527rpnoa73TUxGBsB9qzt25bGD9GstRb96_Goi",
+    "https://www.leboncoin.fr/vi/3332330158.htm"
    ],
    "dateAnnonce": "2026-11-06",
    "vuLe": "2026-11-09",
@@ -648,15 +649,15 @@
   },
   {
    "id": "bienici-iad-france-1983366",
-   "titre": "Maison 172 m²",
+   "titre": "Maison 172 m² sur 3 144 m²",
    "commune": "Lestrem",
    "insee": "62502",
    "dep": "62",
    "type": "Maison + terrain",
-   "surface": null,
+   "surface": 3144,
    "habitable": 172,
    "prix": 398000,
-   "prixM2": null,
+   "prixM2": 127,
    "historiquePrix": [
     {
      "date": "2026-12-19",
@@ -667,19 +668,26 @@
    "url": "https://www.bienici.com/annonce/iad-france-1983366",
    "dateAnnonce": "2026-12-19",
    "vuLe": "2026-12-20",
-   "score": 27,
+   "score": 53,
    "scoreCommune": 44.6,
    "statut": "nouveau",
-   "pourquoi": "SRU 16,4 % pour 20 %, environ 71 LLS manquants, 144 demandes en attente. Surface du terrain non indiquée (alerte ≥ 2 000 m²), vendeur pro (IAD). Même prix qu'une annonce Citya déjà écartée (169 m²) : peut-être le même bien.",
+   "pourquoi": "SRU 16,4 % pour 20 %, environ 71 LLS manquants, 144 demandes en attente. Terrain de 3 144 m² (annonce SeLoger du 20/12), 127 €/m² (réf. commune 71 €/m²), vendeur pro (IAD). Zone U probable (parcelle BY 44). Même prix qu'une annonce Citya déjà écartée (169 m²) : peut-être le même bien.",
    "zonage": {
-    "statut": "introuvable",
-    "constructible": "inconnu"
+    "statut": "probable",
+    "constructible": "oui",
+    "zone": "U",
+    "zoneLong": "Zone urbaine mixte de densite moyenne (correspondant au bourg et aux hameaux anciens) affectee a l'habitat, aux equipements d'interet collectif, aux commerces et services, ainsi qi'aux activites peu nuisantes admissibles a proximite des habitations",
+    "lat": 50.607664,
+    "lon": 2.668818
    },
    "rang": 39,
    "taux": 16.4,
    "cible": 20,
    "manque": 71,
-   "pm2Terrain": 71.4
+   "pm2Terrain": 71.4,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGL7EXReZ8JddVw9x5yuarajg3scIN0uczREZab_0vsHjRYoPfG075oeWizPDdaMfH6lKmGVNZAl4LNnKKtNy9as9HmxmaG-o-NEVFSUkcze9KO"
+   ]
   },
   {
    "titre": "Maison 6 pièces 269 m²",
@@ -2044,6 +2052,42 @@
    "cible": 25,
    "manque": 387,
    "pm2Terrain": 63.2
+  },
+  {
+   "id": "lbc-3228370721",
+   "titre": "Maison 5 pièces 126 m² sur 2 798 m²",
+   "commune": "Hergnies",
+   "insee": "59301",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2798,
+   "habitable": 126,
+   "prix": 290000,
+   "prixM2": 104,
+   "historiquePrix": [
+    {
+     "date": "2026-12-20",
+     "prix": 290000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3228370721.htm",
+   "autresAnnonces": [],
+   "dateAnnonce": "2026-12-20",
+   "vuLe": "2026-12-21",
+   "score": 57,
+   "scoreCommune": 52.9,
+   "statut": "nouveau",
+   "pourquoi": "SRU 12,9 % pour 20 %, environ 125 LLS manquants, 78 demandes en attente. 104 €/m² de terrain (réf. commune 80 €/m²), exclusivité d'agence pro (Laforêt Valenciennes). Zonage incertain : 5 parcelles possibles, 4 en zone A et 1 en zone UB.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 28,
+   "taux": 12.9,
+   "cible": 20,
+   "manque": 125,
+   "pm2Terrain": 80
   },
   {
    "titre": "Maison 10 pièces 270 m² sur 2 742 m²",
@@ -3466,6 +3510,42 @@
    "cible": 25,
    "manque": 0,
    "pm2Terrain": 234.7
+  },
+  {
+   "id": "lbc-3294221201",
+   "titre": "Maison 7 pièces 250 m² sur 5 419 m²",
+   "commune": "Bresles",
+   "insee": "60103",
+   "dep": "60",
+   "type": "Maison + terrain",
+   "surface": 5419,
+   "habitable": 250,
+   "prix": 582000,
+   "prixM2": 107,
+   "historiquePrix": [
+    {
+     "date": "2026-12-20",
+     "prix": 582000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3294221201.htm",
+   "autresAnnonces": [],
+   "dateAnnonce": "2026-12-20",
+   "vuLe": "2026-12-21",
+   "score": 49,
+   "scoreCommune": 31,
+   "statut": "nouveau",
+   "pourquoi": "SRU 22,2 % pour 20 % (objectif atteint), 138 demandes en attente. 107 €/m² de terrain (réf. commune 144 €/m²), vendeur pro. Parcelle non retrouvée au cadastre par la surface : zonage à vérifier.",
+   "zonage": {
+    "statut": "introuvable",
+    "constructible": "inconnu"
+   },
+   "rang": 64,
+   "taux": 22.2,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": 144.2
   },
   {
    "titre": "Maison 23 pièces 800 m² sur 4 000 m² avec piscine (Moulin-le-Comte)",
@@ -6071,6 +6151,42 @@
    "cible": 25,
    "manque": 232,
    "pm2Terrain": 306
+  },
+  {
+   "id": "lbc-3332491491",
+   "titre": "Terrain 2 700 m²",
+   "commune": "Hasnon",
+   "insee": "59284",
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 2700,
+   "habitable": null,
+   "prix": 180000,
+   "prixM2": 67,
+   "historiquePrix": [
+    {
+     "date": "2026-12-20",
+     "prix": 180000
+    }
+   ],
+   "source": "Leboncoin (particulier)",
+   "url": "https://www.leboncoin.fr/vi/3332491491.htm",
+   "autresAnnonces": [],
+   "dateAnnonce": "2026-12-20",
+   "vuLe": "2026-12-21",
+   "score": 58,
+   "scoreCommune": 39.9,
+   "statut": "nouveau",
+   "pourquoi": "SRU 15,3 % pour 20 %, environ 72 LLS manquants, 76 demandes en attente. 67 €/m² de terrain (réf. commune 106 €/m²), vendeur particulier. Zonage incertain : 9 parcelles possibles, 4 en zone AU et 5 en zone N.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 47,
+   "taux": 15.3,
+   "cible": 20,
+   "manque": 72,
+   "pm2Terrain": 106.4
   },
   {
    "id": "seloger-amiens-2325",
