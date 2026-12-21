@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T00:19",
+ "maj": "2026-12-22T00:16",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -1648,6 +1648,41 @@
    "cible": 20,
    "manque": 71,
    "pm2Terrain": 71.4
+  },
+  {
+   "id": "lbc-3196436109",
+   "titre": "Terrain 2 186 m²",
+   "commune": "Lillers",
+   "insee": "62516",
+   "dep": "62",
+   "type": "Terrain",
+   "surface": 2186,
+   "habitable": null,
+   "prix": 95000,
+   "prixM2": 43,
+   "historiquePrix": [
+    {
+     "date": "2026-12-21",
+     "prix": 95000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3196436109.htm",
+   "dateAnnonce": "2026-12-21",
+   "vuLe": "2026-12-22",
+   "score": 71,
+   "scoreCommune": 67,
+   "statut": "nouveau",
+   "pourquoi": "SRU 23,9 % pour 20 % (aucun LLS manquant affiché). 43 €/m² de terrain (réf. commune 70,1 €/m²), vendeur pro.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "inconnu"
+   },
+   "rang": 75,
+   "taux": 23.9,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": 70.1
   },
   {
    "titre": "Maison 6 pièces 151 m²",
@@ -6099,7 +6134,8 @@
    "source": "Leboncoin (pro)",
    "url": "https://www.leboncoin.fr/vi/3331333370.htm",
    "autresAnnonces": [
-    "https://www.bienici.com/annonce/safti-1-1754960"
+    "https://www.bienici.com/annonce/safti-1-1754960",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGOUFLX1GdaY1MVDqGNHH9yCfteMxHWS8hthFTyuS9AUWwjspjmYo2SWw8unIM9Vp4TS_xIfqDTzJhavuv1h0M4LlK3-kXKtniwPOpgRLwqZQ"
    ],
    "dateAnnonce": "2026-12-18",
    "vuLe": "2026-12-19",
@@ -7591,6 +7627,37 @@
    "pm2Terrain": 80
   },
   {
+   "id": "seloger-hinges-5856",
+   "titre": "Maison 218 m² sur 5 856 m²",
+   "commune": "Hinges",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 5856,
+   "habitable": 218.36,
+   "prix": 795000,
+   "prixM2": 136,
+   "historiquePrix": [
+    {
+     "date": "2026-12-21",
+     "prix": 795000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGN1rADWg0ZUOFXNdSsT59imMB7kyFPEmj7Gdyfiw4A66x8ISeP7_KrjVyvoKm5ONb4-MQ0qOmxYyz9Z1GrwpF_W9y5DFOXYyfmETusL1Kv3K2i",
+   "dateAnnonce": "2026-12-21",
+   "vuLe": "2026-12-22",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "id": "seloger-houplines-6580",
    "titre": "Maison 570 m² sur terrain 6 580 m²",
    "commune": "Houplines",
@@ -7633,7 +7700,8 @@
    "manque": 189,
    "pm2Terrain": null,
    "autresAnnonces": [
-    "https://www.leboncoin.fr/vi/3282983057.htm"
+    "https://www.leboncoin.fr/vi/3282983057.htm",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGMRx12XPQnLg4x3OHVmgV4Pv94JeMNMKQIqprEUDsZmSLe8UoAaeGqnelSqDiHxnZ98aEwAXxWQygIrdi90xrgsM5CEKpejMyNOnoAV_QpJw"
    ]
   },
   {
