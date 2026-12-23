@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T00:18",
+ "maj": "2026-12-24T00:16",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -2380,6 +2380,45 @@
    "cible": 20,
    "manque": 47,
    "pm2Terrain": null
+  },
+  {
+   "id": "lbc-3261341631",
+   "titre": "Maison 325 m² sur 3 245 m²",
+   "commune": "Croix",
+   "insee": "59163",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 3245,
+   "habitable": 325,
+   "prix": 1380000,
+   "prixM2": 425,
+   "historiquePrix": [
+    {
+     "date": "2026-12-23",
+     "prix": 1380000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3261341631.htm",
+   "dateAnnonce": "2026-12-23",
+   "vuLe": "2026-12-24",
+   "score": 52,
+   "scoreCommune": 58.9,
+   "statut": "nouveau",
+   "pourquoi": "SRU 23 % pour 25 %, environ 191 LLS manquants, 1 674 demandes en attente. 425 €/m² de terrain (réf. commune 640 €/m²), vendeur pro ; secteur Fer à Cheval, zone UGB6.2 probable.",
+   "zonage": {
+    "statut": "probable",
+    "constructible": "oui",
+    "zone": "UGB6.2",
+    "zoneLong": "Villes des grands boulevards - Tissu résidentiel pavillonnaire",
+    "lat": 50.669522,
+    "lon": 3.167367
+   },
+   "rang": 15,
+   "taux": 23,
+   "cible": 25,
+   "manque": 191,
+   "pm2Terrain": 640.4
   },
   {
    "titre": "Maison 138 m² sur 2 100 m²",
@@ -6331,6 +6370,45 @@
    "pm2Terrain": 306
   },
   {
+   "id": "lbc-3333786280",
+   "titre": "Terrain 2 000 m²",
+   "commune": "Hallennes-lez-Haubourdin",
+   "insee": "59278",
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 2000,
+   "habitable": null,
+   "prix": 1,
+   "prixM2": 0,
+   "historiquePrix": [
+    {
+     "date": "2026-12-23",
+     "prix": 1
+    }
+   ],
+   "source": "Leboncoin (particulier)",
+   "url": "https://www.leboncoin.fr/vi/3333786280.htm",
+   "dateAnnonce": "2026-12-23",
+   "vuLe": "2026-12-24",
+   "score": 13,
+   "scoreCommune": 54.2,
+   "statut": "nouveau",
+   "pourquoi": "Zone A/N probable (zone A). SRU 15,6 % pour 25 %, environ 180 LLS manquants, 198 demandes en attente. Prix affiché 1 € (prix non communiqué, aucun bonus), particulier.",
+   "zonage": {
+    "statut": "probable",
+    "constructible": "non",
+    "zone": "A",
+    "zoneLong": "Zone agricole",
+    "lat": 50.603584,
+    "lon": 2.964817
+   },
+   "rang": 27,
+   "taux": 15.6,
+   "cible": 25,
+   "manque": 180,
+   "pm2Terrain": null
+  },
+  {
    "id": "seloger-amiens-2325",
    "titre": "Terrain 2 325 m²",
    "commune": "Amiens",
@@ -7345,7 +7423,10 @@
    "taux": 23.6,
    "cible": 20,
    "manque": 0,
-   "pm2Terrain": null
+   "pm2Terrain": null,
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3261078917.htm"
+   ]
   },
   {
    "id": "seloger-givenchy-en-gohelle-3320",
@@ -8691,6 +8772,32 @@
    "autresAnnonces": [
     "https://www.leboncoin.fr/vi/3292658515.htm"
    ]
+  },
+  {
+   "id": "seloger-pont-de-metz-16154",
+   "titre": "Maison 160 m² sur 16 154 m²",
+   "commune": "Pont-de-Metz",
+   "insee": null,
+   "dep": "80",
+   "type": "Maison + terrain",
+   "surface": 16154,
+   "habitable": 160,
+   "prix": 180000,
+   "prixM2": 11,
+   "historiquePrix": [
+    {
+     "date": "2026-12-23",
+     "prix": 180000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTksInQiOjYwMzAsInMiOjUxfQAzAAAAAAGQ_pUthufwMvvIFe5ZmT4nuI5JRKQ0QEzU_CGI3p6VKUaUdsk8wVyMcBLUWhm_8wQbHzpJRQXsz2x22IWfbh42Sr6qkp1JWzmRxwHdBxQg96OE",
+   "dateAnnonce": "2026-12-23",
+   "vuLe": "2026-12-24",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
   },
   {
    "id": "seloger-premesques-5559",
