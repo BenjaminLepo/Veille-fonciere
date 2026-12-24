@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T00:16",
+ "maj": "2026-12-25T00:16",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -6367,7 +6367,10 @@
    "taux": 19.2,
    "cible": 25,
    "manque": 232,
-   "pm2Terrain": 306
+   "pm2Terrain": 306,
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3334526936.htm"
+   ]
   },
   {
    "id": "lbc-3333786280",
@@ -6407,6 +6410,80 @@
    "cible": 25,
    "manque": 180,
    "pm2Terrain": null
+  },
+  {
+   "id": "lbc-3334464005",
+   "titre": "Terrain 2 259 m²",
+   "commune": "Flines-Lez-Raches",
+   "insee": "59239",
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 2259,
+   "habitable": null,
+   "prix": 120000,
+   "prixM2": 53,
+   "historiquePrix": [
+    {
+     "date": "2026-12-24",
+     "prix": 120000
+    }
+   ],
+   "source": "Leboncoin (particulier)",
+   "url": "https://www.leboncoin.fr/vi/3334464005.htm",
+   "dateAnnonce": "2026-12-24",
+   "vuLe": "2026-12-25",
+   "score": 67,
+   "scoreCommune": 58.8,
+   "statut": "nouveau",
+   "pourquoi": "Zonage incertain : les 6 parcelles candidates sont en zone A ou N (Nzh). SRU 12,1 % pour 20 %, environ 190 LLS manquants, 134 demandes en attente. 53 €/m² de terrain (réf. commune 130,7 €/m²), particulier. Peut-être le terrain de 2 250 m² déjà écarté (lbc-3307574477, 159 900 €).",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "non"
+   },
+   "rang": 16,
+   "taux": 12.1,
+   "cible": 20,
+   "manque": 190,
+   "pm2Terrain": 130.7
+  },
+  {
+   "id": "lbc-3334488997",
+   "titre": "Maison 140 m² sur 2 469 m²",
+   "commune": "Merville",
+   "insee": "59400",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2469,
+   "habitable": 140,
+   "prix": 219300,
+   "prixM2": 89,
+   "historiquePrix": [
+    {
+     "date": "2026-12-24",
+     "prix": 219300
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3334488997.htm",
+   "dateAnnonce": "2026-12-24",
+   "vuLe": "2026-12-25",
+   "score": 60,
+   "scoreCommune": 44.2,
+   "statut": "nouveau",
+   "pourquoi": "SRU 21 % pour 20 % (objectif atteint), 274 demandes en attente. 89 €/m² de terrain (réf. commune 130,5 €/m²), vendeur pro.",
+   "zonage": {
+    "statut": "probable",
+    "constructible": "oui",
+    "zone": "UB",
+    "zoneLong": "Zone urbaine correspondant au centre de Merville",
+    "lat": 50.647306,
+    "lon": 2.647537
+   },
+   "rang": 40,
+   "taux": 21,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": 130.5
   },
   {
    "id": "seloger-amiens-2325",
@@ -7968,7 +8045,8 @@
    "source": "SeLoger (pro)",
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTpKOyD9lesEnxl8-PLCI-NINkW6kukAhvLn6r_k0PK_4qJnm06Jx5Un-U4puRTKfv-3kji8SgRAc5dl9TTJ3TSCrGtROEzBJtmIVO_mYLOBD3",
    "autresAnnonces": [
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTucZUF3uV-njuRAln4tPZrW6RiGL_DCptxcujtRXFLrQLjek9AmDyv6bA7exRrufLxdFJ0uOu7KXv1n0EWWjdaRYtl0ZziB7wKYnGVPjetzcK"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTucZUF3uV-njuRAln4tPZrW6RiGL_DCptxcujtRXFLrQLjek9AmDyv6bA7exRrufLxdFJ0uOu7KXv1n0EWWjdaRYtl0ZziB7wKYnGVPjetzcK",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGTf-id1Q3a-3qR47rYUrxUY-Ij_FRi-HEZ3VULDUdh0W4cQkzWha4A-alwxIxaMGS2u3CBXx_eHnGAv9Dt2QlE8CXP5NzNhTEu7zfJWlCX42WP"
    ],
    "dateAnnonce": "2026-11-21",
    "vuLe": "2026-11-26",
