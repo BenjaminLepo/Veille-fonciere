@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T00:16",
+ "maj": "2026-12-26T00:11",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -7530,6 +7530,37 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-glisy-15055",
+   "titre": "Terrain de loisirs 15 055 m²",
+   "commune": "Glisy",
+   "insee": null,
+   "dep": "80",
+   "type": "Terrain",
+   "surface": 15055,
+   "habitable": null,
+   "prix": 100000,
+   "prixM2": 7,
+   "historiquePrix": [
+    {
+     "date": "2026-12-25",
+     "prix": 100000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGUmD5P6NLt6Aj7vvE2NRvL589lL5zVGb_fklscGb5KwPh3uUqVIhJxXLep8DqZIM9kP3SSymzw9coufNWylQWDg-5JsuGHTeK1tkuTG_Skse36",
+   "dateAnnonce": "2026-12-25",
+   "vuLe": "2026-12-26",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
   },
   {
    "id": "seloger-gonnehem-2749",
