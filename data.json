@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T00:11",
+ "maj": "2026-12-27T00:16",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -5070,7 +5070,8 @@
    "autresAnnonces": [
     "https://www.bienici.com/annonce/entities-1039527-3862252",
     "https://www.leboncoin.fr/vi/3307620845.htm",
-    "https://www.bienici.com/annonce/entities-1039527-3862305"
+    "https://www.bienici.com/annonce/entities-1039527-3862305",
+    "https://www.leboncoin.fr/vi/3335264622.htm"
    ],
    "dateAnnonce": "2026-11-12",
    "vuLe": "2026-11-16",
@@ -5236,7 +5237,9 @@
     "https://www.leboncoin.fr/vi/3320610578.htm",
     "https://www.bienici.com/annonce/ubiflow-neuf-563782100",
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGG_zLcipGcXusbOLVJQRtVyFmX0h8xvooODF4dIbDBEZ9JJ8W4SHi4T6r68sInM1DlL4cFKxu4wLwV9j6Y9A9W99XjAwTdzh3MmJg4KwzD5uA",
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGKZDaexSKYvVtyrIDnDQG8c7z6WVOhFoZhNpnU6HElzGDoPiFrP8GsOFe8s41gqmrmad2h7AHL2Fj-ulRfxrH-lN1njhUkYL_irBmAA-jVqQ"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGKZDaexSKYvVtyrIDnDQG8c7z6WVOhFoZhNpnU6HElzGDoPiFrP8GsOFe8s41gqmrmad2h7AHL2Fj-ulRfxrH-lN1njhUkYL_irBmAA-jVqQ",
+    "https://www.leboncoin.fr/vi/3335264515.htm",
+    "https://www.bienici.com/annonce/entities-1039562-3963040"
    ],
    "dateAnnonce": "2026-11-14",
    "vuLe": "2026-11-16",
@@ -7583,6 +7586,32 @@
    "url": "https://www.seloger.com/annonce/achat/hauts-de-france/pas-de-calais-62/gonnehem-62920/26HAU68Y1ZBR",
    "dateAnnonce": "2026-11-24",
    "vuLe": "2026-11-25",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
+  },
+  {
+   "id": "seloger-gruson-2376",
+   "titre": "Maison 185 m² sur terrain 2 376 m²",
+   "commune": "Gruson",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2376,
+   "habitable": 185,
+   "prix": 868000,
+   "prixM2": 365,
+   "historiquePrix": [
+    {
+     "date": "2026-12-26",
+     "prix": 868000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGV0yHunBuGWrTmPHM9Drvi--J1rzsALtSYBEBFEJDEfZT1oH0q-kA0hegXRUjHSlGEOBuZRv4OnS3IgHP1yoNX5g4Z1yq5OVApxmnoW8Wxpmvy",
+   "dateAnnonce": "2026-12-26",
+   "vuLe": "2026-12-27",
    "score": 0,
    "scoreCommune": null,
    "statut": "ecarte",
