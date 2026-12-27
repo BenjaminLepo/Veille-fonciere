@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T00:16",
+ "maj": "2026-12-28T00:12",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -2505,8 +2505,8 @@
    "type": "Maison + terrain",
    "surface": 2375,
    "habitable": 99,
-   "prix": 259000,
-   "prixM2": 109,
+   "prix": 237000,
+   "prixM2": 100,
    "historiquePrix": [
     {
      "date": "2026-10-31",
@@ -2515,6 +2515,10 @@
     {
      "date": "2026-12-03",
      "prix": 259000
+    },
+    {
+     "date": "2026-12-28",
+     "prix": 237000
     }
    ],
    "source": "Leboncoin (pro)",
@@ -2524,7 +2528,7 @@
    "score": 47,
    "scoreCommune": 40.7,
    "statut": "ecarte",
-   "pourquoi": "SRU 19,1 % pour 20 %, environ 22 LLS manquants, 192 demandes en attente. 126 €/m² de terrain (réf. commune 205 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 02/11). Prix passé de 299 000 à 259 000 € le 03/12 (annonce SeLoger SAFTI).",
+   "pourquoi": "SRU 19,1 % pour 20 %, environ 22 LLS manquants, 192 demandes en attente. 126 €/m² de terrain (réf. commune 205 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 02/11). Prix passé de 299 000 à 259 000 € le 03/12 (annonce SeLoger SAFTI). Prix passé de 259 000 à 237 000 € le 28/12 (annonce SeLoger).",
    "id": "lbc-3262695443",
    "rang": 45,
    "taux": 19.1,
@@ -3904,12 +3908,16 @@
    "type": "Maison + terrain",
    "surface": 9796,
    "habitable": 276,
-   "prix": 633999,
-   "prixM2": 65,
+   "prix": 546000,
+   "prixM2": 56,
    "historiquePrix": [
     {
      "date": "2026-11-01",
      "prix": 633999
+    },
+    {
+     "date": "2026-12-28",
+     "prix": 546000
     }
    ],
    "source": "Leboncoin (pro)",
@@ -3919,7 +3927,7 @@
    "score": 81,
    "scoreCommune": 68.6,
    "statut": "ecarte",
-   "pourquoi": "SRU 9,8 % pour 20 %, environ 183 LLS manquants, 146 demandes en attente. 65 €/m² de terrain (réf. commune 42 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 02/11).",
+   "pourquoi": "SRU 9,8 % pour 20 %, environ 183 LLS manquants, 146 demandes en attente. 65 €/m² de terrain (réf. commune 42 €/m²), vendeur pro. Zonage non vérifié (cadastre injoignable le 02/11). Prix passé de 633 999 à 546 000 € le 28/12.",
    "id": "lbc-3298910272",
    "rang": 5,
    "taux": 9.8,
@@ -4960,7 +4968,8 @@
    "url": "https://www.leboncoin.fr/vi/3306332525.htm",
    "autresAnnonces": [
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFL0zwZ38PPHc-2gzKTWW8FuPGtK6e7TuVFJgw4-3BoVtY_jUsFwJpZX-qP6NixeeyKHNcMuCSmgRmmVANgO54ly20AaLR3yB8ffqKeseXMcg",
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF7tfMoj0FQvj9U29Q_08CibGwsAe1VpTfJhQobF-6ntjOxtjM_c5WW4NUHp2MiZtr2nZH8lJAs95LgCnUgYJ8ofemNtqICwM1dBbLC47JTA1A"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF7tfMoj0FQvj9U29Q_08CibGwsAe1VpTfJhQobF-6ntjOxtjM_c5WW4NUHp2MiZtr2nZH8lJAs95LgCnUgYJ8ofemNtqICwM1dBbLC47JTA1A",
+    "https://www.leboncoin.fr/vi/3258405983.htm"
    ],
    "dateAnnonce": "2026-11-11",
    "vuLe": "2026-11-16",
@@ -6957,6 +6966,37 @@
    "pm2Terrain": 211
   },
   {
+   "id": "seloger-cassel-6000",
+   "titre": "Terrain 6 000 m² (dont 3 524 m² à bâtir)",
+   "commune": "Cassel",
+   "insee": null,
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 6000,
+   "habitable": null,
+   "prix": 475000,
+   "prixM2": 79,
+   "historiquePrix": [
+    {
+     "date": "2026-12-28",
+     "prix": 475000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGWn5qOGbdgP_EvgZQw1mN64xzMpIBtlQ3raRCTweDzxX3tUVu6KIltxknKKgdeXh13BRuSOm22qXx5JmkU_MOZNI0M7e-16H_rytgT0npYnMX0",
+   "dateAnnonce": "2026-12-28",
+   "vuLe": "2026-12-28",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
    "id": "seloger-chereng-4090",
    "titre": "Terrain 4 090 m²",
    "commune": "Chéreng",
@@ -8136,6 +8176,37 @@
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwmMLjFHwd6dBwaQYBumY5a3ejfOh4vG1h606yVF4On6avw0iRxB1qiLQrQtQr-YJjV91a-vjqUjPJJQlnRxJ5AH-nUfeC9O7tblIhmq-ZGTdn",
    "dateAnnonce": "2026-12-05",
    "vuLe": "2026-12-07",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
+   "id": "seloger-la-couture-2163",
+   "titre": "Maison 194 m² sur 2 163 m²",
+   "commune": "La Couture",
+   "insee": null,
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 2163,
+   "habitable": 194,
+   "prix": 430000,
+   "prixM2": 199,
+   "historiquePrix": [
+    {
+     "date": "2026-12-28",
+     "prix": 430000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGWi1fnZD19iocOTqtdkdmiRVlHsU2Lrui80s_eMhc5Tuqmt1UJrMBVUYTdJ8BEceLHW161YEk-8TI_sZOe7QDccMSgWgs3xs8MfDhCKBLgbJAP",
+   "dateAnnonce": "2026-12-28",
+   "vuLe": "2026-12-28",
    "score": 0,
    "scoreCommune": null,
    "statut": "ecarte",
