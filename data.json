@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T00:12",
+ "maj": "2026-12-29T00:14",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -114,25 +114,30 @@
    "type": "Maison + terrain",
    "surface": 14600,
    "habitable": 250,
-   "prix": 70375,
+   "prix": 66656,
    "prixM2": 5,
    "historiquePrix": [
     {
      "date": "2026-11-18",
      "prix": 70375
+    },
+    {
+     "date": "2026-12-29",
+     "prix": 66656
     }
    ],
    "source": "Bien'ici (pro)",
    "url": "https://www.bienici.com/annonce/ag757026-560685326",
    "autresAnnonces": [
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFK0qwYeB5l49mUGqNOBSGogXOP9CU6IszP6KkFv_bikPP-RFbyTcFVvf4fnI3m1F7dVA7Ni-_GGYFvFryosLOXgcO1G5zcuhH97PV7vB7ym6_l"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFK0qwYeB5l49mUGqNOBSGogXOP9CU6IszP6KkFv_bikPP-RFbyTcFVvf4fnI3m1F7dVA7Ni-_GGYFvFryosLOXgcO1G5zcuhH97PV7vB7ym6_l",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGXUHhGOdxfyQbU-d3VreqVvRSKE6shLuUKiX4cbdEfumKzmZVEbOlc2tExruJw1F68EDbeJY-drsx_bYD607nz9OXJWNfZbPRHnyL9iVAYNAM"
    ],
    "dateAnnonce": "2026-11-18",
    "vuLe": "2026-11-23",
    "score": 42,
    "scoreCommune": 36.6,
    "statut": "ecarte",
-   "pourquoi": "SRU 21,2 % pour 20 %, environ 0 LLS manquants, 272 demandes en attente. 5 €/m² de terrain (réf. commune 123,8 €/m²), vendeur pro. Viager occupé : prix = bouquet, plus rente de 1 762 €/mois (terrain 14 600 m² selon SeLoger).",
+   "pourquoi": "SRU 21,2 % pour 20 %, environ 0 LLS manquants, 272 demandes en attente. 5 €/m² de terrain (réf. commune 123,8 €/m²), vendeur pro. Viager occupé : prix = bouquet, plus rente de 1 762 €/mois (terrain 14 600 m² selon SeLoger). Prix passé de 70 375 à 66 656 € le 29/12 (bouquet ; rente annoncée 1 500 €/mois sur SeLoger).",
    "zonage": {
     "statut": "probable",
     "constructible": "oui",
@@ -4227,7 +4232,8 @@
     "https://www.bienici.com/annonce/immo-facile-61667213",
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFh1Xw1GFBWPgo-0djonwj21O_skT2UUryqHgNQC3uAuLbB3j5GibEkbLbsZX4dK0UNd49iTRukNW_pHOijM3-xcaj02T9qFR1vZCJZKUN77B0",
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGJjue1QI0BRwbYQa2p3K0pg1XNltMTKngCkfR_Xmuw5ScH87UUATP-i4jbdyysfSu_VVgtm5wKviMno54OnE3qh_zz-dgmoqxMMoitd3QBiXks",
-    "https://www.leboncoin.fr/vi/3331447802.htm"
+    "https://www.leboncoin.fr/vi/3331447802.htm",
+    "https://www.bienici.com/annonce/iad-france-2120482"
    ],
    "dateAnnonce": "2026-11-04",
    "vuLe": "2026-11-09",
@@ -5974,7 +5980,8 @@
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFm28tZ_Ab7bG0oOVWmio7HHu91vVGcaL0DUwwbBNTBYQdgs6Uz6eTWpDz-rwKwQZEFtGGUhfvzkmRexnXYBuhhIqiQr0PXYOXj2fAyKSKK3Q",
     "https://www.leboncoin.fr/vi/3322994991.htm",
     "https://www.bienici.com/annonce/citya-1-997-NDF-WING-25103",
-    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtVb9LnWBiOOIASQuCWbRL5IvyMy6f_eKVVSMyrRlWDlDlyH11s51LuaAAGfFsjkDDvNrzvCwzqBNdMo4UxeUq0hSylNQ70KqcVn5hcKIRgg"
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtVb9LnWBiOOIASQuCWbRL5IvyMy6f_eKVVSMyrRlWDlDlyH11s51LuaAAGfFsjkDDvNrzvCwzqBNdMo4UxeUq0hSylNQ70KqcVn5hcKIRgg",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGYHssoMM3hTjIBIuSzFvTZulHfjPsByFplu0U8SzmJ0-tMnjbKOq5oSI7wZ7HzcADZZqmc3ZAT_tOib7lGn_z1TMbHsUGuAp_m7fImkZaoI_s"
    ],
    "dateAnnonce": "2026-12-01",
    "vuLe": "2026-12-01",
@@ -6344,7 +6351,10 @@
    "taux": 12.1,
    "cible": 20,
    "manque": 190,
-   "pm2Terrain": 130.7
+   "pm2Terrain": 130.7,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGXp2qY7XvhknF6K5iBC-qRQvRDYEg60IS3rk2wlIVf7h4fY2TD-IlFuscutTVIhhvMgjX-qzMcqV3Wz4dVli5hgbClQaR3Wz-DxexIZ1eafaRO"
+   ]
   },
   {
    "id": "lbc-3333556124",
@@ -6986,6 +6996,37 @@
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGWn5qOGbdgP_EvgZQw1mN64xzMpIBtlQ3raRCTweDzxX3tUVu6KIltxknKKgdeXh13BRuSOm22qXx5JmkU_MOZNI0M7e-16H_rytgT0npYnMX0",
    "dateAnnonce": "2026-12-28",
    "vuLe": "2026-12-28",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
+   "id": "seloger-chereng-2347",
+   "titre": "Maison 183 m² sur 2 347 m²",
+   "commune": "Chéreng",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2347,
+   "habitable": 183,
+   "prix": 850000,
+   "prixM2": 362,
+   "historiquePrix": [
+    {
+     "date": "2026-12-28",
+     "prix": 850000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGXTAcy3ogkOv9fMM1QfBMzKfzo_rHJuKQre26QQtHtWJVKCNnLEvwWkzhunPkkNmgUU8wgwzYs1nF2WEEwLzy5dsxvTZyf-LpmYZbD-c5mrw2S",
+   "dateAnnonce": "2026-12-28",
+   "vuLe": "2026-12-29",
    "score": 0,
    "scoreCommune": null,
    "statut": "ecarte",
