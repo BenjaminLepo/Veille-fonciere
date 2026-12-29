@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T00:14",
+ "maj": "2026-12-30T00:17",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -1578,7 +1578,8 @@
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFh8WnWWEMv488zfSTmD-vdW7y7k1UMWox8DLt4DDksTFW0HtC5QWwxCpb6i0RVXkKWzyjwR8wp5ORymmP_k_c5zSPXnfLS3FMUTvY6vfpMzw",
     "https://www.leboncoin.fr/vi/3150823374.htm",
     "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFvX4ax5uP65PV9dgTBMiPOOi0eiNoP_W2rAjrqpagpCe2QPWyNtd2qNhtnKQz9WBESvUhwceuvaadeMO0O6rVJ6u0Ok2UrkdHSLSTlivhh7-8",
-    "https://www.leboncoin.fr/vi/3063319371.htm"
+    "https://www.leboncoin.fr/vi/3063319371.htm",
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZx14b2hx0kcbSt_wZgPjrYafpcjrrcMT-P6R6Lsc34k6beCpf0zAaAdTW1-4NA773aocakP-AwhBVSPsYlLTJ3AomCoIrUMN4HpPsPsMaKg"
    ]
   },
   {
@@ -6508,6 +6509,44 @@
    "pm2Terrain": 130.5
   },
   {
+   "id": "lbc-3336520893",
+   "titre": "Terrain 14 752 m²",
+   "commune": "Flines-Lez-Raches",
+   "insee": "59239",
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 14752,
+   "habitable": null,
+   "prix": 750000,
+   "prixM2": 51,
+   "historiquePrix": [
+    {
+     "date": "2026-12-30",
+     "prix": 750000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3336520893.htm",
+   "autresAnnonces": [
+    "https://www.bienici.com/annonce/safti-1-1756990"
+   ],
+   "dateAnnonce": "2026-12-30",
+   "vuLe": "2026-12-30",
+   "score": 75,
+   "scoreCommune": 58.8,
+   "statut": "nouveau",
+   "pourquoi": "SRU 12,1 % pour 20 %, environ 190 LLS manquants, 134 demandes en attente. 51 €/m² de terrain (réf. commune 131 €/m²), vendeur pro (aussi sur Bien'ici, Safti, 14 800 m²). Même prix que lbc-3333232571 (15 000 m², particulier) : sans doute le même terrain. Zonage incertain : les 11 parcelles candidates sont en zone A ou N.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "non"
+   },
+   "rang": 16,
+   "taux": 12.1,
+   "cible": 20,
+   "manque": 190,
+   "pm2Terrain": 130.7
+  },
+  {
    "id": "seloger-amiens-2325",
    "titre": "Terrain 2 325 m²",
    "commune": "Amiens",
@@ -6780,7 +6819,10 @@
    "taux": null,
    "cible": null,
    "manque": null,
-   "pm2Terrain": null
+   "pm2Terrain": null,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZ5EhdMLqzbfLUy_-Fm6mYEPslrum2KcHjq45NI2dFqSQ5G385AD1JzHTWBGysjFxKKmYHIH7FO6V4OLipIZRF9FIjw-sKFVyFv2aTbEd4DHuc"
+   ]
   },
   {
    "id": "seloger-bethune-4709",
@@ -7673,6 +7715,32 @@
    "pourquoi": "Commune hors cible SRU"
   },
   {
+   "id": "seloger-gruson-2346",
+   "titre": "Maison 242 m² sur terrain 2 346 m²",
+   "commune": "Gruson",
+   "insee": null,
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2346,
+   "habitable": 241.8,
+   "prix": 1160000,
+   "prixM2": 494,
+   "historiquePrix": [
+    {
+     "date": "2026-12-30",
+     "prix": 1160000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZWrX1MX3WEVoY50FssiUbw66smdU0x0jSu7X9xKBaTrfGJErrcRyDjVCK_rf3yrf7nAAegShn6FZo3SAchZYuLmBC_Z2-K3XMKdHIGpZIdw38",
+   "dateAnnonce": "2026-12-30",
+   "vuLe": "2026-12-30",
+   "score": 0,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU"
+  },
+  {
    "id": "seloger-gruson-2376",
    "titre": "Maison 185 m² sur terrain 2 376 m²",
    "commune": "Gruson",
@@ -7894,6 +7962,41 @@
    "cible": null,
    "manque": null,
    "pm2Terrain": null
+  },
+  {
+   "id": "seloger-halluin-5000",
+   "titre": "Maison 253 m² sur terrain 5 000 m²",
+   "commune": "Halluin",
+   "insee": "59279",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 5000,
+   "habitable": 253,
+   "prix": 1040000,
+   "prixM2": 208,
+   "historiquePrix": [
+    {
+     "date": "2026-12-30",
+     "prix": 1040000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZWi9o2f1GXpBg-GG46s6tuI0qd9j5rnfX-hnAdtZC6JO_zsRwqjfkK9h59DwPxt6HwiSp0khDh4paBkpufYmRUFZ13FKkOUNv6KLU1opl9eSM",
+   "dateAnnonce": "2026-12-30",
+   "vuLe": "2026-12-30",
+   "score": 45,
+   "scoreCommune": 41.8,
+   "statut": "nouveau",
+   "pourquoi": "SRU 27,5 % pour 25 % (objectif atteint), 998 demandes en attente. 208 €/m² de terrain (réf. commune 234,7 €/m²), pro ou particulier non précisé (SeLoger, critères élargis). Zonage incertain : les 4 parcelles candidates sont en zone U.",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "oui"
+   },
+   "rang": 43,
+   "taux": 27.5,
+   "cible": 25,
+   "manque": 0,
+   "pm2Terrain": 234.7
   },
   {
    "id": "seloger-ham-en-artois-2712",
@@ -8658,7 +8761,10 @@
    "scoreCommune": null,
    "statut": "ecarte",
    "pourquoi": "Commune hors cible SRU",
-   "id": "seloger-longueil-sainte-marie-2200"
+   "id": "seloger-longueil-sainte-marie-2200",
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGYwmYAt3_5dxooRMK_qtAL-TxRZLLMNm6dPGJlCwcLbvWZtDNGk5Ju4Git6KUDN9bUCAy19R2SYDzvUJ3CdbtqBsxITpm7b1kRr79JPTUZgjjl"
+   ]
   },
   {
    "id": "seloger-lorgies-5884",
@@ -9139,7 +9245,10 @@
    "taux": 17.3,
    "cible": 20,
    "manque": 45,
-   "pm2Terrain": 117.7
+   "pm2Terrain": 117.7,
+   "autresAnnonces": [
+    "https://www.leboncoin.fr/vi/3135527094.htm"
+   ]
   },
   {
    "titre": "Maison 101 m² sur terrain 5 513 m²",
@@ -9208,7 +9317,10 @@
    "taux": null,
    "cible": null,
    "manque": null,
-   "pm2Terrain": null
+   "pm2Terrain": null,
+   "autresAnnonces": [
+    "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZWrX1N1OIpHMNW_BsCCQirBCnQSvxlmf7I1XzeHgUQxRLPBNZVuLROFzE4EybejfC_gyl_IcHGkxiV_6XLo977xXXKB81ItynJwyzAaH3iY_Y"
+   ]
   },
   {
    "id": "seloger-rieux-4900",
