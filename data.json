@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T00:17",
+ "maj": "2026-12-31T00:13",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -1365,7 +1365,7 @@
    "vuLe": "2026-12-16",
    "score": 29,
    "scoreCommune": 47.9,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Zone A/N probable (N). SRU 21,4 % pour 25 %, environ 117 LLS manquants, 284 demandes en attente. 145 €/m² de terrain (réf. commune 195,7 €/m²), vendeur pro. Même prix que lbc-3212711389 (302 m² sur 4 700 m², zone UGE6.1 probable) : peut-être le même bien.",
    "zonage": {
     "statut": "probable",
@@ -1519,7 +1519,7 @@
    "vuLe": "2026-11-16",
    "score": 13,
    "scoreCommune": 18.9,
-   "statut": "a_etudier",
+   "statut": "ecarte",
    "pourquoi": "Zone A/N probable (Ner). SRU 22,2 % pour 20 %, environ 0 LLS manquants, 146 demandes en attente. 38 €/m² de terrain (réf. commune 354,5 €/m²), vendeur pro.",
    "zonage": {
     "statut": "probable",
@@ -2007,7 +2007,7 @@
    "vuLe": "2026-12-14",
    "score": 49,
    "scoreCommune": 31,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Bresles : taux SRU 22,2 % pour une cible de 20 %, aucun LLS manquant, 138 demandes en attente. Terrain à 47 €/m² contre 144 €/m² en moyenne dans la commune, annonce pro ; zonage incertain, les 12 parcelles candidates sont toutes en zone A ou N.",
    "zonage": {
     "statut": "incertain",
@@ -2371,7 +2371,7 @@
    "vuLe": "2026-12-18",
    "score": 37,
    "scoreCommune": 41.1,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 17,6 % pour 20 %, environ 47 LLS manquants, 171 demandes en attente. 226 €/m² de terrain, vendeur pro.",
    "zonage": {
     "statut": "probable",
@@ -2410,7 +2410,7 @@
    "vuLe": "2026-12-24",
    "score": 52,
    "scoreCommune": 58.9,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 23 % pour 25 %, environ 191 LLS manquants, 1 674 demandes en attente. 425 €/m² de terrain (réf. commune 640 €/m²), vendeur pro ; secteur Fer à Cheval, zone UGB6.2 probable.",
    "zonage": {
     "statut": "probable",
@@ -3502,7 +3502,7 @@
    "vuLe": "2026-12-11",
    "score": 50,
    "scoreCommune": 61.2,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 19,2 % pour 25 %, environ 232 LLS manquants, 407 demandes en attente. 417 €/m² de terrain (réf. commune 306 €/m²), vendeur pro ; zone UAR6.1 probable.",
    "zonage": {
     "statut": "probable",
@@ -6197,7 +6197,7 @@
    "vuLe": "2026-12-18",
    "score": 43,
    "scoreCommune": 34.7,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 24,9 % pour 25 %, environ 2 LLS manquants, 227 demandes en attente. 197 €/m² de terrain (réf. commune 777,8 €/m²), vendeur pro. Zonage incertain : 4 parcelles possibles, 2 en zone U et 2 en zone A/N.",
    "zonage": {
     "statut": "incertain",
@@ -6271,7 +6271,7 @@
    "vuLe": "2026-12-19",
    "score": 47,
    "scoreCommune": 61.2,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 19,2 % pour 25 %, environ 232 LLS manquants, 407 demandes en attente. 478 €/m² de terrain (réf. commune 306 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -6380,7 +6380,7 @@
    "vuLe": "2026-12-23",
    "score": 48,
    "scoreCommune": 61.2,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 19,2 % pour 25 %, environ 232 LLS manquants, 407 demandes en attente. 483 €/m² de terrain (réf. commune 306 €/m²), vendeur pro.",
    "zonage": {
     "statut": "incertain",
@@ -6418,7 +6418,7 @@
    "vuLe": "2026-12-24",
    "score": 13,
    "scoreCommune": 54.2,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Zone A/N probable (zone A). SRU 15,6 % pour 25 %, environ 180 LLS manquants, 198 demandes en attente. Prix affiché 1 € (prix non communiqué, aucun bonus), particulier.",
    "zonage": {
     "statut": "probable",
@@ -9055,6 +9055,37 @@
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF3AOwoDUIpzcdDPs2JMuiWMhBqAi79s96wnbn-uSx7_WyoCeJOOmRHxYg2ieBbJy16mUDAIUfSKXTkHxwKKTZcUdRJHRrIFlQKbFXpHc8BEyYa",
    "dateAnnonce": "2026-12-09",
    "vuLe": "2026-12-10",
+   "score": null,
+   "scoreCommune": null,
+   "statut": "ecarte",
+   "pourquoi": "Commune hors cible SRU",
+   "rang": null,
+   "taux": null,
+   "cible": null,
+   "manque": null,
+   "pm2Terrain": null
+  },
+  {
+   "id": "seloger-mons-en-pevele-2302",
+   "titre": "Terrain 2 302 m²",
+   "commune": "Mons-en-Pévèle",
+   "insee": null,
+   "dep": "59",
+   "type": "Terrain",
+   "surface": 2302,
+   "habitable": null,
+   "prix": 261000,
+   "prixM2": 113,
+   "historiquePrix": [
+    {
+     "date": "2026-12-30",
+     "prix": 261000
+    }
+   ],
+   "source": "SeLoger",
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGaDcMcJJHLGgkDO0_q6wgX4jIqc0YHvCYmSo-o7dktlqXRmOjFG8909S1PZgqAXHZA50TAWzLpeJq2NVbqtXf35OLw7Tw0eq6ueeEmziqk-jMi",
+   "dateAnnonce": "2026-12-30",
+   "vuLe": "2026-12-31",
    "score": null,
    "scoreCommune": null,
    "statut": "ecarte",
