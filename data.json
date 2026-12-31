@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T00:13",
+ "maj": "2027-01-01T00:13",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -864,7 +864,7 @@
    "vuLe": "2026-12-19",
    "score": 54,
    "scoreCommune": 44.6,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 16,4 % pour 20 %, environ 71 LLS manquants, 144 demandes en attente. 112 €/m² de terrain (réf. commune 71,4 €/m²), vendeur pro.",
    "zonage": {
     "statut": "probable",
@@ -952,6 +952,41 @@
    "cible": 20,
    "manque": 173,
    "pm2Terrain": 53.3
+  },
+  {
+   "id": "bienici-laforet-immo-facile-53064200",
+   "titre": "Maison 160 m², terrain non précisé",
+   "commune": "Marck",
+   "insee": "62548",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": null,
+   "habitable": 160,
+   "prix": 332100,
+   "prixM2": null,
+   "historiquePrix": [
+    {
+     "date": "2026-12-31",
+     "prix": 332100
+    }
+   ],
+   "source": "Bien'ici (pro)",
+   "url": "https://www.bienici.com/annonce/laforet-immo-facile-53064200",
+   "dateAnnonce": "2026-12-31",
+   "vuLe": "2027-01-01",
+   "score": 32,
+   "scoreCommune": 52.5,
+   "statut": "nouveau",
+   "pourquoi": "SRU 17 % pour 20 %, environ 120 LLS manquants, 415 demandes en attente. Surface du terrain non indiquée (alerte ≥ 2 000 m²), vendeur pro (Laforêt, réf. 4645).",
+   "zonage": {
+    "statut": "introuvable",
+    "constructible": "inconnu"
+   },
+   "rang": 29,
+   "taux": 17,
+   "cible": 20,
+   "manque": 120,
+   "pm2Terrain": 164.9
   },
   {
    "titre": "Maison 8 pièces 188 m²",
@@ -2185,7 +2220,7 @@
    "vuLe": "2026-12-23",
    "score": 67,
    "scoreCommune": 61.8,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "Commune carencée, SRU 20,6 % pour 25 %, environ 153 LLS manquants, 340 demandes en attente. 115 €/m² de terrain (pas de réf. communale), vendeur pro. Parcelle non retrouvée au cadastre.",
    "zonage": {
     "statut": "introuvable",
@@ -6342,7 +6377,7 @@
    "vuLe": "2026-12-23",
    "score": 75,
    "scoreCommune": 58.8,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 12,1 % pour 20 %, environ 190 LLS manquants, 134 demandes en attente. 50 €/m² de terrain (réf. commune 131 €/m²), particulier. Zonage incertain : les 8 parcelles candidates sont en zone A ou N.",
    "zonage": {
     "statut": "incertain",
@@ -6534,7 +6569,7 @@
    "vuLe": "2026-12-30",
    "score": 75,
    "scoreCommune": 58.8,
-   "statut": "nouveau",
+   "statut": "ecarte",
    "pourquoi": "SRU 12,1 % pour 20 %, environ 190 LLS manquants, 134 demandes en attente. 51 €/m² de terrain (réf. commune 131 €/m²), vendeur pro (aussi sur Bien'ici, Safti, 14 800 m²). Même prix que lbc-3333232571 (15 000 m², particulier) : sans doute le même terrain. Zonage incertain : les 11 parcelles candidates sont en zone A ou N.",
    "zonage": {
     "statut": "incertain",
@@ -6545,6 +6580,76 @@
    "cible": 20,
    "manque": 190,
    "pm2Terrain": 130.7
+  },
+  {
+   "id": "lbc-3337690787",
+   "titre": "Maison 140 m² sur 3 770 m²",
+   "commune": "Aix-Noulette",
+   "insee": "62019",
+   "dep": "62",
+   "type": "Maison + terrain",
+   "surface": 3770,
+   "habitable": 140,
+   "prix": 110000,
+   "prixM2": 29,
+   "historiquePrix": [
+    {
+     "date": "2026-12-31",
+     "prix": 110000
+    }
+   ],
+   "source": "Leboncoin (particulier)",
+   "url": "https://www.leboncoin.fr/vi/3337690787.htm",
+   "dateAnnonce": "2026-12-31",
+   "vuLe": "2027-01-01",
+   "score": 73,
+   "scoreCommune": 57,
+   "statut": "nouveau",
+   "pourquoi": "SRU 23,7 % pour 20 % (aucun LLS manquant). 29 €/m² de terrain (réf. commune 98,3 €/m²), vendeur particulier. Zonage : parcelle introuvable au cadastre par la surface.",
+   "zonage": {
+    "statut": "introuvable",
+    "constructible": "inconnu"
+   },
+   "rang": 76,
+   "taux": 23.7,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": 98.3
+  },
+  {
+   "id": "lbc-3337824428",
+   "titre": "Maison 130 m² sur 9 000 m²",
+   "commune": "Camon",
+   "insee": "80164",
+   "dep": "80",
+   "type": "Maison + terrain",
+   "surface": 9000,
+   "habitable": 130,
+   "prix": 315000,
+   "prixM2": 35,
+   "historiquePrix": [
+    {
+     "date": "2026-12-31",
+     "prix": 315000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3337824428.htm",
+   "dateAnnonce": "2026-12-31",
+   "vuLe": "2027-01-01",
+   "score": 68,
+   "scoreCommune": 46,
+   "statut": "nouveau",
+   "pourquoi": "SRU 23,7 % pour 20 % (aucun LLS manquant). 35 €/m² de terrain (réf. commune 211 €/m²), vendeur pro. Zonage : parcelle introuvable au cadastre par la surface.",
+   "zonage": {
+    "statut": "introuvable",
+    "constructible": "inconnu"
+   },
+   "rang": 80,
+   "taux": 23.7,
+   "cible": 20,
+   "manque": 0,
+   "pm2Terrain": 211
   },
   {
    "id": "seloger-amiens-2325",
