@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T00:13",
+ "maj": "2027-01-02T00:12",
  "fonciers": [
   {
    "titre": "Maison 5 pièces 147 m² (exclusivité)",
@@ -2273,6 +2273,41 @@
    "cible": 20,
    "manque": 40,
    "pm2Terrain": 228.2
+  },
+  {
+   "id": "lbc-3234480108",
+   "titre": "Maison 6 pièces 177 m²",
+   "commune": "Mouvaux",
+   "insee": "59421",
+   "dep": "59",
+   "type": "Maison + terrain",
+   "surface": 2188,
+   "habitable": 177,
+   "prix": 970000,
+   "prixM2": 443,
+   "historiquePrix": [
+    {
+     "date": "2027-01-01",
+     "prix": 970000
+    }
+   ],
+   "source": "Leboncoin (pro)",
+   "url": "https://www.leboncoin.fr/vi/3234480108.htm",
+   "dateAnnonce": "2027-01-01",
+   "vuLe": "2027-01-02",
+   "score": 56,
+   "scoreCommune": 74,
+   "statut": "nouveau",
+   "pourquoi": "SRU 16,2 % pour 25 %, environ 494 LLS manquants, 501 demandes en attente. 443 €/m² de terrain (réf. commune 404,5 €/m²), vendeur pro (quartier Triez - Vauban). Zonage incertain : 3 parcelles candidates, toutes en zone U (UGB).",
+   "zonage": {
+    "statut": "incertain",
+    "constructible": "oui"
+   },
+   "rang": 1,
+   "taux": 16.2,
+   "cible": 25,
+   "manque": 494,
+   "pm2Terrain": 404.5
   },
   {
    "titre": "Terrain 2 133 m²",
@@ -9790,7 +9825,8 @@
    "manque": 183,
    "pm2Terrain": 42,
    "autresAnnonces": [
-    "https://www.leboncoin.fr/vi/3280996686.htm"
+    "https://www.leboncoin.fr/vi/3280996686.htm",
+    "https://www.leboncoin.fr/vi/3338079199.htm"
    ]
   },
   {
